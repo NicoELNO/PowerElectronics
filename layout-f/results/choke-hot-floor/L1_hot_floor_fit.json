@@ -1,0 +1,9 @@
+{
+  "L0_uH": 10.8,
+  "cubic_beta_per_A2": 0.0009432166029036494,
+  "quintic_gamma_per_A4": -6.879526601117925e-09,
+  "positive_slope_through_10A": true,
+  "difference_old_minus_exact_min_uH": -0.0004104708961794046,
+  "difference_old_minus_exact_max_uH": 0.00012993738034516866,
+  "source": "Group15_PCB_Revision_Handoff_2026-11-23.zip / Group15_PCB_Revision/Verification_and_delivery.md, hot ETD29 bias checks"
+}

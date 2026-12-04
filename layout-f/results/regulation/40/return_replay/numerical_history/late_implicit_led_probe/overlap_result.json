@@ -1,0 +1,106 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "initialization_mode": "reconstructed_state_replay",
+  "replay_case_sha256": "82cd3e302ceeb8a46fec58784da5fdad4c2d6e9f0c79ad9dfafe7ff5e55ade5d",
+  "native_recovery_ms": null,
+  "restored_observation_ms": 8.615610942116,
+  "complete_return_observation": false,
+  "absolute_native_end_s": 0.052616860942116005,
+  "observed_end_J2_V": 11.98593864738,
+  "observed_end_latch_V": 0.0,
+  "overlap_accepted": true,
+  "overlap": {
+    "source_observations_end_s": 0.05105872094252,
+    "reconstruction_s": 0.049,
+    "full_overlap_ms": 2.0587209425199995,
+    "scored_from_s": 0.0492,
+    "complete_cycle_means": {
+      "initial_overlap": {
+        "J2": {
+          "rms": 2.734036082444416e-05,
+          "max_abs": 5.761732703390976e-05,
+          "first_bin": 4.5900816756372365e-05,
+          "last_bin": 3.5357774068600634e-05
+        },
+        "latch": {
+          "rms": 0.0,
+          "max_abs": 0.0,
+          "first_bin": 0.0,
+          "last_bin": 0.0
+        },
+        "Vcommand": {
+          "rms": 2.3484089945761347e-05,
+          "max_abs": 7.814777507686443e-05,
+          "first_bin": -7.814777507686443e-05,
+          "last_bin": -8.629571901064281e-06
+        },
+        "choke": {
+          "rms": 0.005982744404436328,
+          "max_abs": 0.012867806273922255,
+          "first_bin": 0.0057960132842094225,
+          "last_bin": 0.0011518618633408195
+        },
+        "bus": {
+          "rms": 0.05072267274456297,
+          "max_abs": 0.22105941621621383,
+          "first_bin": -0.22105941621621383,
+          "last_bin": -1.948710802679443e-05
+        },
+        "servo": {
+          "rms": 6.512767016461313e-07,
+          "max_abs": 1.0479008567543246e-06,
+          "first_bin": 1.658566763929059e-07,
+          "last_bin": 1.0479008567543246e-06
+        }
+      },
+      "qualified_overlap": {
+        "J2": {
+          "rms": 9.807319986205848e-05,
+          "max_abs": 0.00024734474025756015,
+          "first_bin": 3.2088002361874146e-05,
+          "last_bin": 0.0002383176018128097
+        },
+        "latch": {
+          "rms": 0.0,
+          "max_abs": 0.0,
+          "first_bin": 0.0,
+          "last_bin": 0.0
+        },
+        "Vcommand": {
+          "rms": 8.51263125516993e-06,
+          "max_abs": 4.44455851540404e-05,
+          "first_bin": -8.55040987923772e-06,
+          "last_bin": -7.57727277456155e-06
+        },
+        "choke": {
+          "rms": 0.00566804315225239,
+          "max_abs": 0.028672324144239703,
+          "first_bin": 0.0033527633722192363,
+          "last_bin": -0.0017853166656482955
+        },
+        "bus": {
+          "rms": 0.0007710813624193113,
+          "max_abs": 0.0021570567829769516,
+          "first_bin": -0.0003894643402162501,
+          "last_bin": -0.0013353690185198275
+        },
+        "servo": {
+          "rms": 1.2582601901959178e-05,
+          "max_abs": 2.7193710592232634e-05,
+          "first_bin": 1.1555372694260768e-06,
+          "last_bin": 2.6140327461732227e-05
+        }
+      }
+    }
+  },
+  "metrics": {
+    "end_time": 0.003616860942116,
+    "return_j2_min": 11.6041,
+    "return_j2_max": 12.1649,
+    "return_latch_max": 0.0,
+    "return_choke_peak": 6.14544,
+    "return_guard_max": 0.722433,
+    "return_cmd_min": 0.0601038,
+    "return_cmd_max": 2.26973
+  }
+}

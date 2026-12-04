@@ -1,0 +1,371 @@
+Measurement,Layout E,First routed F,Revised F,Limit,Remaining margin,Operating condition,Disposition,Evidence
+Connector choke,—,—,"74436410150, 1.50 µH ±15%",250 V working voltage,,"LCON1, typical self-resonance 43.24 MHz",Reported,extraction/routed.json
+Connector choke winding DCR,—,—,2.0342 mΩ at 125 °C,Hot tolerance corner,,From a maximum winding resistance of 1.440 mΩ at 20 °C,Reported,extraction/routed.json
+PCB outline,141.5 × 124.5 mm,185.5 × 124.5 mm,185.5 × 124.5 mm,Mechanical comparison,+31.1% area vs E,"Four copper layers, 250 V choke and two heatsinks",Reported,Views/Annotated_layout.pdf
+Hot operating bypass resistance,50 mΩ max at 25 °C,7.03 mΩ,6.926 mΩ,<15 mΩ,+8.074 mΩ,"Copper at 125 °C, both channels hot",Pass,extraction/routed.json
+Connector loop,—,—,7.9095 nH,Extracted,,Physical winding lands and routed returns,Reported,extraction/routed.json
+Catch-diode loop,—,—,1.9157 nH,Extracted,,Physical winding lands and routed returns,Reported,extraction/routed.json
+Common film-capacitor return,—,—,10.3855 nH,Extracted,,Physical winding lands and routed returns,Reported,extraction/routed.json
+"Film branch 1, PCB / with package",—,—,2.680 / 32.180 nH,Extracted,,PCB diagonal including return. Mutuals are in the full matrix.,Reported,extraction/routed.json
+"Film branch 2, PCB / with package",—,—,3.665 / 33.165 nH,Extracted,,PCB diagonal including return. Mutuals are in the full matrix.,Reported,extraction/routed.json
+"Film branch 3, PCB / with package",—,—,4.643 / 34.143 nH,Extracted,,PCB diagonal including return. Mutuals are in the full matrix.,Reported,extraction/routed.json
+KiCad ERC,—,—,0 findings,≤0 findings,+0 findings,726 named pads matched,Pass,CAD_verification
+KiCad DRC,—,—,0 findings,≤0 findings,+0 findings,726 named pads matched,Pass,CAD_verification
+Unconnected copper,—,—,0 findings,≤0 findings,+0 findings,726 named pads matched,Pass,CAD_verification
+Schematic parity,—,—,0 findings,≤0 findings,+0 findings,726 named pads matched,Pass,CAD_verification
+40 V guarded pulse reserve,20.58 ns,15.46 ns,15.484 ns,>0 ns,+15.484 ns,"40.00 V source, 5 A output, 204 kHz, 200 ns gap. Pre-routing prediction 14.46 ns, 107.08% retained",Pass,results/timing/vendor_timing.csv
+2.5 A input sensitivity,—,13.11 ns,13.132 ns,>0 ns,+13.132 ns,"40.00 V source, 5 A output, 204 kHz, 200 ns gap. Assumed input path current 2.50 A",Pass,results/timing/vendor_timing.csv
+Choke and connector access drop,—,—,5.091 mV,Input path,,40 V full load; 1.7036 A average input,Reported,results/timing/vendor_timing.csv
+Bypass MOSFETs and RPRE parallel drop,—,—,11.791 mV,Input path,,40 V full load; 1.7036 A average input,Reported,results/timing/vendor_timing.csv
+QB1 drop,—,—,45.000 mV,Input path,,40 V full load; 1.7036 A average input,Reported,results/timing/vendor_timing.csv
+Filter plus PCB drop,—,—,25.418 mV,Input path,,40 V full load; 1.7036 A average input,Reported,results/timing/vendor_timing.csv
+Cold plug J1 peak,—,6.442 A,5.938 A,≤15 A,+9.062 A,"40 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_summary.json
+Positive choke voltage,—,—,69.241 V,≤250 V,+180.759 V,"40 V, cable 300 nH, edge 0.01 µs, winding 1.725 µH",Pass,results/plug/vendor_summary.json
+Negative choke voltage,—,—,-0.893 V,≥-250 V,+249.107 V,"40 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_summary.json
+Cold plug J1 peak,—,7.750 A,7.139 A,≤12 A,+4.861 A,"50 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_summary.json
+Positive choke voltage,—,—,85.203 V,≤250 V,+164.797 V,"50 V, cable 300 nH, edge 0.01 µs, winding 1.725 µH",Pass,results/plug/vendor_summary.json
+Negative choke voltage,—,—,-0.914 V,≥-250 V,+249.086 V,"50 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_summary.json
+Cold plug J1 peak,—,9.005 A,8.295 A,≤10 A,+1.705 A,"60 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_summary.json
+Positive choke voltage,—,—,100.743 V,≤250 V,+149.257 V,"60 V, cable 300 nH, edge 0.01 µs, winding 1.725 µH",Pass,results/plug/vendor_summary.json
+Negative choke voltage,—,—,-0.929 V,≥-250 V,+249.071 V,"60 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_summary.json
+QBP1 positive VDS at plug-in,—,—,44.697 V,<100 V,+55.303 V,"40 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP1 positive VGS at plug-in,—,—,0.400 V,<20 V,+19.600 V,"40 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP2 positive VDS at plug-in,—,—,0.162 V,<100 V,+99.838 V,"40 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP2 positive VGS at plug-in,—,—,0.209 V,<20 V,+19.791 V,"40 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP1 positive VDS at plug-in,—,—,55.126 V,<100 V,+44.874 V,"50 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP1 positive VGS at plug-in,—,—,0.430 V,<20 V,+19.570 V,"50 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP2 positive VDS at plug-in,—,—,0.180 V,<100 V,+99.820 V,"50 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP2 positive VGS at plug-in,—,—,0.225 V,<20 V,+19.775 V,"50 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP1 positive VDS at plug-in,—,—,65.385 V,<100 V,+34.615 V,"60 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP1 positive VGS at plug-in,—,—,0.456 V,<20 V,+19.544 V,"60 V, cable 20 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP2 positive VDS at plug-in,—,—,0.187 V,<100 V,+99.813 V,"60 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+QBP2 positive VGS at plug-in,—,—,0.239 V,<20 V,+19.761 V,"60 V, cable 300 nH, edge 0.01 µs, winding 1.275 µH",Pass,results/plug/vendor_grid.csv
+"J2 mean, full-load 40 ms",—,12.00020 V,12.00010 V,12.00 V setpoint,,"40 V, 5 A",Reported,results/regulation/40/result.csv
+"J2 ripple, PS 6 specification",1.2,1.148 mV,1.150 mV,<250 mV,+248.850 mV,"40 V, 5 A",Pass,results/regulation/40/result.csv
+"J2 ripple, group design target",1.2,1.148 mV,1.150 mV,<120 mV,+118.850 mV,"40 V, 5 A",Pass,results/regulation/40/result.csv
+"Bridge bus, full-load mean",—,39.9133 V,39.9134 V,Report,,"40 V, 5 A",Reported,results/regulation/40/result.csv
+J2 before nominal load removal,—,—,12.00010 V,Report,,"40 V, 5 A",Reported,results/regulation/40/result.csv
+Nominal load removal rise,—,—,165.700 mV,≤360 mV,+194.300 mV,"40 V, 5 A",Pass,results/regulation/40/result.csv
+Nominal load removal peak,—,—,12.1658 V,≤12.36 V,+0.1942 V,"40 V, 5 A",Pass,results/regulation/40/result.csv
+"Nominal protection latch during regulation, removal and return",—,—,0.000 V,<2.5 V,+2.500 V,"40 V, 5 A",Pass,results/regulation/40/result.csv
+Nominal load return minimum,—,—,11.3625 V,Report,,"40 V, 5 A",Reported,results/regulation/40/result.csv
+Nominal 1% recovery after 5 A return,—,—,Sustained settling unconfirmed through 11.392 ms,Enter 11.88–12.12 V and remain there,,"40 V, 5 A",Open,results/regulation/40/result.csv
+J2 before upper-reference load removal,12.0197,12.0197,12.0185 V,Report,,"40 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/40/result.csv
+Upper-reference load removal rise,293.9,294.20 mV,246.900 mV,≤360 mV,+113.100 mV,"40 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/40/result.csv
+Upper-reference load removal peak,12.3136,12.3139,12.2654 V,≤12.36 V,+0.0946 V,"40 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/40/result.csv
+Upper-reference removal/return latch,—,0.0,0.000 V,<2.5 V,+2.500 V,"40 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/40/result.csv
+Upper-reference pre-release drift and DC offset,—,—,"+2.800 mV drift, -1.195 mV from DC",Report initial condition,,"40 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/40/result.csv
+Upper-reference 5 A return minimum,—,11.2413,11.4685 V,Report,,"40 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/40/result.csv
+Upper-reference 1% return recovery,—,—,6.673876801604408 ms,Enter 11.88–12.12 V and remain there,,"40 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/40/result.csv
+Largest choke current before protection latched,7.88162,7.91269,7.941 A,<8.5 A,+0.559 A,"40 V, 1.20 Ω overload after preconditioning",Pass,results/protection/overload/40/result.csv
+Largest choke current through gate inhibition,—,—,7.941 A,<8.5 A,+0.559 A,"40 V, 1.20 Ω overload, includes latch and gate propagation delays",Pass,results/protection/overload/40/result.csv
+Instantaneous choke current at overload latch,—,—,7.7347 A,Report separately from earlier peak,,"40 V, 1.20 Ω overload",Reported,results/protection/overload/40/result.csv
+"J2 mean, full-load 40 ms",—,12.00020 V,12.00010 V,12.00 V setpoint,,"50 V, 5 A",Reported,results/regulation/50/result.csv
+Absolute J2 trim error in the 40 ms switched run,—,—,0.100 mV,≤2 mV,+1.900 mV,"50 V, 5 A, frozen RP1; report §5.7.3 trim window",Pass,results/regulation/50/result.csv
+"J2 ripple, PS 6 specification",4.2,4.097 mV,4.074 mV,<250 mV,+245.926 mV,"50 V, 5 A",Pass,results/regulation/50/result.csv
+"J2 ripple, group design target",4.2,4.097 mV,4.074 mV,<120 mV,+115.926 mV,"50 V, 5 A",Pass,results/regulation/50/result.csv
+"Bridge bus, full-load mean",—,49.9217 V,49.9218 V,Report,,"50 V, 5 A",Reported,results/regulation/50/result.csv
+J2 before nominal load removal,—,—,12.00010 V,Report,,"50 V, 5 A",Reported,results/regulation/50/result.csv
+Nominal load removal rise,—,—,166.800 mV,≤360 mV,+193.200 mV,"50 V, 5 A",Pass,results/regulation/50/result.csv
+Nominal load removal peak,—,—,12.1669 V,≤12.36 V,+0.1931 V,"50 V, 5 A",Pass,results/regulation/50/result.csv
+"Nominal protection latch during regulation, removal and return",—,—,0.000 V,<2.5 V,+2.500 V,"50 V, 5 A",Pass,results/regulation/50/result.csv
+Nominal load return minimum,—,—,11.5015 V,Report,,"50 V, 5 A",Reported,results/regulation/50/result.csv
+Nominal 1% recovery after 5 A return,—,—,6.92005161434333 ms,Enter 11.88–12.12 V and remain there,,"50 V, 5 A",Reported,results/regulation/50/result.csv
+J2 before upper-reference load removal,12.0196,12.0197,12.0187 V,Report,,"50 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/50/result.csv
+Upper-reference load removal rise,306.0,306.00 mV,248.700 mV,≤360 mV,+111.300 mV,"50 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/50/result.csv
+Upper-reference load removal peak,12.3256,12.3257,12.2674 V,≤12.36 V,+0.0926 V,"50 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/50/result.csv
+Upper-reference removal/return latch,—,0.0,0.000 V,<2.5 V,+2.500 V,"50 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/50/result.csv
+Upper-reference pre-release drift and DC offset,—,—,"+2.700 mV drift, -0.995 mV from DC",Report initial condition,,"50 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/50/result.csv
+Upper-reference 5 A return minimum,—,11.2421,11.4959 V,Report,,"50 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/50/result.csv
+Upper-reference 1% return recovery,—,—,3.4792469854885737 ms,Enter 11.88–12.12 V and remain there,,"50 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/50/result.csv
+Largest choke current before protection latched,8.21346,8.20129,8.192 A,<8.5 A,+0.308 A,"50 V, 1.20 Ω overload after preconditioning",Pass,results/protection/overload/50/result.csv
+Largest choke current through gate inhibition,—,—,8.192 A,<8.5 A,+0.308 A,"50 V, 1.20 Ω overload, includes latch and gate propagation delays",Pass,results/protection/overload/50/result.csv
+Instantaneous choke current at overload latch,—,—,8.0319 A,Report separately from earlier peak,,"50 V, 1.20 Ω overload",Reported,results/protection/overload/50/result.csv
+"J2 mean, full-load 40 ms",—,12.00020 V,12.00010 V,12.00 V setpoint,,"60 V, 5 A",Reported,results/regulation/60/result.csv
+"J2 ripple, PS 6 specification",6.4,6.022 mV,6.031 mV,<250 mV,+243.969 mV,"60 V, 5 A",Pass,results/regulation/60/result.csv
+"J2 ripple, group design target",6.4,6.022 mV,6.031 mV,<120 mV,+113.969 mV,"60 V, 5 A",Pass,results/regulation/60/result.csv
+"Bridge bus, full-load mean",—,59.9272 V,59.9273 V,Report,,"60 V, 5 A",Reported,results/regulation/60/result.csv
+J2 before nominal load removal,—,—,12.00010 V,Report,,"60 V, 5 A",Reported,results/regulation/60/result.csv
+Nominal load removal rise,—,—,166.400 mV,≤360 mV,+193.600 mV,"60 V, 5 A",Pass,results/regulation/60/result.csv
+Nominal load removal peak,—,—,12.1665 V,≤12.36 V,+0.1935 V,"60 V, 5 A",Pass,results/regulation/60/result.csv
+"Nominal protection latch during regulation, removal and return",—,—,0.000 V,<2.5 V,+2.500 V,"60 V, 5 A",Pass,results/regulation/60/result.csv
+Nominal load return minimum,—,—,11.5726 V,Report,,"60 V, 5 A",Reported,results/regulation/60/result.csv
+Nominal 1% recovery after 5 A return,—,—,5.22969813058969 ms,Enter 11.88–12.12 V and remain there,,"60 V, 5 A",Reported,results/regulation/60/result.csv
+J2 before upper-reference load removal,12.0197,12.0198,12.0198 V,Report,,"60 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/60/result.csv
+Upper-reference load removal rise,306.9,306.60 mV,248.300 mV,≤360 mV,+111.700 mV,"60 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/60/result.csv
+Upper-reference load removal peak,12.3266,12.3264,12.2681 V,≤12.36 V,+0.0919 V,"60 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/60/result.csv
+Upper-reference removal/return latch,—,0.0,0.000 V,<2.5 V,+2.500 V,"60 V, 5 A, weak optical sample and upper-reference tolerances",Pass,results/upper-load/60/result.csv
+Upper-reference pre-release drift and DC offset,—,—,"+0.000 mV drift, +0.105 mV from DC",Report initial condition,,"60 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/60/result.csv
+Upper-reference 5 A return minimum,—,11.2478,11.5043 V,Report,,"60 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/60/result.csv
+Upper-reference 1% return recovery,—,—,3.7450410723994554 ms,Enter 11.88–12.12 V and remain there,,"60 V, 5 A, weak optical sample and upper-reference tolerances",Reported,results/upper-load/60/result.csv
+Largest choke current before protection latched,8.27792,8.27201,8.260 A,<8.5 A,+0.240 A,"60 V, 1.20 Ω overload after preconditioning",Pass,results/protection/overload/60/result.csv
+Largest choke current through gate inhibition,—,—,8.260 A,<8.5 A,+0.240 A,"60 V, 1.20 Ω overload, includes latch and gate propagation delays",Pass,results/protection/overload/60/result.csv
+Instantaneous choke current at overload latch,—,—,8.0932 A,Report separately from earlier peak,,"60 V, 1.20 Ω overload",Reported,results/protection/overload/60/result.csv
+Startup J2 peak,—,—,12.0213 V,Record cold-start excursion,,"40 V, discharged J2, fast soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+First crossing of 90% J2,—,—,47.83 ms,Report,,"40 V, discharged J2, fast soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+Startup J2 peak,—,—,12.2460 V,Record cold-start excursion,,"40 V, discharged J2, slow soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+First crossing of 90% J2,—,—,170.09 ms,Report,,"40 V, discharged J2, slow soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+Startup J2 peak,—,—,12.0213 V,Record cold-start excursion,,"50 V, discharged J2, fast soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+First crossing of 90% J2,—,—,47.05 ms,Report,,"50 V, discharged J2, fast soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+Startup J2 peak,—,—,12.2452 V,Record cold-start excursion,,"50 V, discharged J2, slow soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+First crossing of 90% J2,—,—,167.55 ms,Report,,"50 V, discharged J2, slow soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+Startup J2 peak,—,—,12.0213 V,Record cold-start excursion,,"60 V, discharged J2, fast soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+First crossing of 90% J2,—,—,47.00 ms,Report,,"60 V, discharged J2, fast soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+Startup J2 peak,—,—,12.2338 V,Record cold-start excursion,,"60 V, discharged J2, slow soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+First crossing of 90% J2,—,—,167.56 ms,Report,,"60 V, discharged J2, slow soft start, 2.4 Ω",Reported,results/startup/startup_summary.csv
+Startup comparator reserve,—,221.460 mV (first F sampled windows),189.805 mV,>0 mV,+189.805 mV,"40 V, slow soft start, worst window (scored after initial 100 µs)",Pass,results/startup/native_startup_windows.csv
+Startup comparator reserve over complete switched aperture,—,—,168.531 mV,>0 mV,+168.531 mV,"40 V, fast soft start, worst window, includes initial switching cycles",Pass,results/startup/native_startup_windows.csv
+"Startup latch, largest in four windows",—,0.000 V,0.000 V,<2.5 V,+2.500 V,"40 V, all four switched windows",Pass,results/startup/native_startup_windows.csv
+Startup comparator reserve,—,176.242 mV (first F sampled windows),167.167 mV,>0 mV,+167.167 mV,"50 V, fast soft start, original window (scored after initial 100 µs)",Pass,results/startup/native_startup_windows.csv
+Startup comparator reserve over complete switched aperture,—,—,111.457 mV,>0 mV,+111.457 mV,"50 V, fast soft start, worst window, includes initial switching cycles",Pass,results/startup/native_startup_windows.csv
+"Startup latch, largest in four windows",—,0.000 V,0.000 V,<2.5 V,+2.500 V,"50 V, all four switched windows",Pass,results/startup/native_startup_windows.csv
+Startup comparator reserve,—,128.446 mV (first F sampled windows),114.136 mV,>0 mV,+114.136 mV,"60 V, fast soft start, original window (scored after initial 100 µs)",Pass,results/startup/native_startup_windows.csv
+Startup comparator reserve over complete switched aperture,—,—,54.857 mV,>0 mV,+54.857 mV,"60 V, fast soft start, worst window, includes initial switching cycles",Pass,results/startup/native_startup_windows.csv
+"Startup latch, largest in four windows",—,0.000 V,0.000 V,<2.5 V,+2.500 V,"60 V, all four switched windows",Pass,results/startup/native_startup_windows.csv
+"Upper CP3 effective value, startup comparator reserve",—,—,180.110 mV,>0 mV,+180.110 mV,"40 V, 33 µF effective, fast soft start, 95 µs switched window",Pass,results/startup-high-NR/high_NR_startup.csv
+"Upper CP3 effective value, startup latched cases",—,—,0 cases,≤0 cases,+0 cases,"40 V, 33 µF effective, both charging corners",Pass,results/startup-high-NR/high_NR_startup.csv
+"Upper CP3 effective value, startup comparator reserve",—,—,124.328 mV,>0 mV,+124.328 mV,"50 V, 33 µF effective, fast soft start, 95 µs switched window",Pass,results/startup-high-NR/high_NR_startup.csv
+"Upper CP3 effective value, startup latched cases",—,—,0 cases,≤0 cases,+0 cases,"50 V, 33 µF effective, both charging corners",Pass,results/startup-high-NR/high_NR_startup.csv
+"Upper CP3 effective value, startup comparator reserve",—,—,78.385 mV,>0 mV,+78.385 mV,"60 V, 33 µF effective, fast soft start, 95 µs switched window",Pass,results/startup-high-NR/high_NR_startup.csv
+"Upper CP3 effective value, startup latched cases",—,—,0 cases,≤0 cases,+0 cases,"60 V, 33 µF effective, both charging corners",Pass,results/startup-high-NR/high_NR_startup.csv
+"Upper CP3 limiting point, sustained switched startup latch",—,—,0.000 V,<2.5 V,+2.500 V,"60 V, fast charging, 200 µs switched prehistory and 800 µs observation",Pass,results/startup-high-NR/limiting_history.json
+Upper J2 voltage with tolerance and retained secondary charge,—,—,12.2461 V,Record cold-start excursion,,"40 V, slow soft start, retained_early_UV, τ = 320.0 ms",Reported,results/startup-delay/delay_and_charge.csv
+Upper J2 voltage with tolerance and retained secondary charge,—,—,12.2452 V,Record cold-start excursion,,"50 V, slow soft start, fastest_early_UV, τ = 80.0 ms",Reported,results/startup-delay/delay_and_charge.csv
+Upper J2 voltage with tolerance and retained secondary charge,—,—,12.2339 V,Record cold-start excursion,,"60 V, slow soft start, retained_early_UV, τ = 320.0 ms",Reported,results/startup-delay/delay_and_charge.csv
+First PWM after BUS_READY,—,—,95.725 ms,>0 ms,+95.725 ms,"40 V, typ MCU, fast soft start",Pass,results/system/ready_before_pwm.csv
+Stuck-open / short PWM inhibition,—,—,0.000 V,<2.5 V,+2.500 V,"40 V, independent of physical fault current",Pass,results/system/ready_before_pwm.csv
+First PWM after BUS_READY,—,—,95.725 ms,>0 ms,+95.725 ms,"50 V, typ MCU, fast soft start",Pass,results/system/ready_before_pwm.csv
+Stuck-open / short PWM inhibition,—,—,0.000 V,<2.5 V,+2.500 V,"50 V, independent of physical fault current",Pass,results/system/ready_before_pwm.csv
+First PWM after BUS_READY,—,—,95.725 ms,>0 ms,+95.725 ms,"60 V, typ MCU, fast soft start",Pass,results/system/ready_before_pwm.csv
+Stuck-open / short PWM inhibition,—,—,0.000 V,<2.5 V,+2.500 V,"60 V, independent of physical fault current",Pass,results/system/ready_before_pwm.csv
+Precharge qualification in either connector order,—,—,0 failures,≤0 failures,+0 failures,"40 V, J7 first, J1 arrives at 40 ms, 16 firmware and analog-plant variations",Pass,results/system/firmware_cases.csv
+Precharge qualification in either connector order,—,—,0 failures,≤0 failures,+0 failures,"50 V, J7 first, J1 arrives at 40 ms, 16 firmware and analog-plant variations",Pass,results/system/firmware_cases.csv
+Precharge qualification in either connector order,—,—,0 failures,≤0 failures,+0 failures,"60 V, J7 first, J1 arrives at 40 ms, 16 firmware and analog-plant variations",Pass,results/system/firmware_cases.csv
+Precharge qualification in either connector order,—,—,0 failures,≤0 failures,+0 failures,"40 V, J1 first, J7 arrives at 40 ms, 16 firmware and analog-plant variations",Pass,results/system/firmware_cases.csv
+Precharge qualification in either connector order,—,—,0 failures,≤0 failures,+0 failures,"50 V, J1 first, J7 arrives at 40 ms, 16 firmware and analog-plant variations",Pass,results/system/firmware_cases.csv
+Precharge qualification in either connector order,—,—,0 failures,≤0 failures,+0 failures,"60 V, J1 first, J7 arrives at 40 ms, 16 firmware and analog-plant variations",Pass,results/system/firmware_cases.csv
+"Stuck-open J1 fault current, precharge time scale",—,—,4.139 A,Report separately from firmware lockout,,"40 V, open bypass, low-frequency charging model",Reported,results/system/sequence_ngspice.csv
+"Stuck-open J1 fault current, precharge time scale",—,—,5.174 A,Report separately from firmware lockout,,"50 V, open bypass, low-frequency charging model",Reported,results/system/sequence_ngspice.csv
+"Stuck-open J1 fault current, precharge time scale",—,—,6.210 A,Report separately from firmware lockout,,"60 V, open bypass, low-frequency charging model",Reported,results/system/sequence_ngspice.csv
+Disconnect/bounce negative choke voltage,—,—,-2.199 V,≥-250 V,+247.801 V,"40 V, 200 pF terminal, contact opens in 100 ns, interrupt 0 µs",Pass,results/system/disconnect.csv
+Disconnect/bounce positive choke voltage,—,—,13.042 V,≤250 V,+236.958 V,"40 V, 50 pF terminal, contact opens in 100 ns, interrupt 4 µs",Pass,results/system/disconnect.csv
+Disconnect/bounce negative choke voltage,—,—,-1.908 V,≥-250 V,+248.092 V,"50 V, 200 pF terminal, contact opens in 100 ns, interrupt 0 µs",Pass,results/system/disconnect.csv
+Disconnect/bounce positive choke voltage,—,—,16.257 V,≤250 V,+233.743 V,"50 V, 50 pF terminal, contact opens in 100 ns, interrupt 4 µs",Pass,results/system/disconnect.csv
+Disconnect/bounce negative choke voltage,—,—,-1.717 V,≥-250 V,+248.283 V,"60 V, 1000 pF terminal, contact opens in 100 ns, interrupt 0 µs",Pass,results/system/disconnect.csv
+Disconnect/bounce positive choke voltage,—,—,19.459 V,≤250 V,+230.541 V,"60 V, 50 pF terminal, contact opens in 100 ns, interrupt 4 µs",Pass,results/system/disconnect.csv
+Stuck-short J1 fault current,—,—,159.637 A,"Fault current, reported separately",,"40 V, 10 ns source, 100 nH cable",Reported,results/system/welded_bypass_current.csv
+Stuck-short J1 fault current,—,—,199.566 A,"Fault current, reported separately",,"50 V, 10 ns source, 100 nH cable",Reported,results/system/welded_bypass_current.csv
+Stuck-short J1 fault current,—,—,239.495 A,"Fault current, reported separately",,"60 V, 10 ns source, 100 nH cable",Reported,results/system/welded_bypass_current.csv
+Normal J7 connector current,—,—,199.500 mA,≤200 mA,+0.500 mA,"12.35 V supply, 199.5 mA limit, initially discharged external capacitance",Pass,results/system/j7_practical_source.csv
+J7 high-energy hot-plug comparison,—,—,128.983 A,External source comparison,,thevenin_0.1us_0.05ohm_50nH_1.2C,Reported,results/system/j7_auxiliary_hotplug.csv
+Charged replug peak / reverse current,—,—,0.064 / -0.012 A,Report separately from cold plug,,60 V charged bus reconnect to 40 V J1,Reported,results/system/reconnect.csv
+Charged replug peak / reverse current,—,—,0.080 / -0.012 A,Report separately from cold plug,,60 V charged bus reconnect to 50 V J1,Reported,results/system/reconnect.csv
+Charged replug peak / reverse current,—,—,0.096 / -0.009 A,Report separately from cold plug,,60 V charged bus reconnect to 60 V J1,Reported,results/system/reconnect.csv
+Historical cold-plug replay,—,104.71 V / 7.23 A,"99.31 V, 7.002 A, FWHM 11.96 ns",250 V / 10 A,150.69 V,original_winding_60V_historical_values; 0.12 ns maximum timestep,Reported,results/plug/historical_pulse_widths.csv
+Historical cold-plug replay,—,104.71 V / 7.23 A,"99.14 V, 7.073 A, FWHM 10.43 ns",250 V / 10 A,150.86 V,original_winding_60V_WE_tolerance; 0.12 ns maximum timestep,Reported,results/plug/historical_pulse_widths.csv
+Historical cold-plug replay,—,9.01 A at J1,"90.51 V, 8.654 A, FWHM 8.81 ns",250 V / 10 A,159.49 V,original_current_60V_historical_values; 0.12 ns maximum timestep,Reported,results/plug/historical_pulse_widths.csv
+Historical cold-plug replay,—,9.01 A at J1,"89.63 V, 8.111 A, FWHM 8.00 ns",250 V / 10 A,160.37 V,original_current_60V_WE_tolerance; 0.12 ns maximum timestep,Reported,results/plug/historical_pulse_widths.csv
+RPRE1 energy,—,0.1229907214868662,0.123 J,<13.0851 J,+12.962 J,"40 V, edge, Vishay single-pulse curve",Pass,results/system/precharge_energy_vs_curve.csv
+RPRE1 energy,—,0.19225693375077393,0.192 J,<13.0851 J,+12.893 J,"50 V, edge, Vishay single-pulse curve",Pass,results/system/precharge_energy_vs_curve.csv
+RPRE1 energy,—,0.27693051760568227,0.277 J,<13.0851 J,+12.808 J,"60 V, edge, Vishay single-pulse curve",Pass,results/system/precharge_energy_vs_curve.csv
+Bridge bus excursion,—,—,33.1589 to 66.9327 V,Report,,"J1 100 µs up, 2.9 ms hold, 100 µs down, J2 5 A",Reported,results/line/line_result.json
+J2 excursion,—,—,11.8379 to 12.0243 V,Report,,"J1 100 µs up, 2.9 ms hold, 100 µs down, J2 5 A",Reported,results/line/line_result.json
+Maximum line-step bus voltage at C1/C5/C6,—,—,66.933 V,<100 V,+33.067 V,"J1 100 µs up, 2.9 ms hold, 100 µs down, J2 5 A",Pass,results/line/line_result.json
+J2 recovery after the 60 to 40 V ramp,—,—,0.171 ms,Enter 11.88–12.12 V and remain there,,"J1 100 µs up, 2.9 ms hold, 100 µs down, J2 5 A",Reported,results/line/line_result.json
+Line transient latch,—,—,0.000 V,<2.5 V,+2.500 V,"J1 100 µs up, 2.9 ms hold, 100 µs down, J2 5 A",Pass,results/line/line_result.json
+Fast Type II minimum phase margin,47.27477932290704,47.15896158498932,47.258 °,≥45 °,+2.258 °,"40 V, 1.5 A, 196000 Hz oscillator, Fixed device, 0 C",Pass,results/control/fully_crossed_phase_bounds.csv
+Fast Type II maximum phase margin,—,—,74.213 °,≤75 °,+0.787 °,"40 V, 5 A, 204000 Hz oscillator, Vishay Fig. 9 curve 62",Pass,results/control/fully_crossed_phase_bounds.csv
+Fast Type II minimum phase margin,47.835158226983054,47.774344263875484,47.566 °,≥45 °,+2.566 °,"50 V, 1.5 A, 196000 Hz oscillator, Fixed device, 0 C",Pass,results/control/fully_crossed_phase_bounds.csv
+Fast Type II maximum phase margin,—,—,74.546 °,≤75 °,+0.454 °,"50 V, 5 A, 204000 Hz oscillator, Vishay Fig. 9 curve 62",Pass,results/control/fully_crossed_phase_bounds.csv
+Fast Type II minimum phase margin,48.196784100325154,48.15790854279702,47.756 °,≥45 °,+2.756 °,"60 V, 1.5 A, 196000 Hz oscillator, Fixed device, 0 C",Pass,results/control/fully_crossed_phase_bounds.csv
+Fast Type II maximum phase margin,—,—,74.141 °,≤75 °,+0.859 °,"60 V, 5 A, 204000 Hz oscillator, constant CTR",Pass,results/control/fully_crossed_phase_bounds.csv
+"Native fast phase, independent collector resistors",—,—,46.827 °,≥45 °,+1.827 °,"40 V, 1.5 A, 196000 Hz; RF4 ×0.99, RF5 ×1.01",Pass,results/control/direct_extremes.csv
+"Native fast phase, independent collector resistors",—,—,74.324 °,≤75 °,+0.676 °,"40 V, 5 A, 204000 Hz; RF4 ×0.99, RF5 ×1.01",Pass,results/control/direct_extremes.csv
+"Native fast phase, independent collector resistors",—,—,47.162 °,≥45 °,+2.162 °,"50 V, 1.5 A, 196000 Hz; RF4 ×0.99, RF5 ×1.01",Pass,results/control/direct_extremes.csv
+"Native fast phase, independent collector resistors",—,—,74.656 °,≤75 °,+0.344 °,"50 V, 5 A, 204000 Hz; RF4 ×0.99, RF5 ×1.01",Pass,results/control/direct_extremes.csv
+"Native fast phase, independent collector resistors",—,—,47.348 °,≥45 °,+2.348 °,"60 V, 1.5 A, 196000 Hz; RF4 ×0.99, RF5 ×1.01",Pass,results/control/direct_extremes.csv
+"Native fast phase, independent collector resistors",—,—,74.229 °,≤75 °,+0.771 °,"60 V, 5 A, 204000 Hz; RF4 ×0.99, RF5 ×1.01",Pass,results/control/direct_extremes.csv
+Purchasing population minimum fast-loop phase margin,—,—,47.086 °,≥45 °,+2.086 °,"40 V, crossover 2211.7 Hz, CF3 leakage 0.0 µA",Pass,results/control/catalog_full/catalog_phase_bounds.csv
+Purchasing population maximum fast-loop phase margin,—,—,74.272 °,≤75 °,+0.728 °,"40 V, crossover 1162.9 Hz, CF3 leakage 0.0 µA",Pass,results/control/catalog_full/catalog_phase_bounds.csv
+Purchasing population minimum fast-loop phase margin,—,—,47.374 °,≥45 °,+2.374 °,"50 V, crossover 2235.6 Hz, CF3 leakage 0.0 µA",Pass,results/control/catalog_full/catalog_phase_bounds.csv
+Purchasing population maximum fast-loop phase margin,—,—,74.604 °,≤75 °,+0.396 °,"50 V, crossover 1166.8 Hz, CF3 leakage 0.0 µA",Pass,results/control/catalog_full/catalog_phase_bounds.csv
+Purchasing population minimum fast-loop phase margin,—,—,47.551 °,≥45 °,+2.551 °,"60 V, crossover 2252.4 Hz, CF3 leakage 0.0 µA",Pass,results/control/catalog_full/catalog_phase_bounds.csv
+Purchasing population maximum fast-loop phase margin,—,—,74.194 °,≤75 °,+0.806 °,"60 V, crossover 1017.7 Hz, CF3 leakage 0.0 µA",Pass,results/control/catalog_full/catalog_phase_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.075 °,≥45 °,+2.075 °,"40 V, 1.5 A, 196000 Hz oscillator, upper shunt, 2213.2 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,46.970 °,≥45 °,+1.970 °,"40 V, 1.5 A, 196000 Hz oscillator, room shunt, 2217.9 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.073 °,≥45 °,+2.073 °,"40 V, 1.5 A, 196000 Hz oscillator, upper shunt, 2213.1 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,46.968 °,≥45 °,+1.968 °,"40 V, 1.5 A, 196000 Hz oscillator, room shunt, 2217.8 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.277 °,≤75 °,+0.723 °,"40 V, 5 A, 204000 Hz oscillator, upper shunt, 1164.0 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.198 °,≤75 °,+0.802 °,"40 V, 5 A, 204000 Hz oscillator, room shunt, 1167.8 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.276 °,≤75 °,+0.724 °,"40 V, 5 A, 204000 Hz oscillator, upper shunt, 1164.0 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.196 °,≤75 °,+0.804 °,"40 V, 5 A, 204000 Hz oscillator, room shunt, 1167.8 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.407 °,≥45 °,+2.407 °,"50 V, 1.5 A, 196000 Hz oscillator, upper shunt, 2233.4 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.226 °,≥45 °,+2.226 °,"50 V, 1.5 A, 196000 Hz oscillator, room shunt, 2244.8 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.404 °,≥45 °,+2.404 °,"50 V, 1.5 A, 196000 Hz oscillator, upper shunt, 2233.3 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.224 °,≥45 °,+2.224 °,"50 V, 1.5 A, 196000 Hz oscillator, room shunt, 2244.8 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.610 °,≤75 °,+0.390 °,"50 V, 5 A, 204000 Hz oscillator, upper shunt, 1167.9 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.531 °,≤75 °,+0.469 °,"50 V, 5 A, 204000 Hz oscillator, room shunt, 1171.6 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.608 °,≤75 °,+0.392 °,"50 V, 5 A, 204000 Hz oscillator, upper shunt, 1167.9 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.529 °,≤75 °,+0.471 °,"50 V, 5 A, 204000 Hz oscillator, room shunt, 1171.6 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.588 °,≥45 °,+2.588 °,"60 V, 1.5 A, 196000 Hz oscillator, upper shunt, 2249.8 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.409 °,≥45 °,+2.409 °,"60 V, 1.5 A, 196000 Hz oscillator, room shunt, 2261.2 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.586 °,≥45 °,+2.586 °,"60 V, 1.5 A, 196000 Hz oscillator, upper shunt, 2249.7 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, lower phase margin",—,—,47.407 °,≥45 °,+2.407 °,"60 V, 1.5 A, 196000 Hz oscillator, room shunt, 2261.2 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.198 °,≤75 °,+0.802 °,"60 V, 5 A, 204000 Hz oscillator, upper shunt, 1018.3 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.105 °,≤75 °,+0.895 °,"60 V, 5 A, 204000 Hz oscillator, room shunt, 1021.5 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.197 °,≤75 °,+0.803 °,"60 V, 5 A, 204000 Hz oscillator, upper shunt, 1018.3 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+"Native purchasing endpoint, upper phase margin",—,—,74.103 °,≤75 °,+0.897 °,"60 V, 5 A, 204000 Hz oscillator, room shunt, 1021.5 Hz crossover",Pass,results/control/catalog_full/native_catalog_bounds.csv
+Nominal fast crossover / phase margin,1689 Hz,1684 Hz,931.8 Hz / 70.69°,"45–75°, aim near 70°",4.31°,"40 V, 5 A, physical room optical sample",Pass,results/control/nominal/native_loops_and_bias.csv
+Slow precision crossover / phase margin,—,—,3.800 Hz / 92.83°,Report with fast loop closed,,"40 V, 5 A",Reported,results/control/nominal/native_loops_and_bias.csv
+Nominal fast crossover / phase margin,1717 Hz,1718 Hz,955.1 Hz / 71.09°,"45–75°, aim near 70°",3.91°,"50 V, 5 A, physical room optical sample",Pass,results/control/nominal/native_loops_and_bias.csv
+Slow precision crossover / phase margin,—,—,3.800 Hz / 92.83°,Report with fast loop closed,,"50 V, 5 A",Reported,results/control/nominal/native_loops_and_bias.csv
+Fast-loop bandwidth relative to the original design target,1717 Hz,1718 Hz,955.1 Hz,Original 6000 Hz target,-5044.9 Hz,"50 V, 5 A, room temperature. Final report's Layout E design aimed for approximately 1750 Hz.",Historical target,results/control/warm_equivalence/Report_feedback_note.md
+Nominal fast crossover / phase margin,1735 Hz,1729 Hz,974.3 Hz / 71.33°,"45–75°, aim near 70°",3.67°,"60 V, 5 A, physical room optical sample",Pass,results/control/nominal/native_loops_and_bias.csv
+Slow precision crossover / phase margin,—,—,3.800 Hz / 92.83°,Report with fast loop closed,,"60 V, 5 A",Reported,results/control/nominal/native_loops_and_bias.csv
+Smallest terminated-port harmonic margin,—,17.3879379228209,17.406 dB,≥0 dB,+17.406 dB,"40 V, 5 A, receiver, clock 200000.0 Hz, 1.2000 MHz",Pass,results/receiver/receiver_summary.csv
+All-bin Fourier margin,—,—,17.406 dB,≥0 dB,+17.406 dB,"40 V, 5 A, receiver, clock 200000.0 Hz, 1.2000 MHz",Pass,results/receiver/receiver_summary.csv
+"200 kHz, one terminated port",78.587 dBµV,22.479 dBµV,22.481 dBµV,53.61 dBµV average curve,31.130 dB,"40 V, 5 A, receiver, clock 200000.0 Hz",Reported,results/receiver/receiver_summary.csv
+Smallest terminated-port harmonic margin,—,5.554044431582653,5.592 dB,≥0 dB,+5.592 dB,"40 V, 5 A, limiting_receiver, clock 204000.0 Hz, 1.4280 MHz",Pass,results/receiver/receiver_summary.csv
+All-bin Fourier margin,—,—,5.592 dB,≥0 dB,+5.592 dB,"40 V, 5 A, limiting_receiver, clock 204000.0 Hz, 1.4280 MHz",Pass,results/receiver/receiver_summary.csv
+Smallest terminated-port harmonic margin,—,15.038027068348043,15.183 dB,≥0 dB,+15.183 dB,"50 V, 5 A, receiver, clock 200000.0 Hz, 0.4000 MHz",Pass,results/receiver/receiver_summary.csv
+All-bin Fourier margin,—,—,15.183 dB,≥0 dB,+15.183 dB,"50 V, 5 A, receiver, clock 200000.0 Hz, 0.4000 MHz",Pass,results/receiver/receiver_summary.csv
+"200 kHz, one terminated port",87.854 dBµV,31.615 dBµV,31.456 dBµV,53.61 dBµV average curve,22.155 dB,"50 V, 5 A, receiver, clock 200000.0 Hz",Reported,results/receiver/receiver_summary.csv
+Smallest terminated-port harmonic margin,—,6.538748858836982,6.705 dB,≥0 dB,+6.705 dB,"50 V, 5 A, limiting_receiver, clock 204000.0 Hz, 1.2240 MHz",Pass,results/receiver/receiver_summary.csv
+All-bin Fourier margin,—,—,6.705 dB,≥0 dB,+6.705 dB,"50 V, 5 A, limiting_receiver, clock 204000.0 Hz, 1.2240 MHz",Pass,results/receiver/receiver_summary.csv
+Smallest terminated-port harmonic margin,—,15.729538432171488,15.930 dB,≥0 dB,+15.930 dB,"60 V, 5 A, receiver, clock 200000.0 Hz, 0.8000 MHz",Pass,results/receiver/receiver_summary.csv
+All-bin Fourier margin,—,—,15.930 dB,≥0 dB,+15.930 dB,"60 V, 5 A, receiver, clock 200000.0 Hz, 0.8000 MHz",Pass,results/receiver/receiver_summary.csv
+"200 kHz, one terminated port",89.997 dBµV,33.748 dBµV,33.539 dBµV,53.61 dBµV average curve,20.072 dB,"60 V, 5 A, receiver, clock 200000.0 Hz",Reported,results/receiver/receiver_summary.csv
+Smallest terminated-port harmonic margin,—,3.885564495377537,4.167 dB,≥0 dB,+4.167 dB,"60 V, 5 A, limiting_receiver, clock 204000.0 Hz, 1.8360 MHz",Pass,results/receiver/receiver_summary.csv
+All-bin Fourier margin,—,—,4.167 dB,≥0 dB,+4.167 dB,"60 V, 5 A, limiting_receiver, clock 204000.0 Hz, 1.8360 MHz",Pass,results/receiver/receiver_summary.csv
+"Middlebrook separation, output nulled",—,—,21.852 dB,>0 dB,+21.852 dB,"40 V, 5.0 A, 5.298 kHz",Pass,results/impedance/three_impedance_limits.csv
+"Middlebrook separation, current-command held",—,—,21.264 dB,>0 dB,+21.264 dB,"40 V, 5.0 A, 5.300 kHz",Pass,results/impedance/three_impedance_limits.csv
+"Middlebrook separation, duty held",—,—,4.043 dB,>0 dB,+4.043 dB,"40 V, 5.0 A, 5.232 kHz",Pass,results/impedance/three_impedance_limits.csv
+"Middlebrook separation, output nulled",—,—,25.886 dB,>0 dB,+25.886 dB,"50 V, 5.0 A, 5.304 kHz",Pass,results/impedance/three_impedance_limits.csv
+"Middlebrook separation, current-command held",—,—,25.407 dB,>0 dB,+25.407 dB,"50 V, 5.0 A, 5.305 kHz",Pass,results/impedance/three_impedance_limits.csv
+"Middlebrook separation, duty held",—,—,6.741 dB,>0 dB,+6.741 dB,"50 V, 5.0 A, 0.967 kHz",Pass,results/impedance/three_impedance_limits.csv
+"Middlebrook separation, output nulled",—,—,29.883 dB,>0 dB,+29.883 dB,"60 V, 5.0 A, 5.310 kHz",Pass,results/impedance/three_impedance_limits.csv
+"Middlebrook separation, current-command held",—,—,29.753 dB,>0 dB,+29.753 dB,"60 V, 5.0 A, 5.309 kHz",Pass,results/impedance/three_impedance_limits.csv
+"Middlebrook separation, duty held",—,—,8.896 dB,>0 dB,+8.896 dB,"60 V, 2.5 A, 1.177 kHz",Pass,results/impedance/three_impedance_limits.csv
+Filter output to closed-loop converter input impedance,—,—,21.312 dB,>0 dB,+21.312 dB,"40 V, 5.0 A, 5.304 kHz, src6.8uH_30uF_lowdampCold_Lhi",Pass,results/control/closed_input/closed_input_bounds.csv
+Filter output to closed-loop converter input impedance,—,—,25.453 dB,>0 dB,+25.453 dB,"50 V, 5.0 A, 5.304 kHz, src6.8uH_30uF_lowdampCold_Lhi",Pass,results/control/closed_input/closed_input_bounds.csv
+Filter output to closed-loop converter input impedance,—,—,29.772 dB,>0 dB,+29.772 dB,"60 V, 5.0 A, 5.304 kHz, src6.8uH_30uF_lowdampCold_Lhi",Pass,results/control/closed_input/closed_input_bounds.csv
+Signed switched fast-loop phase margin,—,—,70.799°,45–75°,4.201°,"50 V, 5 A, two signed injections, room sample with 16 kHz optical pole",Pass,results/injection/result.json
+Settling time vs original compensation,—,—,10.402 ms,Prefer faster recovery,+8.854 ms vs original,"40 V, nominal, averaged, 4 ms open then 5 A. Original 82 kΩ network on the same board recovered in 1.549 ms",Tradeoff,results/matched-recovery/matched_recovery.csv
+Settling time vs original compensation,—,—,5.784 ms,Prefer faster recovery,+3.718 ms vs original,"40 V, upper_reference, averaged, 4 ms open then 5 A. Original 82 kΩ network on the same board recovered in 2.065 ms",Tradeoff,results/matched-recovery/matched_recovery.csv
+Settling time vs original compensation,—,—,7.077 ms,Prefer faster recovery,+5.536 ms vs original,"50 V, nominal, averaged, 4 ms open then 5 A. Original 82 kΩ network on the same board recovered in 1.540 ms",Tradeoff,results/matched-recovery/matched_recovery.csv
+Settling time vs original compensation,—,—,3.681 ms,Prefer faster recovery,+1.620 ms vs original,"50 V, upper_reference, averaged, 4 ms open then 5 A. Original 82 kΩ network on the same board recovered in 2.061 ms",Tradeoff,results/matched-recovery/matched_recovery.csv
+Settling time vs original compensation,—,—,4.454 ms,Prefer faster recovery,+2.919 ms vs original,"60 V, nominal, averaged, 4 ms open then 5 A. Original 82 kΩ network on the same board recovered in 1.535 ms",Tradeoff,results/matched-recovery/matched_recovery.csv
+Settling time vs original compensation,—,—,3.888 ms,Prefer faster recovery,+1.830 ms vs original,"60 V, upper_reference, averaged, 4 ms open then 5 A. Original 82 kΩ network on the same board recovered in 2.058 ms",Tradeoff,results/matched-recovery/matched_recovery.csv
+Main filter resonance with damping resistors fitted,—,—,7.879 dB at 5.209 kHz,AC voltage gain,,"60 V, 5 A, identical film capacitors and routed returns",Reported,results/damping/resonances.csv
+Film-bank mode with damping resistors fitted,—,—,-6.719 dB at 24.975 kHz,AC voltage gain,,"60 V, 5 A, identical film capacitors and routed returns",Reported,results/damping/resonances.csv
+Main filter resonance with damping resistors shorted,—,—,7.882 dB at 5.209 kHz,AC voltage gain,,"60 V, 5 A, identical film capacitors and routed returns",Reported,results/damping/resonances.csv
+Film-bank mode with damping resistors shorted,—,—,-5.499 dB at 25.099 kHz,AC voltage gain,,"60 V, 5 A, identical film capacitors and routed returns",Reported,results/damping/resonances.csv
+Total film damping resistor loss,—,—,0.0301 µW,Report,,"40 V, 5 A, measured branch RMS currents",Reported,results/damping/resistor_losses.csv
+Total film damping resistor loss,—,—,0.2079 µW,Report,,"50 V, 5 A, measured branch RMS currents",Reported,results/damping/resistor_losses.csv
+Total film damping resistor loss,—,—,0.3120 µW,Report,,"60 V, 5 A, measured branch RMS currents",Reported,results/damping/resistor_losses.csv
+"Worst output capacitor ripple current, C3",—,—,0.330 A,<4.2 A,+3.870 A,"60 V, 5 A, C3 +20% C, 25% of listed ESR; others -20% C, listed ESR, extracted five-way impedance. Rating at 100 kHz and 105 °C",Pass,results/output_bank_and_stress/output_bank_tolerance.csv
+"Worst output capacitor ripple current, C7",—,—,0.275 A,<5.4 A,+5.125 A,"60 V, 5 A, C7 +20% C, 25% of listed ESR; others -20% C, listed ESR, extracted five-way impedance. Rating at 100 kHz and 105 °C",Pass,results/output_bank_and_stress/output_bank_tolerance.csv
+"Worst output capacitor ripple current, C8",—,—,0.265 A,<5.4 A,+5.135 A,"60 V, 5 A, C8 +20% C, 25% of listed ESR; others -20% C, listed ESR, extracted five-way impedance. Rating at 100 kHz and 105 °C",Pass,results/output_bank_and_stress/output_bank_tolerance.csv
+"Worst output capacitor ripple current, C9",—,—,0.197 A,<5.4 A,+5.203 A,"60 V, 5 A, C9 +20% C, 25% of listed ESR; others -20% C, listed ESR, extracted five-way impedance. Rating at 100 kHz and 105 °C",Pass,results/output_bank_and_stress/output_bank_tolerance.csv
+"Worst output capacitor ripple current, C10",—,—,0.206 A,<5.4 A,+5.194 A,"60 V, 5 A, C10 +20% C, 25% of listed ESR; others -20% C, listed ESR, extracted five-way impedance. Rating at 100 kHz and 105 °C",Pass,results/output_bank_and_stress/output_bank_tolerance.csv
+Guarded D1 reverse voltage,—,—,73.821 V,<120 V,+46.179 V,"60 V, 5 A, ST card at 100 °C, 5 nH per half-secondary",Pass,results/output_bank_and_stress/secondary_guard_individual.csv
+Guarded D2 reverse voltage,—,—,73.824 V,<120 V,+46.176 V,"60 V, 5 A, ST card at 100 °C, 5 nH per half-secondary",Pass,results/output_bank_and_stress/secondary_guard_individual.csv
+"Largest forced-switch VDS, Q1",—,—,68.169 V,<200 V,+131.831 V,"60 V, fitted_SS14, A_125_2_2_2_mirror; larger of die and terminal voltage",Pass,results/output_bank_and_stress/forced_Q1_Q4_60V.csv
+"Largest forced-switch VDS, Q2",—,—,71.071 V,<200 V,+128.929 V,"60 V, recovery, A_25_4_2_2; larger of die and terminal voltage",Pass,results/output_bank_and_stress/forced_Q1_Q4_60V.csv
+"Largest forced-switch VDS, Q3",—,—,68.940 V,<200 V,+131.060 V,"60 V, recovery, B_125_4_1_2_mirror; larger of die and terminal voltage",Pass,results/output_bank_and_stress/forced_Q1_Q4_60V.csv
+"Largest forced-switch VDS, Q4",—,—,70.519 V,<200 V,+129.481 V,"60 V, fitted_SS14, B_125_4_2_2_allhot; larger of die and terminal voltage",Pass,results/output_bank_and_stress/forced_Q1_Q4_60V.csv
+"Highest observed Q1 voltage, all 60 V fixtures",—,—,68.169 V,<200 V,+131.831 V,"Forced commutation, fitted_SS14/A_125_2_2_2_mirror",Pass,results/output_bank_and_stress/high_line_device_envelope.csv
+"Highest observed Q2 voltage, all 60 V fixtures",—,—,71.071 V,<200 V,+128.929 V,"Forced commutation, recovery/A_25_4_2_2",Pass,results/output_bank_and_stress/high_line_device_envelope.csv
+"Highest observed Q3 voltage, all 60 V fixtures",—,—,68.940 V,<200 V,+131.060 V,"Forced commutation, recovery/B_125_4_1_2_mirror",Pass,results/output_bank_and_stress/high_line_device_envelope.csv
+"Highest observed Q4 voltage, all 60 V fixtures",—,—,70.519 V,<200 V,+129.481 V,"Forced commutation, fitted_SS14/B_125_4_2_2_allhot",Pass,results/output_bank_and_stress/high_line_device_envelope.csv
+"Highest observed D1 voltage, all 60 V fixtures",—,—,73.920 V,<120 V,+46.080 V,"Warmed full converter, smooth rectifier, 39.9–40.0 ms, 5 A, 415.52 µH magnetizing / 1.61856 µH total leakage, 0.66 V / 14 mΩ rectifier, 55 ns maximum step",Pass,results/output_bank_and_stress/high_line_device_envelope.csv
+"Highest observed D2 voltage, all 60 V fixtures",—,—,73.926 V,<120 V,+46.074 V,"Warmed full converter, smooth rectifier, 39.9–40.0 ms, 5 A, 415.52 µH magnetizing / 1.61856 µH total leakage, 0.66 V / 14 mΩ rectifier, 55 ns maximum step",Pass,results/output_bank_and_stress/high_line_device_envelope.csv
+Switch edge average_10_90_V_per_ns at package,—,—,1.525 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"40 V, Q2, fitted_SS14, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge raw_rising_peak_inside_traversal_V_per_ns at package,—,—,2.753 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"40 V, Q2, fitted_SS14, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge average_10_90_V_per_ns at die,—,—,2.041 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"40 V, Q2, fitted_SS14, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge raw_rising_peak_inside_traversal_V_per_ns at die,—,—,2.854 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"40 V, Q2, fitted_SS14, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge average_10_90_V_per_ns at package,—,—,1.651 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"50 V, Q2, fitted_SS14, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge raw_rising_peak_inside_traversal_V_per_ns at package,—,—,3.100 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"50 V, Q2, fitted_SS14, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge average_10_90_V_per_ns at die,—,—,2.169 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"50 V, Q2, fitted_SS14, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge raw_rising_peak_inside_traversal_V_per_ns at die,—,—,3.072 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"50 V, Q2, fitted_SS14, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge average_10_90_V_per_ns at package,—,—,1.852 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"60 V, Q2, recovery, A_125_2_2_2_mirror. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge raw_rising_peak_inside_traversal_V_per_ns at package,—,—,3.513 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"60 V, Q1, recovery, A_125_2_2_2. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge average_10_90_V_per_ns at die,—,—,2.267 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"60 V, Q3, recovery, B_25_2_2_2. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Switch edge raw_rising_peak_inside_traversal_V_per_ns at die,—,—,3.394 V/ns,12 V/ns ST diode-recovery rating at its specified test conditions,,"60 V, Q3, recovery, B_25_2_2_2. Current slew differs from the datasheet test",Conditional rating,results/output_bank_and_stress/forced_slew/recovery_edge_envelope.csv
+Transformer positive / negative volt-seconds,—,—,179.5260 / -179.0700 Vµs,Report worst imbalance,Net +0.4560 Vµs,"40 V, 5 A, full cycle starting at 39.93 ms",Reported,results/power/transformer_volt_seconds.csv
+Transformer positive / negative volt-seconds,—,—,179.1090 / -179.4260 Vµs,Report worst imbalance,Net -0.3170 Vµs,"50 V, 5 A, full cycle starting at 39.949999999999996 ms",Reported,results/power/transformer_volt_seconds.csv
+Transformer positive / negative volt-seconds,—,—,179.3380 / -179.0500 Vµs,Report worst imbalance,Net +0.2880 Vµs,"60 V, 5 A, full cycle starting at 39.96 ms",Reported,results/power/transformer_volt_seconds.csv
+Peak device voltage Q1,—,—,39.753 V,<200 V,+160.247 V,"40 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q2,—,—,40.436 V,<200 V,+159.564 V,"40 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q3,—,—,39.755 V,<200 V,+160.245 V,"40 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q4,—,—,40.476 V,<200 V,+159.524 V,"40 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage D1,—,—,44.997 V,<120 V,+75.003 V,"40 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage D2,—,—,45.005 V,<120 V,+74.995 V,"40 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q1,—,—,49.762 V,<200 V,+150.238 V,"50 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q2,—,—,50.373 V,<200 V,+149.626 V,"50 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q3,—,—,49.761 V,<200 V,+150.239 V,"50 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q4,—,—,50.373 V,<200 V,+149.627 V,"50 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage D1,—,—,54.451 V,<120 V,+65.549 V,"50 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage D2,—,—,54.451 V,<120 V,+65.549 V,"50 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q1,—,—,59.769 V,<200 V,+140.231 V,"60 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q2,—,—,60.327 V,<200 V,+139.673 V,"60 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q3,—,—,59.769 V,<200 V,+140.231 V,"60 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage Q4,—,—,60.325 V,<200 V,+139.675 V,"60 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage D1,—,—,65.931 V,<120 V,+54.069 V,"60 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Peak device voltage D2,—,—,65.928 V,<120 V,+54.072 V,"60 V, 5 A; regulated switching",Pass,results/power/device_stress.csv
+Estimated junction temperature Q1,—,—,51.121 °C,<125 °C,+73.879 °C,"40 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q2,—,—,51.126 °C,<125 °C,+73.874 °C,"40 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q3,—,—,51.124 °C,<125 °C,+73.876 °C,"40 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q4,—,—,51.120 °C,<125 °C,+73.880 °C,"40 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature D1,—,—,103.355 °C,<125 °C,+21.645 °C,"40 V, 5 A; calculated, 50 °C local air, 10 K/W shared sink, 8 K/W per insulating interface",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature D2,—,—,103.353 °C,<125 °C,+21.647 °C,"40 V, 5 A; calculated, 50 °C local air, 10 K/W shared sink, 8 K/W per insulating interface",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q1,—,—,52.484 °C,<125 °C,+72.516 °C,"50 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q2,—,—,52.273 °C,<125 °C,+72.727 °C,"50 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q3,—,—,52.464 °C,<125 °C,+72.536 °C,"50 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q4,—,—,52.263 °C,<125 °C,+72.737 °C,"50 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature D1,—,—,102.499 °C,<125 °C,+22.501 °C,"50 V, 5 A; calculated, 50 °C local air, 10 K/W shared sink, 8 K/W per insulating interface",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature D2,—,—,102.499 °C,<125 °C,+22.501 °C,"50 V, 5 A; calculated, 50 °C local air, 10 K/W shared sink, 8 K/W per insulating interface",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q1,—,—,52.771 °C,<125 °C,+72.229 °C,"60 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q2,—,—,52.275 °C,<125 °C,+72.725 °C,"60 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q3,—,—,52.738 °C,<125 °C,+72.262 °C,"60 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature Q4,—,—,52.245 °C,<125 °C,+72.755 °C,"60 V, 5 A; calculated, 1 m/s duct inlet at 50 °C",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature D1,—,—,101.825 °C,<125 °C,+23.175 °C,"60 V, 5 A; calculated, 50 °C local air, 10 K/W shared sink, 8 K/W per insulating interface",Pass,results/power/thermal_estimates.csv
+Estimated junction temperature D2,—,—,101.825 °C,<125 °C,+23.175 °C,"60 V, 5 A; calculated, 50 °C local air, 10 K/W shared sink, 8 K/W per insulating interface",Pass,results/power/thermal_estimates.csv
+ETD34 peak flux density,—,—,70.268 mT,<150 mT,+79.732 mT,"40 V, 5 A",Pass,results/power/magnetics.csv
+ETD34 peak flux density,—,—,70.078 mT,<150 mT,+79.922 mT,"50 V, 5 A",Pass,results/power/magnetics.csv
+ETD34 peak flux density,—,—,70.087 mT,<150 mT,+79.913 mT,"60 V, 5 A",Pass,results/power/magnetics.csv
+ETD29 peak-to-peak ripple,0.406 A,—,0.467 A,Report,,"40 V, 5 A",Reported,results/power/magnetics.csv
+ETD29 peak-to-peak ripple,1.403 A,—,1.650 A,Report,,"50 V, 5 A",Reported,results/power/magnetics.csv
+ETD29 peak-to-peak ripple,2.063 A,—,2.435 A,Report,,"60 V, 5 A",Reported,results/power/magnetics.csv
+ETD29 full-load peak current,—,—,5.229 A,<8.5 A,+3.271 A,"40 V, 5 A",Pass,results/power/magnetics.csv
+ETD29 full-load peak current,—,—,5.824 A,<8.5 A,+2.676 A,"50 V, 5 A",Pass,results/power/magnetics.csv
+ETD29 full-load peak current,—,—,6.224 A,<8.5 A,+2.276 A,"60 V, 5 A",Pass,results/power/magnetics.csv
+ETD29 peak flux density,—,—,129.391 mT,<300 mT,+170.609 mT,"40 V, 5 A",Pass,results/power/magnetics.csv
+ETD29 peak flux density,—,—,143.343 mT,<300 mT,+156.657 mT,"50 V, 5 A",Pass,results/power/magnetics.csv
+ETD29 peak flux density,—,—,152.583 mT,<300 mT,+147.417 mT,"60 V, 5 A",Pass,results/power/magnetics.csv
+Compensation ramp slope,—,—,22.500 mV/µs,Report,,"40 V, 5 A",Reported,results/power/current_sense.csv
+Compensation ramp slope,—,—,22.500 mV/µs,Report,,"50 V, 5 A",Reported,results/power/current_sense.csv
+Compensation ramp slope,—,—,22.500 mV/µs,Report,,"60 V, 5 A",Reported,results/power/current_sense.csv
+Current sense headroom,—,—,0.261 V,>0 V,+0.261 V,"40 V, 5 A",Pass,results/power/current_sense.csv
+Current sense headroom,—,—,0.203 V,>0 V,+0.203 V,"50 V, 5 A",Pass,results/power/current_sense.csv
+Current sense headroom,—,—,0.167 V,>0 V,+0.167 V,"60 V, 5 A",Pass,results/power/current_sense.csv
+Estimated two-supply efficiency,85.763%,85.545%,86.253 %,Report,,"40 V, 5 A",Reported,results/power/two_supply_efficiency.csv
+Estimated two-supply efficiency,84.912%,84.689%,85.322 %,Report,,"50 V, 5 A",Reported,results/power/two_supply_efficiency.csv
+Estimated two-supply efficiency,84.485%,84.259%,84.878 %,Report,,"60 V, 5 A",Reported,results/power/two_supply_efficiency.csv
+ETD34 bipolar flux swing,—,—,140.342 mT,≤300 mT,+159.658 mT,"40 V, 5 A, settled native switched waveform",Pass,results/power/magnetics.csv
+ETD29 peak-to-ripple current ratio,—,—,11.19,"Mini 2 winding design guide, 2–3 at the design point",,"40 V, 5 A, settled native switched waveform",Reported,results/power/magnetics.csv
+ETD34 bipolar flux swing,—,—,140.090 mT,≤300 mT,+159.910 mT,"50 V, 5 A, settled native switched waveform",Pass,results/power/magnetics.csv
+ETD29 peak-to-ripple current ratio,—,—,3.53,"Mini 2 winding design guide, 2–3 at the design point",,"50 V, 5 A, settled native switched waveform",Reported,results/power/magnetics.csv
+ETD34 bipolar flux swing,—,—,139.934 mT,≤300 mT,+160.066 mT,"60 V, 5 A, settled native switched waveform",Pass,results/power/magnetics.csv
+ETD29 peak-to-ripple current ratio,—,—,2.56,"Mini 2 winding design guide, 2–3 at the design point",,"60 V, 5 A, settled native switched waveform",Reported,results/power/magnetics.csv
+Current-sense shunt / amplifier / artificial ramp,—,—,228.41 mV / 0.2056 V / 112.50 mV p–p,Measured at the settled operating point,,"40 V, 5 A",Reported,results/power/current_sense.csv
+Current-sense shunt / amplifier / artificial ramp,—,—,229.00 mV / 0.2249 V / 112.50 mV p–p,Measured at the settled operating point,,"50 V, 5 A",Reported,results/power/current_sense.csv
+Current-sense shunt / amplifier / artificial ramp,—,—,242.33 mV / 0.2371 V / 112.50 mV p–p,Measured at the settled operating point,,"60 V, 5 A",Reported,results/power/current_sense.csv
+ETD29 incremental inductance model at hot bias,—,—,9.720000 µH,9.72 µH hot design floor,+0.000000 µH,"released cubic, 6.50 A, 100 °C design condition",Model input,results/choke-hot-floor/L1_hot_floor_fit.csv
+ETD29 incremental inductance model at hot bias,—,—,9.720000 µH,9.72 µH hot design floor,+0.000000 µH,"exact two-floor law, 6.50 A, 100 °C design condition",Model input,results/choke-hot-floor/L1_hot_floor_fit.csv
+ETD29 incremental inductance model at hot bias,—,—,9.139590 µH,9.14 µH hot design floor,-0.000410 µH,"released cubic, 8.50 A, 100 °C design condition",Model input,results/choke-hot-floor/L1_hot_floor_fit.csv
+ETD29 calculated flux density at 8.50 A,—,—,203.188 mT,≤300 mT,+96.812 mT,"released cubic, six turns, minimum core area",Pass,results/choke-hot-floor/L1_hot_floor_fit.csv
+ETD29 incremental inductance model at hot bias,—,—,9.140000 µH,9.14 µH hot design floor,+0.000000 µH,"exact two-floor law, 8.50 A, 100 °C design condition",Model input,results/choke-hot-floor/L1_hot_floor_fit.csv
+ETD29 calculated flux density at 8.50 A,—,—,203.188 mT,≤300 mT,+96.812 mT,"exact two-floor law, six turns, minimum core area",Pass,results/choke-hot-floor/L1_hot_floor_fit.csv
+Complete overload peak at the magnetic-model bounds,—,—,8.260 A,<8.5 A,+0.240 A,"60 V, 1.20 Ω overload, conservative_cubic",Pass,results/choke-hot-floor/L1_floor_overload_comparison.csv
+Complete overload peak at the magnetic-model bounds,—,—,8.260 A,<8.5 A,+0.240 A,"60 V, 1.20 Ω overload, two_floor",Pass,results/choke-hot-floor/L1_floor_overload_comparison.csv

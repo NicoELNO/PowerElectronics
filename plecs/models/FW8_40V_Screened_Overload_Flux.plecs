@@ -1,0 +1,3240 @@
+Plecs {
+Name "FW8_40V_Screened_Overload_Flux"
+Version "4.7"
+CircuitModel "ContStateSpace"
+StartTime "0"
+TimeSpan "0.009"
+Solver "radau"
+MaxStep "4e-7"
+InitStep "-1"
+FixedStep "1e-8"
+Refine "2"
+ZCStepSize "1e-12"
+RelTol "1e-6"
+AbsTol "-1"
+InitializationCommands "Vin=40.034; dt=6.25e-9; removal=.005; restoration=.009;"
+Terminal {
+Type Output
+Index "1"
+}
+Terminal {
+Type Output
+Index "2"
+}
+Terminal {
+Type Output
+Index "3"
+}
+Terminal {
+Type Output
+Index "4"
+}
+Terminal {
+Type Output
+Index "5"
+}
+Terminal {
+Type Output
+Index "6"
+}
+Terminal {
+Type Output
+Index "7"
+}
+Terminal {
+Type Output
+Index "8"
+}
+Terminal {
+Type Output
+Index "9"
+}
+Terminal {
+Type Output
+Index "10"
+}
+Terminal {
+Type Output
+Index "11"
+}
+Terminal {
+Type Output
+Index "12"
+}
+Terminal {
+Type Output
+Index "13"
+}
+Terminal {
+Type Output
+Index "14"
+}
+Terminal {
+Type Output
+Index "15"
+}
+Terminal {
+Type Output
+Index "16"
+}
+Terminal {
+Type Output
+Index "17"
+}
+Terminal {
+Type Output
+Index "18"
+}
+Terminal {
+Type Output
+Index "19"
+}
+Terminal {
+Type Output
+Index "20"
+}
+Terminal {
+Type Output
+Index "21"
+}
+Terminal {
+Type Output
+Index "22"
+}
+Terminal {
+Type Output
+Index "23"
+}
+Schematic {
+Location [35, 65; 1545, 685]
+ZoomFactor 0.94
+SliderPosition [0, 0]
+ShowBrowser off
+BrowserWidth 120
+Component {
+Type DCVoltageSource
+Name "J1"
+Show on
+Position [55, 220]
+Direction down
+Flipped on
+LabelPosition west
+Parameter {
+Variable "V"
+Value "Vin"
+Show on
+}
+
+}
+Component {
+Type Subsystem
+Name "Input filter"
+Show on
+Position [150, 105]
+Direction up
+Flipped off
+LabelPosition south
+Frame [-45, -25; 45, 25]
+SampleTime "-1"
+MaskIconFrame on
+MaskIconOpaque off
+MaskIconRotates on
+Terminal {
+Type Port
+Position [-50, 0]
+Direction left
+}
+Terminal {
+Type Port
+Position [50, 0]
+Direction right
+}
+Terminal {
+Type Port
+Position [0, 30]
+Direction down
+}
+Schematic {
+Location [35, 65; 935, 500]
+ZoomFactor 1
+SliderPosition [0, 0]
+ShowBrowser off
+BrowserWidth 120
+Component {
+Type Port
+Name "IN"
+Show on
+Position [35, 125]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Port
+Name "BUS"
+Show on
+Position [825, 125]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "2"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Port
+Name "AGND"
+Show on
+Position [35, 330]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "3"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Inductor
+Name "LCON1"
+Show on
+Position [115, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "L"
+Value "1.4939094918209859e-06"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "1.7"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "Winding and copper"
+Show on
+Position [205, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "2.988161e-3"
+Show off
+}
+
+}
+Component {
+Type Diode
+Name "DCON1"
+Show on
+Position [150, 65]
+Direction right
+Flipped off
+LabelPosition north
+Parameter {
+Variable "Vf"
+Value "0.7"
+Show off
+}
+Parameter {
+Variable "Ron"
+Value "0.028"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RPRE1"
+Show on
+Position [335, 65]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "10"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "QBP1 on"
+Show on
+Position [300, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "2.30e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "QBP2 on"
+Show on
+Position [365, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "2.30e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "Rroute"
+Show on
+Position [430, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "2.325955e-3"
+Show off
+}
+
+}
+Component {
+Type DCVoltageSource
+Name "QB1 forward drop"
+Show on
+Position [495, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "V"
+Value "0.045"
+Show off
+}
+
+}
+Component {
+Type Inductor
+Name "LFIL1"
+Show on
+Position [700, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "L"
+Value "6.804234e-6"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "1.673"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "LFIL1 path"
+Show on
+Position [765, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.0149207"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RFD1"
+Show on
+Position [555, 165]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "15e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR1"
+Show on
+Position [555, 215]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.02447235"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "CFD1"
+Show on
+Position [555, 275]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "10e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "39.91635"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RFD2"
+Show on
+Position [610, 165]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "15e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR2"
+Show on
+Position [610, 215]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.02452749"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "CFD2"
+Show on
+Position [610, 275]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "10e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "39.91635"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RFD3"
+Show on
+Position [665, 165]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "15e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR3"
+Show on
+Position [665, 215]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.02545291"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "CFD3"
+Show on
+Position [665, 275]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "10e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "39.91635"
+Show off
+}
+
+}
+Connection {
+Type Wire
+SrcComponent "IN"
+SrcTerminal 1
+Points [65, 125]
+Branch {
+DstComponent "LCON1"
+DstTerminal 1
+}
+Branch {
+Points [65, 65]
+DstComponent "DCON1"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "LCON1"
+SrcTerminal 2
+DstComponent "Winding and copper"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "Winding and copper"
+SrcTerminal 2
+Points [250, 125]
+Branch {
+DstComponent "QBP1 on"
+DstTerminal 1
+}
+Branch {
+Points [250, 65]
+Branch {
+DstComponent "RPRE1"
+DstTerminal 1
+}
+Branch {
+DstComponent "DCON1"
+DstTerminal 1
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "QBP1 on"
+SrcTerminal 2
+DstComponent "QBP2 on"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "QBP2 on"
+SrcTerminal 2
+DstComponent "Rroute"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "Rroute"
+SrcTerminal 2
+Points [465, 125]
+Branch {
+DstComponent "QB1 forward drop"
+DstTerminal 1
+}
+Branch {
+Points [465, 65]
+DstComponent "RPRE1"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "LFIL1"
+SrcTerminal 2
+DstComponent "LFIL1 path"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "LFIL1 path"
+SrcTerminal 2
+DstComponent "BUS"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "RFD1"
+SrcTerminal 2
+DstComponent "ESR1"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR1"
+SrcTerminal 2
+DstComponent "CFD1"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "RFD2"
+SrcTerminal 2
+DstComponent "ESR2"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR2"
+SrcTerminal 2
+DstComponent "CFD2"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "RFD3"
+SrcTerminal 2
+DstComponent "ESR3"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR3"
+SrcTerminal 2
+DstComponent "CFD3"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "QB1 forward drop"
+SrcTerminal 2
+Points [530, 125; 555, 125]
+Branch {
+DstComponent "RFD1"
+DstTerminal 1
+}
+Branch {
+Points [610, 125]
+Branch {
+DstComponent "RFD2"
+DstTerminal 1
+}
+Branch {
+Points [665, 125]
+Branch {
+DstComponent "RFD3"
+DstTerminal 1
+}
+Branch {
+Points [680, 125]
+DstComponent "LFIL1"
+DstTerminal 1
+}
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "AGND"
+SrcTerminal 1
+Points [60, 330; 555, 330]
+Branch {
+DstComponent "CFD1"
+DstTerminal 2
+}
+Branch {
+Points [610, 330]
+Branch {
+DstComponent "CFD2"
+DstTerminal 2
+}
+Branch {
+Points [665, 330]
+DstComponent "CFD3"
+DstTerminal 2
+}
+}
+}
+Annotation {
+Name "<html><body><p><b>Input filter and conducting precharge path</b></p></body></html>"
+Position [375, 25]
+}
+Annotation {
+Name "<html><body><p>QBP1 and QBP2 use their hot on-resistance. Each RFD is 15 mOhm. ESR1-3 include branch copper.</p></body></html>"
+Position [423, 370]
+}
+}
+}
+Component {
+Type Subsystem
+Name "DC link"
+Show on
+Position [245, 190]
+Direction up
+Flipped off
+LabelPosition south
+Frame [-27, -22; 27, 22]
+SampleTime "-1"
+MaskIconFrame on
+MaskIconOpaque off
+MaskIconRotates on
+Terminal {
+Type Port
+Position [0, -27]
+Direction up
+}
+Terminal {
+Type Port
+Position [0, 27]
+Direction down
+}
+Schematic {
+Location [35, 65; 435, 355]
+ZoomFactor 1
+SliderPosition [0, 0]
+ShowBrowser off
+BrowserWidth 120
+Component {
+Type Port
+Name "+"
+Show on
+Position [35, 70]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Port
+Name "-"
+Show on
+Position [35, 225]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "2"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C1"
+Show on
+Position [120, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.084"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C1"
+Show on
+Position [120, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "100e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "40"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C5"
+Show on
+Position [210, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.010"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C5"
+Show on
+Position [210, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "5.4e-07"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "40"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C6"
+Show on
+Position [300, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.010"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C6"
+Show on
+Position [300, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "5.4e-07"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "40"
+Show off
+}
+
+}
+Connection {
+Type Wire
+SrcComponent "ESR C1"
+SrcTerminal 2
+DstComponent "C1"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C5"
+SrcTerminal 2
+DstComponent "C5"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C6"
+SrcTerminal 2
+DstComponent "C6"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "+"
+SrcTerminal 1
+Points [60, 70; 120, 70]
+Branch {
+DstComponent "ESR C1"
+DstTerminal 1
+}
+Branch {
+Points [210, 70]
+Branch {
+DstComponent "ESR C5"
+DstTerminal 1
+}
+Branch {
+Points [300, 70]
+DstComponent "ESR C6"
+DstTerminal 1
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "-"
+SrcTerminal 1
+Points [60, 225; 120, 225]
+Branch {
+DstComponent "C1"
+DstTerminal 2
+}
+Branch {
+Points [210, 225]
+Branch {
+DstComponent "C5"
+DstTerminal 2
+}
+Branch {
+Points [300, 225]
+DstComponent "C6"
+DstTerminal 2
+}
+}
+}
+}
+}
+Component {
+Type Resistor
+Name "RC13"
+Show on
+Position [365, 335]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.099"
+Show off
+}
+
+}
+Component {
+Type MosfetWithDiode
+Name "Q1"
+Show on
+Position [350, 155]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "Ron"
+Value "0.09"
+Show off
+}
+Parameter {
+Variable "s_init"
+Value "0"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Gate Q1"
+Show off
+Position [290, 155]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G14"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type MosfetWithDiode
+Name "Q2"
+Show on
+Position [350, 265]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "Ron"
+Value "0.09"
+Show off
+}
+Parameter {
+Variable "s_init"
+Value "0"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Gate Q2"
+Show off
+Position [290, 265]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G23"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type MosfetWithDiode
+Name "Q3"
+Show on
+Position [515, 155]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "Ron"
+Value "0.09"
+Show off
+}
+Parameter {
+Variable "s_init"
+Value "0"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Gate Q3"
+Show off
+Position [455, 155]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G23"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type MosfetWithDiode
+Name "Q4"
+Show on
+Position [515, 265]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "Ron"
+Value "0.09"
+Show off
+}
+Parameter {
+Variable "s_init"
+Value "0"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Gate Q4"
+Show off
+Position [455, 265]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G14"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "T1 primary R"
+Show on
+Position [585, 180]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.073786"
+Show off
+}
+
+}
+Component {
+Type Inductor
+Name "T1 leakage"
+Show on
+Position [665, 180]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "L"
+Value "1.618555e-6"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Transformer
+Name "T1 ETD34"
+Show on
+Position [760, 220]
+Direction right
+Flipped on
+LabelPosition south
+Parameter {
+Variable "Windings"
+Value "[1 2]"
+Show off
+}
+Parameter {
+Variable "n"
+Value "[14 5 5]"
+Show on
+}
+Parameter {
+Variable "Polarity"
+Value "+"
+Show off
+}
+Parameter {
+Variable "Lm"
+Value "415.52e-6"
+Show off
+}
+Parameter {
+Variable "im0"
+Value "-0.3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "S1 winding"
+Show on
+Position [855, 155]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.010234"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "S2 winding"
+Show on
+Position [855, 280]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.010966"
+Show off
+}
+
+}
+Component {
+Type Diode
+Name "D1"
+Show on
+Position [975, 155]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "Vf"
+Value "0.66"
+Show off
+}
+Parameter {
+Variable "Ron"
+Value "0.014"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Diode
+Name "D2"
+Show on
+Position [975, 280]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "Vf"
+Value "0.66"
+Show off
+}
+Parameter {
+Variable "Ron"
+Value "0.014"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RSN1"
+Show on
+Position [905, 190]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "22"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "CSN1"
+Show on
+Position [905, 240]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "680e-12"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type SatInductor
+Name "L1 ETD29"
+Show on
+Position [1070, 190]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "I"
+Value "[0 0.50011784416132 1.0009427532905 1.5031817923556 2.0075420263243 2.5147305201647 3.0254543388447 3.540420547332 4.0603362105947 4.3223710455693 4.5859083936007 4.8510366378099 5.1178441613178 5.3864193472456 5.656850578714 5.9292262388443 6.2036347107572 6.3139870846407 6.4246845062285 6.5357326320403 6.647137118596 6.7589036224153 6.8710378000179 6.9835453079235 7.0964318026519 7.2097029407229 7.3233643786561 7.4374217729714 7.5518807801885 7.666747056827 7.7820262594069 7.8977240444477 8.0138460684693 8.1303979879913 8.2473854595336 8.3648141396159 8.4826896847579 8.6010177514793 8.7198039962999 8.8390540757395 8.9587736463178 9.0789683645545 9.3815710520628 9.6872671488056 10.308293102479 10.942753290543 12.254804629712 13.629077686058]"
+Show off
+}
+Parameter {
+Variable "Phi"
+Value "[0 5.4e-06 1.08e-05 1.62e-05 2.16e-05 2.7e-05 3.24e-05 3.78e-05 4.32e-05 4.59e-05 4.86e-05 5.13e-05 5.4e-05 5.67e-05 5.94e-05 6.21e-05 6.48e-05 6.588e-05 6.696e-05 6.804e-05 6.912e-05 7.02e-05 7.128e-05 7.236e-05 7.344e-05 7.452e-05 7.56e-05 7.668e-05 7.776e-05 7.884e-05 7.992e-05 8.1e-05 8.208e-05 8.316e-05 8.424e-05 8.532e-05 8.64e-05 8.748e-05 8.856e-05 8.964e-05 9.072e-05 9.18e-05 9.45e-05 9.72e-05 0.0001026 0.000108 0.0001188 0.0001296]"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "5"
+Show off
+}
+}
+Component {
+Type Resistor
+Name "L1 winding"
+Show on
+Position [1150, 190]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.0062"
+Show off
+}
+
+}
+Component {
+Type Ammeter
+Name "L1 current"
+Show on
+Position [1210, 190]
+Direction left
+Flipped off
+LabelPosition south
+
+}
+Component {
+Type Subsystem
+Name "Output bank"
+Show on
+Position [1275, 260]
+Direction up
+Flipped off
+LabelPosition south
+Frame [-37, -24; 37, 24]
+SampleTime "-1"
+MaskIconFrame on
+MaskIconOpaque off
+MaskIconRotates on
+Terminal {
+Type Port
+Position [0, -29]
+Direction up
+}
+Terminal {
+Type Port
+Position [0, 29]
+Direction down
+}
+Schematic {
+Location [35, 65; 615, 355]
+ZoomFactor 1
+SliderPosition [0, 0]
+ShowBrowser off
+BrowserWidth 120
+Component {
+Type Port
+Name "+"
+Show on
+Position [35, 70]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Port
+Name "-"
+Show on
+Position [35, 225]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "2"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C3"
+Show on
+Position [120, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.013"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C3"
+Show on
+Position [120, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "0.00012"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12.0109666390181"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C7"
+Show on
+Position [210, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.012"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C7"
+Show on
+Position [210, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "560e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12.0109666390181"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C8"
+Show on
+Position [300, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.012"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C8"
+Show on
+Position [300, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "560e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12.0109666390181"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C9"
+Show on
+Position [390, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.012"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C9"
+Show on
+Position [390, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "560e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12.0109666390181"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C10"
+Show on
+Position [480, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.012"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C10"
+Show on
+Position [480, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "560e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12.0109666390181"
+Show off
+}
+
+}
+Connection {
+Type Wire
+SrcComponent "ESR C3"
+SrcTerminal 2
+DstComponent "C3"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C7"
+SrcTerminal 2
+DstComponent "C7"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C8"
+SrcTerminal 2
+DstComponent "C8"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C9"
+SrcTerminal 2
+DstComponent "C9"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C10"
+SrcTerminal 2
+DstComponent "C10"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "+"
+SrcTerminal 1
+Points [60, 70; 120, 70]
+Branch {
+DstComponent "ESR C3"
+DstTerminal 1
+}
+Branch {
+Points [210, 70]
+Branch {
+DstComponent "ESR C7"
+DstTerminal 1
+}
+Branch {
+Points [300, 70]
+Branch {
+DstComponent "ESR C8"
+DstTerminal 1
+}
+Branch {
+Points [390, 70]
+Branch {
+DstComponent "ESR C9"
+DstTerminal 1
+}
+Branch {
+Points [480, 70]
+DstComponent "ESR C10"
+DstTerminal 1
+}
+}
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "-"
+SrcTerminal 1
+Points [60, 225; 120, 225]
+Branch {
+DstComponent "C3"
+DstTerminal 2
+}
+Branch {
+Points [210, 225]
+Branch {
+DstComponent "C7"
+DstTerminal 2
+}
+Branch {
+Points [300, 225]
+Branch {
+DstComponent "C8"
+DstTerminal 2
+}
+Branch {
+Points [390, 225]
+Branch {
+DstComponent "C9"
+DstTerminal 2
+}
+Branch {
+Points [480, 225]
+DstComponent "C10"
+DstTerminal 2
+}
+}
+}
+}
+}
+}
+}
+
+Component {
+Type Voltmeter
+Name "J2 voltage"
+Show off
+Position [1450, 260]
+Direction up
+Flipped off
+LabelPosition west
+
+}
+Component {
+Type Goto
+Name "Send L1 current"
+Show off
+Position [1240, 140]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "IL"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Goto
+Name "Send J2 voltage"
+Show off
+Position [1510, 260]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "VOUT"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+
+Component {
+Type Goto
+Name "Send G14"
+Show off
+Position [220, 450]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G14"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+
+Component {
+Type Goto
+Name "Send G23"
+Show off
+Position [220, 500]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G23"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Scope
+Name "J2 and L1"
+Show on
+Position [1370, 465]
+Direction up
+Flipped off
+LabelPosition south
+Frame [-20, -20; 20, 20]
+Location [80, 90; 850, 580]
+Axes "2"
+TimeRange "0.0"
+SingleTimeAxis "1"
+Open "0"
+SampleLimit "0"
+Axis {
+Name "J2 voltage / V"
+AutoScale 1
+MinValue 0
+MaxValue 1
+Signals {}
+SignalTypes [ ]
+}
+Axis {
+Name "L1 current / A"
+AutoScale 1
+MinValue 0
+MaxValue 1
+Signals {}
+SignalTypes [ ]
+}
+
+}
+Component {
+Type From
+Name "Observe VOUT"
+Show off
+Position [1040, 445]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "VOUT"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "VOUT data"
+Show on
+Position [1170, 465]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Observe IL"
+Show off
+Position [1040, 495]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "IL"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "IL data"
+Show on
+Position [1170, 515]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "2"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type CurrentSource
+Name "J2 load"
+Show on
+Position [1380, 260]
+Direction down
+Flipped off
+LabelPosition south
+
+
+}
+Component {
+Type Voltmeter
+Name "Primary shunt"
+Show on
+Position [420, 340]
+Direction up
+Flipped off
+LabelPosition south
+
+
+}
+Component {
+Type From
+Name "J2 FB"
+Show on
+Position [90, 610]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "VOUT"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Constant
+Name "Command injection"
+Show on
+Position [65, 705]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Value"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type CScript
+Name "FW8 control and protection"
+Show on
+Position [270, 660]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "NumInputs"
+Value "[1 1 1]"
+Show off
+}
+Parameter {
+Variable "NumOutputs"
+Value "[1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]"
+Show off
+}
+Parameter {
+Variable "NumContStates"
+Value "0"
+Show off
+}
+Parameter {
+Variable "NumDiscStates"
+Value "1"
+Show off
+}
+Parameter {
+Variable "NumZCSignals"
+Value "0"
+Show off
+}
+Parameter {
+Variable "DirectFeedthrough"
+Value "0"
+Show off
+}
+Parameter {
+Variable "Ts"
+Value "dt"
+Show off
+}
+Parameter {
+Variable "Parameters"
+Value "dt,removal,restoration"
+Show off
+}
+Parameter {
+Variable "RuntimeCheck"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Declarations"
+Value "/* 40 V overload corner, directly extracted from the archived ngspice PWL. */\nstatic const double ifdata[] = {0,0.00010015568765382,0.000101052734583,0.00010195781593552,0.00010287100367187,0.00010379237039709,0.00010472198936651,0.00010565993449154,0.00010660628034562,0.00010756110217009,0.00010852447588017,0.00010949647807107,0.00011047718602397,0.00011146667771225,0.00011246503180767,0.00011347232768659,0.00011448864543632,0.00011551406586147,0.00011654867049038,0.00011759254158161,0.00011864576213046,0.00011970841587558,0.00012078058730562,0.00012186236166598,0.00012295382496553,0.00012405506398351,0.00012516616627639,0.00012628722018482,0.00012741831484071,0.00012855954017426,0.00012971098692115,0.00013087274662971,0.00013204491166824,0.00013322757523236,0.00013442083135235,0.00013562477490072,0.00013683950159968,0.0001380651080288,0.00013930169163265,0.00014054935072857,0.00014180818451449,0.00014307829307679,0.00014435977739829,0.00014565273936627,0.00014695728178055,0.0001482735083617,0.00014960152375924,0.00015094143356,0.00015229334429652,0.00015365736345546,0.00015503359948621,0.00015642216180951,0.00015782316082609,0.00015923670792551,0.00016066291549499,0.00016210189692835,0.00016355376663501,0.00016501864004913,0.00016649663363873,0.000167987864915,0.0001694924524416,0.00017101051584414,0.00017254217581962,0.00017408755414611,0.00017564677369234,0.00017721995842756,0.00017880723343132,0.00018040872490348,0.00018202456017419,0.00018365486771404,0.00018529977714427,0.00018695941924708,0.00018863392597602,0.00019032343046649,0.00019202806704631,0.00019374797124643,0.00019548327981167,0.0001972341307116,0.00019900066315155,0.00020078301758361,0.00020258133571786,0.00020439576053359,0.00020622643629071,0.00020807350854118,0.00020993712414059,0.00021181743125988,0.00021371457939705,0.00021562871938911,0.00021756000342403,0.00021950858505287,0.00022147461920194,0.0002234582621852,0.0002254596717166,0.00022747900692268,0.0002295164283552,0.00023157209800389,0.00023364617930936,0.00023573883717609,0.00023785023798549,0.00023998054960921,0.00024212994142244,0.00024429858431737,0.00024648665071679,0.00024869431458782,0.00025092175145569,0.00025316913841775,0.00025543665415752,0.00025772447895889,0.0002600327947205,0.00026236178497014,0.00026471163487939,0.00026708253127829,0.00026947466267028,0.00027188821924709,0.00027432339290393,0.00027678037725472,0.00027925936764749,0.00028176056117991,0.00028428415671495,0.00028683035489672,0.00028939935816638,0.00029199137077827,0.00029460659881615,0.00029724525020956,0.00029990753475038,0.00030259366410948,0.00030530385185357,0.00030803831346219,0.00031079726634481,0.00031358092985813,0.00031638952532355,0.00031922327604472,0.00032208240732532,0.00032496714648696,0.00032787772288727,0.00033081436793814,0.00033377731512408,0.00033676680002082,0.00033978306031404,0.00034282633581825,0.00034589686849587,0.00034899490247644,0.00035212068407609,0.00035527446181705,0.00035845648644747,0.00036166701096132,0.00036490629061853,0.00036817458296526,0.00037147214785438,0.00037479924746617,0.0003781561463291,0.00038154311134091,0.00038496041178982,0.00038840831937594,0.00039188710823285,0.00039539705494943,0.00039893843859185,0.0004025115407257,0.00040611664543845,0.00040975403936201,0.0004134240116955,0.00041712685422827,0.00042086286136308,0.00042463233013953,0.00042843556025763,0.00043227285410171,0.00043614451676437,0.0004400508560708,0.00044399218260324,0.00044796880972564,0.00045198105360863,0.00045602923325461,0.00046011367052316,0.00046423469015657,0.00046839261980572,0.00047258779005609,0.00047682053445405,0.0004810911895334,0.00048540009484212,0.00048974759296933,0.00049413402957259,0.00049855975340533,0.00050302511634462,0.0005075304734191,0.00051207618283725,0.00051666260601584,0.0005212901076087,0.00052595905553567,0.00053066982101188,0.00053542277857727,0.00054021830612633,0.00054505678493819,0.00054993859970692,0.00055486413857211,0.00055983379314971,0.00056484795856321,0.00056990703347504,0.0005750114201182399,0.00058016152432846,0.00058535775557626,0.00059060052699958,0.00059589025543669,0.00060122736145926,0.00060661226940581,0.00061204540741549,0.00061752720746205,0.00062305810538827,0.00062863854094051,0.00063426895780379,0.00063994980363695,0.00064568153010834,0.0006514645929316701,0.00065729945190227,0.00066318657093362,0.00066912641809427,0.00067511946564503,0.00068116619007654,0.00068726707214712,0.00069342259692102,0.00069963325380699,0.00070589953659717,0.00071222194350637,0.00071860097721168,0.0007250371448924,0.00073153095827042,0.00073808293365088,0.00074469359196322,0.00075136345880258,0.00075809306447161,0.00076488294402266,0.00077173363730025,0.0007786456889840501,0.00078561964863217,0.00079265607072484,0.0007997555147085099,0.00080691854504033,0.00081414573123303,0.00082143764790018,0.0008287948748019,0.00083621799689094,0.00084370760435921,0.0008512642926846601,0.00085888866267868,0.00086658132053384,0.00087434287787207,0.00088217395179332,0.00089007516492462,0.0008980471454695501,0.00090609052725823,0.0009142059497977,0.00092239405832274,0.00093065550384721,0.00093899094321579,0.00094740103915619,0.00095588646033187,0.0009644478813952,0.00097308598304107,0.0009818014520610401,0.0009905949813979499,0.0009994672702009801,0.0010084190238813,0.001017450954168,0.0010265637791649,0.0010357582234075,0.0010450350179206,0.0010543949002765,0.0010638386146536,0.0010733669118955,0.0010829805495706,0.0010926802920327,0.0011024669104816,0.0011123411830241,0.0011223038947363,0.001132355837726,0.0011424978111952,0.0011527306215043,0.0011630550822356,0.0011734720142585,0.0011839822457944,0.0011945866124827,0.0012052859574473,0.0012160811313635,0.0012269729925257,0.0012379624069156,0.0012490502482713,0.0012602373981562,0.0012715247460297,0.0012829131893177,0.0012944036334836,0.0013059969921011,0.0013176941869258,0.0013294961479694,0.0013414038135732,0.0013534181304827,0.0013655400539231,0.0013777705476748,0.0013901105841507,0.0014025611444729,0.0014151232185509,0.0014277978051606,0.0014405859120232,0.0014534885558858,0.0014665067626019,0.001479641567213,0.0014928940140311,0.0015062651567216,0.0015197560583871,0.0015333677916518,0.001547101438747,0.001560958091597,0.0015749388519058,0.0015890448312451,0.0016032771511423,0.0016176369431696,0.0016321253490345,0.0016467435206701,0.0016614926203266,0.0016763738206642,0.001691388304846,0.0017065372666321,0.0017218219104744,0.0017372434516128,0.0017528031161713,0.0017685021412558,0.0017843417750523,0.0018003232769262,0.0018164479175227,0.0018327169788672,0.0018491317544678,0.0018656935494179,0.0018824036804999,0.0018992634762902,0.0019162742772645,0.00192322,0.0019334374359045,0.0019507543168054,0.0019682262967846,0.0019858547649907,0.0020036411230147,0.0020215867850005,0.0020396931777581,0.0020579617408767,0.0020763939268392,0.0020949912011377,0.00211375504239,0.0021326869424572,0.0021517884065624,0.00217106095341,0.002190506115307,0.0022101254382844,0.0022299204822202,0.0022498928209636,0.0022700440424601,0.0022903757488775,0.0023108895567334,0.0023315870970241,0.0023524700153537,0.0023735399720652,0.0023947986423725,0.0024162477164939,0.0024378888997857,0.0024597239128786,0.0024817544918141,0.0025039823881825,0.0025264093692623,0.0025490372181609,0.0025718677339559,0.0025949027318383,0.0026181440432571,0.0026415935160648,0.002665253014664,0.0026891244201559,0.00271320963049,0.0027375105606147,0.0027620291426298,0.0027867673259398,0.0028117270774092,0.0028369103815189,0.0028623192405236,0.0028879556746115,0.0029138217220645,0.0029399194394203,0.0029662509016365,0.0029928182022545,0.0030196234535671,0.0030466687867856,0.0030739563522095,0.0031014883193978,0.0031292668773409,0.0031572942346351,0.0031855726196581,0.003214104280746,0.0032428914863722,0.0032719365253279,0.0033012417069036,0.0033308093610733,0.0033606418386794,0.0033907415116196,0.0034211107730357,0.0034517520375035,0.0034826677412252,0.003513860342223,0.0035453323205342,0.0035770861784086,0.0036091244405078,0.0036414496541052,0.0036740643892893,0.0037069712391672,0.0037401728200716,0.0037736717717684,0.0038074707576664,0.0038415724650296,0.0038759796051904,0.0039106949137652,0.0039457211508722,0.0039810611013506,0.004016717574982,0.0040526934067141,0.0040889914568857,0.0041256146114542,0.0041625657822255,0.0041998479070848,0.0042374639502308,0.0042754169024109,0.0043137097811594,0.0043523456310371,0.0043913275238735,0.0044306585590111,0.0044703418635516,0.0045103805926048,0.0045507779295393,0.0045915370862356,0.0046326613033413,0.0046741538505293,0.0047160180267572,0.0047582571605297,0.0048008746101636,0.0048438737640543,0.0048872580409455,0.0049310308902012,0.0049751957920795,0.0050197562580094,0.0050647158308703,0.0051100780852736,0.0051558466278464,0.005202025097519,0.0052486171658138,0.0052956265371372,0.0053430569490742,0.0053909121726857,0.005439196012808,0.0054879123083558,0.0055370649326268,0.0055866577936103,0.0056366948342973,0.0056871800329946,0.0057381174036406,0.0057895109961247,0.0058413648966092,0.0058936832278544,0.0059464701495459,0.0059997298586259,0.0060534665896264,0.0061076846150063,0.0061623882454907,0.006217581830414,0.0062732697580654,0.0063294564560378,0.0063861463915803,0.0064433440719527,0.0065010540447843,0.0065592808984354,0.0066180292623621,0.0066773038074842,0.0067371092465567,0.0067974503345446,0.006858331869001,0.0069197586904482,0.0069817356827627,0.0070442677735638,0.0071073599346049,0.0071710171821693,0.0072352445774685,0.007300047227045,0.0073654302831783,0.0074313989442941,0.0074979584553783,0.0075651141083933,0.0076328712426994,0.0077012352454788,0.0077702115521642,0.007839805646870901,0.007910023062832901,0.007980869382842501,0.0080523502396947,0.0081244713166346,0.0081972383478094,0.0082706571187246,0.008344733466703501,0.008419473281351401,0.008494882505024301,0.0085709671333009,0.0086477332154595,0.0087251868549589,0.008803334209923601,0.0088821814936336,0.008961734975018299,0.0090420009791548,0.0091229858877711,0.0092046961397532,0.009287138231657201,0.0093703187182256,0.0094542442129087,0.0095389213883906,0.009624356977118999,0.009710557771841301,0.009797530626144101,0.009885282454998499,0.009973820235309501,0.01,0.010063151006471,0.010153281870926,0.010244219994729,0.01033597260812,0.010428547006094,0.010521950548987,0.010616190663054,0.010711274841068,0.010807210642907,0.010904005696163,0.011001667696741,0.011100204409478,0.011199623668754,0.011299933379121,0.011401141515924,0.011503256125945,0.011606285328031,0.011710237313751,0.011815120348039,0.011920942769855,0.012027712992847,0.01213543950602,0.012244130874411,0.012353795739769,0.012464442821246,0.012576080916083,0.012688718900318,0.012802365729484,0.012917030439327,0.013032722146521,0.013149450049392,0.013267223428654,0.013386051648142,0.013505944155559,0.013626910483227,0.013748960248843,0.013872103156247,0.01399634899619,0.014121707647116,0.014248189075944,0.014375803338863,0.014504560582129,0.014634471042874,0.014765545049921,0.0148977930246,0.015031225481582,0.015165853029712,0.015301686372855,0.015438736310743,0.015577013739839,0.015716529654197,0.015857295146343,0.01599932140815,0.016142619731735,0.01628720151035,0.016433078239292,0.016580261516816,0.016728763045059,0.016878594630965,0.017029768187229,0.017182295733242,0.017336189396048,0.017491461411305,0.017648124124263,0.017806189990739,0.017965671578115,0.018126581566329,0.018288932748889,0.018452738033888,0.018618010445033,0.018784763122674,0.018953009324856,0.019122762428369,0.019294035929812,0.019466843446668,0.019641198718384,0.019817115607465,0.019994608100577,0.020173690309656,0.020354376473034,0.020536680956567,0.020720618254781,0.020906202992021,0.021093449923615,0.02128237393705,0.021472990053152,0.021665313427279,0.021859359350532,0.022055143250964,0.022252680694813,0.022451987387733,0.022653079176049,0.022855972048012,0.023060682135072,0.023267225713164,0.023475619203994,0.023685879176353,0.023898022347429,0.02411206558414,0.02432802590447,0.024545920478827,0.024765766631405,0.024987581841565,0.02521138374522,0.02543719013624,0.025665018967865,0.025894888354137,0.026126816571334,0.026360822059427,0.026596923423545,0.026835139435454,0.02707548903505,0.027317991331865,0.027562665606585,0.027809531312585,0.028058608077474,0.028309915704657,0.028563474174907,0.028819303647958,0.029077424464102,0.029337857145812,0.029600622399369,0.029865741116512,0.030133234376096,0.030403123445771,0.030675429783669,0.030950175040114,0.031227381059342,0.031507069881235,0.031789263743079,0.032073985081325,0.032361256533381,0.032651100939405,0.032943541344122,0.033238600998661,0.033536303362399,0.033836672104826,0.03413973110743,0.034445504465594,0.034754016490512,0.035065291711121,0.035379354876053,0.035696230955601,0.036015945143705,0.036338522859956,0.036663989751615,0.036992371695655,0.037323694800815,0.037657985409679,0.037995270100767,0.038335575690653,0.038678929236093,0.039025358036176,0.039374889634499,0.039727551821351,0.040083372635927,0.040442380368556,0.040804603562949,0.04117007101847,0.041538811792426,0.041910855202374,0.042286230828457,0.042664968515753,0.043047098376647,0.043432650793227,0.043821656419698,0.044214146184823,0.044610151294376,0.045009703233627,0.045412833769847,0.045819574954828,0.046229959127436,0.046644018916182,0.047061787241814,0.047483297319936,0.047908582663647,0.048337677086209,0.048770614703731,0.049207429937887,0.049648157518646,0.050092832487039,0.050541490197942,0.05099416632289,0.12};\nstatic const double icdata[] = {0,4.905832822839e-06,4.9936380553949e-06,5.0823376954864e-06,5.1719318694196e-06,5.2625012740815e-06,5.3540759706155e-06,5.4467181619102e-06,5.5404770355266e-06,5.6354076818597e-06,5.7315670332536e-06,5.8290150592566e-06,5.9278044320711e-06,6.0280126543753e-06,6.1296803470244e-06,6.2329012465969e-06,6.3377131457899e-06,6.4442113722828e-06,6.5524477565239e-06,6.6625047185037e-06,6.7744622019782e-06,6.8883755748534e-06,7.0043678735913e-06,7.1224523456646e-06,7.2428110759301e-06,7.365412672301e-06,7.4904746352444e-06,7.6179496529686e-06,7.7477255380751e-06,7.8796330122447e-06,8.0137248657676e-06,8.1500341283405e-06,8.288581688436499e-06,8.4294356933129e-06,8.5725828365243e-06,8.7181287413034e-06,8.866031771674201e-06,9.016412856512999e-06,9.1692355053366e-06,9.324596385347e-06,9.482496746463401e-06,9.6429966528069e-06,9.806137392374e-06,9.971940183209299e-06,1.0140488649998e-05,1.0311762925312e-05,1.0485891263144e-05,1.0662822735815e-05,1.0842695744298e-05,1.1025473228275e-05,1.1211262611053e-05,1.1400070707432e-05,1.1591962627239e-05,1.1786994286313e-05,1.1985145840098e-05,1.218641868396e-05,1.2390808720456e-05,1.2598458464057e-05,1.2809334170356e-05,1.3023588011073e-05,1.3241202065125e-05,1.3462299512749e-05,1.3686906316081e-05,1.3915103591425e-05,1.4146967079354e-05,1.4382529956638e-05,1.4621923936791e-05,1.4865128079693e-05,1.5112336581987e-05,1.5363488413052e-05,1.5618785529375e-05,1.5878194198327e-05,1.6141872847128e-05,1.6409849455227e-05,1.6682222914662e-05,1.6959090105015e-05,1.7240483205522e-05,1.7526575569508e-05,1.7817325096498e-05,1.8112988207396e-05,1.841338100764e-05,1.8718641401737e-05,1.9028725316926e-05,1.9343789633087e-05,1.966385773727e-05,1.9989021353959e-05,2.0319374741334e-05,2.0654941148599e-05,2.0995889126424e-05,2.1342170124092e-05,2.1694030409672e-05,2.2051376161709e-05,2.2414445231658e-05,2.2783194214995e-05,2.3157797768656e-05,2.3538289570621e-05,2.3924770153672e-05,2.4317353492804e-05,2.4716062906451e-05,2.512109584884e-05,2.5532395372643e-05,2.5950245552823e-05,2.6374540550894e-05,2.680555101881e-05,2.7243230993602e-05,2.7687707893831e-05,2.8138959145849e-05,2.8597167756461e-05,2.9062461267945e-05,2.9534887076543e-05,3.0014658111386e-05,3.0501740508486e-05,3.0996437737426e-05,3.1498654307237e-05,3.2008715500139e-05,3.252655384778e-05,3.3052434889874e-05,3.3586378980046e-05,3.4128568403313e-05,3.4679117124302e-05,3.5238118441032e-05,3.5805786069757e-05,3.6382118233443e-05,3.6967434915388e-05,3.7561640554028e-05,3.8165145040601e-05,3.8777821819256e-05,3.9400031106697e-05,4.0031750966432e-05,4.0673242090183e-05,4.1324594645067e-05,4.1986259258644e-05,4.2658301473186e-05,4.3340446013431e-05,4.403300927548e-05,4.473591848066e-05,4.5449616443382e-05,4.6173966314058e-05,4.6909373476658e-05,4.7655808281972e-05,4.8413567257124e-05,4.9182746244931e-05,4.9963522079865e-05,5.0756123682205e-05,5.1560600713047e-05,5.2377323090473e-05,5.3206205487103e-05,5.4047767088141e-05,5.4901846878886e-05,5.5768919550248e-05,5.6648951039278e-05,5.7542286774811e-05,5.8449041589424e-05,5.9369418681454e-05,6.0303690818975e-05,6.1251910043198e-05,6.2214516503818e-05,6.3191018899863e-05,6.418212342639601e-05,6.518782156374e-05,6.620862553277501e-05,6.724449123964e-05,6.8295781143136e-05,6.936261232486301e-05,7.044519432787999e-05,7.1543808153763e-05,7.2658507849282e-05,7.378974118495301e-05,7.4937404029548e-05,7.610211387843299e-05,7.7283681663152e-05,7.8482669591109e-05,7.9699036347764e-05,8.093319349108101e-05,8.218526856339999e-05,8.3455513491044e-05,8.47442279802e-05,8.6051501201185e-05,8.7377808450304e-05,8.8723072901948e-05,9.008794899068599e-05,9.147226443614299e-05,9.287663478643e-05,9.4301700869039e-05,9.57477377978e-05,9.7214706262214e-05,9.8702888552993e-05,0.00010021261351961,0.00010174396719879,0.00010329748398228,0.00010487305564551,0.00010647142011442,0.00010809236750936,0.00010973656614532,0.00011140398530508,0.00011309510871734,0.00011481010838956,0.00011654927753991,0.00011831298815828,0.00012010134604955,0.00012191492006315,0.00012375363207566,0.00012561824428121,0.0001275085901402,0.00012942534638921,0.00013136853698747,0.00013333865804383,0.00013533592563443,0.00013736065766763,0.00013941257379738,0.00014149283705036,0.00014360226327927,0.00014574078605631,0.00014790930610234,0.00015010764776675,0.00015233664286038,0.00015459630869915,0.00015688728351316,0.00015920980574901,0.00016156430893577,0.00016395125595311,0.00016637087250119,0.00016882384965298,0.00017131020169702,0.00017383085212878,0.00017638568009641,0.00017897560526834,0.00018160064238409,0.00018426152927183,0.00018695851693947,0.00018969212439294,0.00019246284483641,0.00019527097271721,0.00019811724988714,0.00020100173997828,0.00020392528244716,0.00020688917825845,0.0002098945534613,0.00021294121632675,0.00021602995167366,0.00021916092085476,0.00022233457115638,0.0002255513865214,0.00022881150959117,0.00023211571122235,0.00023546387382748,0.00023885699524282,0.00024229487562574,0.000245778340513,0.00024930747858057,0.00025288284995037,0.00025650478494618,0.00026017362689348,0.00026388989726128,0.00026765377463087,0.00027146591793964,0.00027532642277454,0.00027923594896137,0.00028319465879353,0.00028720309166799,0.00029126184795443,0.00029537369703285,0.00029953908846374,0.00030375846043628,0.00030803258446895,0.00031236169152494,0.00031674676346034,0.00032118788719747,0.00032568612669751,0.00033024160435021,0.00033485524873873,0.00033952738853084,0.00034425877685648,0.00034904992320075,0.00035390143032807,0.00035881396332871,0.00036378799958914,0.00036882433446374,0.00037392334523697,0.00037908593165021,0.00038431242672636,0.00038960371817049,0.0003949602202103,0.00040038272409946,0.00040587176582183,0.00041142804465392,0.00041705232802771,0.00042274642407484,0.00042851192369405,0.00043434928968902,0.00044025960636189,0.00044624320403965,0.00045230124965804,0.00045843410603511,0.00046464280874294,0.00047092792477959,0.00047729032087581,0.0004837307381258,0.00049024990599735,0.00049684870692485,0.00050352776733157,0.0005102880756418,0.00051713021195079,0.0005240551729924101,0.00053106360032299,0.00053815641260265,0.00054533435998743,0.0005525982936922499,0.00055994903272523,0.00056738740178382,0.00057491424702613,0.00058253040943885,0.00059023636693384,0.00059803439218483,0.00060592831593394,0.00061391847764386,0.0006220060137840699,0.00063019153836599,0.00063847596053995,0.0006468600857589,0.00065534468014797,0.00066393065322621,0.00067261871670203,0.00068140979231738,0.0006903046294308,0.00069930406866183,0.00070840895365226,0.0007176200576789799,0.0007269382561226,0.00073636434005535,0.00074589911710932,0.00075554349697984,0.00076529811484549,0.000769288,0.00077516410512776,0.00078514182038172,0.00079523267459278,0.00080543679217244,0.00081575567783783,0.00082619035631516,0.0008367457825899,0.00084742407671897,0.00085822628894815,0.00086915351529459,0.0008802067742038,0.00089138725214799,0.00090269584984032,0.0009141339180084,0.00092570218936557,0.00093740214179586,0.00094923452451423,0.0009612007247790199,0.0009733016411712599,0.00098553847696212,0.00099791237500218,0.0010104242557074,0.001023075606776,0.0010358669608903,0.0010488002573653,0.0010618755297237,0.0010750950486454,0.0010884589312349,0.0011019691248349,0.0011156261603784,0.001129431502669,0.0011433849850972,0.0011574920869697,0.0011717573715174,0.0011861817972732,0.0012007671825747,0.0012155141195543,0.0012304247090383,0.0012454995310412,0.0012607405283471,0.0012761485613947,0.0012917252166888,0.0013074717897932,0.0013233893752057,0.0013394798419472,0.0013557436501206,0.0013721833870405,0.001388798729652,0.0014055927611037,0.001422565340858,0.0014397189892525,0.001457054246409,0.0014745728669987,0.0014922762412898,0.0015101652031231,0.0015282421494315,0.0015465068337688,0.0015649635579327,0.0015836198661523,0.0016024799785285,0.0016215443680663,0.001640815004331,0.0016602926578436,0.0016799788386599,0.0016998748716387,0.0017199815404036,0.0017403009945013,0.0017608330105332,0.0017815808273696,0.0018025429781359,0.0018237234209364,0.0018451209859525,0.0018667386774871,0.0018885763754092,0.0019106358288081,0.0019329182711292,0.0019554238819692,0.0019781555649125,0.0020011116030404,0.0020242968903987,0.0020477075002559,0.0020713495629943,0.0020952198066127,0.0021193295667186,0.0021436844490298,0.002168287104671,0.0021931393211851,0.0022182421742857,0.0022435989768642,0.0022692091832296,0.0022950778358477,0.0023212025565584,0.002347589484423,0.0023742367277704,0.0024011490374838,0.0024283261294022,0.0024557709779399,0.0024834851831495,0.0025114697155777,0.002539728289495,0.00256825963348,0.0025970698168263,0.0026261550768753,0.0026555230832022,0.0026851703414493,0.0027151030135251,0.0027453196610968,0.0027758240224359,0.0028066171950939,0.002837713245421,0.0028691179371857,0.0029008301255487,0.002932854950099,0.0029651892466118,0.0029978398320549,0.0030308032931452,0.0030640854559677,0.003097684636905,0.0031316043283073,0.0031658453153111,0.0032004083066792,0.0032352970092176,0.0032705088808611,0.0033060510199941,0.0033419171495515,0.0033781169292881,0.0034146437964075,0.0034515057831231,0.0034886990653579,0.0035262280859826,0.003564092735174,0.0036022933710162,0.0036408340932844,0.0036797106668654,0.0037189319088146,0.0037585313512946,0.003798516028776,0.0038388806630846,0.00387962982119,0.0039207594131486,0.0039622716798714,0.0040041650209237,0.004046438195737,0.0040890932538105,0.0041321242659098,0.0041755381433547,0.004219323008439,0.0042634901132827,0.0043080256740227,0.0043529395849578,0.0043982215546451,0.0044438758278492,0.0044898978890402,0.004536285004486,0.0045830397648873,0.0046301510760298,0.0046776300176469,0.0047254556994028,0.0047736467926464,0.0048221781209092,0.0048710722579645,0.0049203981651138,0.0049702064320768,0.0050204888587663,0.005071236152491,0.005122441460741,0.0051740905331203,0.005226181739734,0.0052786918232538,0.0053316266212185,0.0053849550209506,0.0054386850250771,0.005492787467887,0.0055472622836501,0.0056020884247789,0.0056572533892066,0.0057127486264561,0.0057685445701946,0.0058246498156191,0.0058810128134051,0.0059376612537161,0.0059945253632405,0.0060516383408454,0.0061089391969924,0.0061664397946203,0.0061833709706503,0.0062241004749807,0.0062819169919371,0.0063399705220576,0.0063982911151303,0.006456899915871,0.0065157570954919,0.0065749018592429,0.0066342808427345,0.0066939359366717,0.0067538259071912,0.0068139718437477,0.0068743533988913,0.0069349694339009,0.0069958219046768,0.007056885995827,0.0071181874033221,0.0071796761676415,0.0072413988566356,0.0073032918489788,0.0073654023861232,0.0074276821109956,0.0074901535922731,0.0075527931042368,0.0076155971292023,0.0076785679643215,0.0077416745890426,0.0078049467154055,0.007868310712445301,0.0079317601909912,0.007995194181514899,0.0080586990517795,0.008122220822603299,0.0081858107592345,0.0082494493983611,0.0083131565558878,0.008376943721870801,0.0084408029160745,0.008504773009533799,0.008568821909123401,0.008633012253696001,0.008697291582913,0.008761733159678899,0.0088262963689932,0.008891033354140701,0.008955927510547501,0.0090210091496824,0.0090862835145463,0.009151762916335999,0.0092174706295216,0.0092834050266829,0.0093496033504839,0.009416054375933101,0.009482802434274301,0.0095498008736313,0.0096169153045511,0.009684058592917299,0.009751265098358001,0.009818525513195399,0.009885844935932199,0.0099532432809382,0.010020699079696,0.010088258694151,0.010155877067222,0.010223615795813,0.010291433962172,0.0103593782275,0.010427430612402,0.010495613969862,0.010563933915382,0.010632393117305,0.010701017091042,0.010769792225875,0.010838759169947,0.010907894597311,0.010977242088255,0.011046790570853,0.011116567601802,0.011186577822949,0.011256837236184,0.011327426923866,0.011398146081315,0.011468906863941,0.011539670659116,0.011610495336295,0.011681330563083,0.011752236488938,0.011823179312158,0.011894196538879,0.011965277267264,0.012036439453251,0.0121076918458,0.012179036353334,0.012250497730538,0.012322065719337,0.012393777072538,0.012465613589012,0.012537615358032,0.012609773749763,0.012682116588203,0.012754647923975,0.012827386858879,0.012900345947289,0.012973540158848,0.013046985939636,0.013120698828642,0.013194473213285,0.0132681961073,0.013341982984048,0.013415803379318,0.01348969014116,0.013563627955867,0.013637633408496,0.01371170675373,0.013785851420318,0.013860080202788,0.013934386480877,0.014008792547115,0.014083284875383,0.014157889863126,0.014232597200481,0.014307427350976,0.014382378715637,0.014457464314574,0.014532689716936,0.014608063767288,0.014683595934906,0.014759294378531,0.014835168958093,0.014911230912043,0.014987487610541,0.015063954692884,0.015140884357219,0.015217953965903,0.015295055459265,0.015372186755064,0.015449351125363,0.015526555562788,0.015603796330708,0.015681087319005,0.015758420147455,0.015835812190283,0.01591325592642,0.015990766137709,0.016068341481601,0.016145991240774,0.016223719277465,0.016301532426826,0.016379436618939,0.01645743955808,0.016535545844044,0.01661376762519,0.016692105893983,0.016770576943362,0.016849180909476,0.016927933350959,0.017006839064715,0.017085908410535,0.017165568801822,0.017245377101211,0.017325258666281,0.017405204093743,0.017485208784723,0.017565262718461,0.017645360415451,0.017725492469272,0.017805651901116,0.017885829971131,0.017966018574025,0.018046209000009,0.018126392659535,0.018206560176143,0.018286703177501,0.018366810864579,0.018446875485715,0.018526885073765,0.018606831681219,0.018686703352155,0.018766490676736,0.01884618268282,0.018925767620171,0.019005236376037,0.01908457393286,0.019163773959833,0.045096391234612};\n\n/* FW8 electrical control translation at 27 deg C. Units: seconds, V, A, ohms.\n * The native PLECS bridge supplies J2 and the voltage across its 99 mOhm\n * primary shunt. No stored waveform or externally prescribed duty is used. */\n#include <math.h>\n#include <string.h>\n\n#define DELAY_BUFFER 2048\nenum {G14,G23,OVG,MEM,CMD,SERVO,FBK,LED,OVDRV,UVG,ILPIN,LOAD,IBIAS,\n      GUARD,GCMD,INJDRIVE,ILCMP,MEMARM,FBLOCK,SHUNTAMP,SWTRIP,NOUT};\ntypedef struct {\n  double cf, x2,x19, sensep, intcap,servo, opto, cmd, shelf1,shelf2, ledv;\n  double ov,uv,ovgate,uvgate,uvref;\n  double ovdelay[DELAY_BUFFER],uvdelay[DELAY_BUFFER],gdelay[DELAY_BUFFER],ildelay[DELAY_BUFFER];\n  double ampsense,amp,guard,ilim,trip,gate1,gate2,ss,fblock,mem_edge,visible_latch;\n  int sw, phase, ptr, latched,discharging, ticks,delayticks;\n  long long iteration;\n  double answer[NOUT];\n} Controller;\nstatic Controller c;\nstatic double timestep;\nstatic double clampval(double v,double lo,double hi){return fmax(lo,fmin(v,hi));}\nstatic double alpha(double tau){return -expm1(-timestep/tau);}\nstatic double lp(double old,double target,double tau){return old+(target-old)*alpha(tau);}\nstatic double optical(double i){\n  int lo=0, hi=sizeof(ifdata)/sizeof(ifdata[0])-1;\n  while(hi-lo>1){int m=(hi+lo)/2;if(i>ifdata[m])lo=m;else hi=m;}\n  return icdata[lo]+(icdata[hi]-icdata[lo])*(i-ifdata[lo])/(ifdata[hi]-ifdata[lo]);\n}\n/* Level-1 channel in series with the fitted drain resistor. */\nstatic double draincurrent(double v,double overdrive,double beta,double r){\n  if(overdrive<=0 || v<=0)return 0;\n  double isat=.5*beta*overdrive*overdrive;\n  if(v>=overdrive+r*isat)return isat;\n  double a=1+r*beta*overdrive;\n  double vd=2*v/(a+sqrt(fmax(0,a*a-2*r*beta*v)));\n  return (v-vd)/r;\n}\n/* For a given LED p-n junction voltage j, solve leda/K and produce the KCL\n * residual at the cathode. UV is a MOSFET branch from leda to K. */\nstatic double cathode_network(double j, double v, double v3, double* k, double* ref, double* led, double* total){\n  double i=1e-12*expm1(j/.051728);\n  double h=.25+j+2*i;\n  double supply=i+h/67.32;\n  /* The 250 mV optical bias offset is in series with the diode and 2 ohms. */\n  double lo=0, hi=fmax(0,h/10), u=0;\n  if(v-272.7*supply-c.uvgate>2){\n    for(int n=0;n<18;n++){\n      u=.5*(lo+hi);\n      double predicted=draincurrent(h,v-272.7*(supply+u)-c.uvgate-2,.019607843137255,10);\n      if(u>predicted)hi=u;else lo=u;\n    }\n    u=.5*(lo+hi);\n  }\n  *total=supply+u; *led=i; *k=v-272.7*(*total)-h;\n  *ref=(v/38000+c.servo/100000+(c.cf+*k)/28413-6.5e-6)/(1./38000+1./9900+1./100000+1./28413);\n  double tl=(.865*(-v3+sqrt(v3*v3+1e-10))+1e-6)*.5*(1+tanh((*k-2.5)/.05));\n  double assist=draincurrent(*k,c.ovgate-2.8,.011574074074074,47);\n  return *total+(*ref-c.cf-*k)/28413-tl-assist;\n}\nstatic void reset_controller(double dt){\n  memset(&c,0,sizeof(c)); timestep=dt;\n  c.cf=2.54228039212905-4.65302318156046;\n  c.x2=-.0127506992548216;c.x19=c.x2;\n  c.sensep=2.5018649740408;c.servo=3.9542855818005;c.intcap=-1.4524601506155;\n  c.cmd=c.shelf1=c.shelf2=2.18124999624903;\n  c.opto=.00074494950252757;c.ledv=.051728*log1p(.00188073943769183/1e-12);\n  c.uv=12.0109666390181;c.uvgate=11.948967320432;c.ss=5.05;\n  c.uvref=2.4906853179825;\n  c.answer[FBK]=4.65302318156046;c.answer[LED]=.00188073943769183;\n  for(int n=0;n<DELAY_BUFFER;n++)c.uvdelay[n]=12.0109666390181;\n  c.delayticks=(int)floor(3e-6/timestep+.5);\n  c.ticks=(int)floor(5e-6/timestep+.5);\n}\nstatic void advance(double v,double shunt,double t,double open_time,double restore_time,double injection){\n  double v3=c.x19+11./112*(c.x2-c.x19);\n  double k=0,ref=0,led=0,supply=0;\n  double refov=2.5+(v-2.5-47e3*8e-6)*.5/47000.5;\n  double vsov=(v/38632+c.ov/9.09e6)/(1./38632+1./10000+1./9.09e6);\n  double vsuv=(v/37626+c.uv/7.50e6)/(1./37626+1./10000+1./7.50e6);\n  double intref=fmin(2.5017775,fmax(0,v-1));\n  double guv=1./100000+1./22.7e6;\n  c.uvref=lp(c.uvref,(intref/100000-1.2e-9)/guv,2.2e-6/guv);\n  double rail=fmax(0,v)*clampval((v-2.4)/.3,0,1);\n  c.ovdelay[c.ptr]=rail*.5*(1+tanh((vsov-refov-.08/4.86745)/.0005));\n  c.uvdelay[c.ptr]=rail*.5*(1+tanh((vsuv-c.uvref+.08/4.76762)/.0005));\n  int read=(c.ptr+DELAY_BUFFER-c.delayticks)%DELAY_BUFFER;\n  c.ov=c.ovdelay[read]; c.uv=c.uvdelay[read];\n  c.ovgate=lp(c.ovgate,c.ov*100000/101060.,21e-9);\n  c.uvgate=lp(c.uvgate,(c.uv*100000+(c.answer[FBK]+.25+c.ledv+2*c.answer[LED])*1060)/101060.,77e-9);\n  /* The LED cathode residual is monotonic. A bracket protects the warm solve\n   * when a comparator switches and pulls the cathode several volts in one tick. */\n  double lo=-.35,hi=1.28,j=clampval(c.ledv,lo,hi);\n  for(int n=0;n<22;n++){\n    double r=cathode_network(j,v,v3,&k,&ref,&led,&supply);\n    if(fabs(r)<2e-10)break;\n    if(r>0)hi=j;else lo=j;\n    double q1,q2,q3,q4;\n    double dr=(cathode_network(j+1e-5,v,v3,&q1,&q2,&q3,&q4)-r)*1e5;\n    double candidate=j-r/fmax(1e-10,dr);\n    j=(candidate>lo && candidate<hi)?candidate:.5*(lo+hi);\n  }\n  c.ledv=j;\n  cathode_network(j,v,v3,&k,&ref,&led,&supply);\n  double vr=2.541-.0027*clampval(k-2.541,0,7.459);\n  double vmin=.5*(ref+vr-sqrt((ref-vr)*(ref-vr)+1e-10));\n  c.cf+=timestep*(ref-c.cf-k)/(28413*11.55e-9);\n  double dx2=(.11*(vmin-ref)-c.x2/16.6-(c.x2-v3)/101)/.5e-6;\n  c.x19+=timestep*(c.x2-v3)/(101*.08e-6);\n  c.x2+=timestep*dx2;\n  double rp=37999.50, rb=9997.749675, rpar=rp*rb/(rp+rb);\n  c.sensep=lp(c.sensep,v*rb/(rp+rb),rpar*100e-9);\n  c.intcap+=timestep*((intref-c.intcap-c.servo)/33000-c.intcap/1e9)/100e-9;\n  c.servo=clampval(lp(c.servo,100000./100001*(c.sensep-c.intcap),1.5915e-9/.100001),.05,v-.05);\n  c.opto=lp(c.opto,optical(fmax(0,led)),1/(2*3.141592653589793*5000));\n  double g=2./990+1./715+1./475;\n  double rhs=5.1/990+c.shelf1/715+c.shelf2/475;\n  double gdt=493.5e-12/timestep;\n  double old=c.cmd; double iterate=fmax(0,old);\n  for(int n=0;n<8;n++){\n    double y=tanh(iterate/.15);\n    double f=(g+gdt)*iterate+c.opto*y-rhs-gdt*old;\n    double delta=f/(g+gdt+c.opto*(1-y*y)/.15);\n    iterate=clampval(iterate-delta,0,5.1);\n    if(fabs(delta)<1e-9)break;\n  }\n  c.cmd=iterate;\n  c.shelf1=lp(c.shelf1,c.cmd,715*15e-6);\n  c.shelf2=lp(c.shelf2,c.cmd,475*51e-9);\n  c.ampsense=lp(c.ampsense,shunt,86.1e-9);\n  c.amp=lp(c.amp,1.0101010101*c.ampsense,10e-9);\n  double amp3=2.996003996*(.99*c.amp-.0002);\n  c.guard=lp(c.guard,amp3,22e-9);\n  int armed=t>open_time-.00065;\n  int fire_guard=armed && c.guard>.895;\n  c.gdelay[c.ptr]=fire_guard ? 4.6:.15;\n  int gd=(c.ptr+DELAY_BUFFER-(int)floor(200e-9/timestep+.5))%DELAY_BUFFER;\n  double ug=c.gdelay[gd], gg=1/99.9+1/4994.99, ii=amp3/99.9+5.03/4994.99-15e-6;\n  /* The injected step sees the actual pin capacitance. Use its instantaneous\n   * prior voltage (not the pin's DC target) to select diode conduction. */\n  if(ug-.45>c.ilim){gg+=1./222;ii+=(ug-.45)/222;}\n  double previous_ilim=c.ilim;\n  c.ilim=lp(c.ilim,ii/gg,220e-12/gg);\n  c.ildelay[c.ptr]=c.ilim>1.05?1.:0.;\n  int id=(c.ptr+DELAY_BUFFER-(int)floor(48.4529420223e-9/timestep+.5))%DELAY_BUFFER;\n  if(armed && !c.latched && c.ilim>1.26){\n    double crossing=t;\n    if(previous_ilim<=1.26 && ii/gg>1.26){\n      double to_cross=(220e-12/gg)*log((ii/gg-previous_ilim)/(ii/gg-1.26));\n      crossing=t-timestep+clampval(to_cross,0,timestep);\n    }\n    /* ADC .2 ns + SR input .5 ns + SR output .5 ns, then DAC 1 ns ramp.\n     * The analog memory reference reaches 50% 1.7 ns after the ILIM edge. */\n    c.mem_edge=crossing+1.2e-9;\n    c.latched=1;\n  }\n  if(c.latched && c.ss>=5)c.discharging=1;\n  if(c.discharging)c.ss-=100e-6*timestep/1.5e-6;\n  if(c.ss<.4 && c.ilim<1.26)c.latched=c.discharging=0;\n  if(c.latched){\n    double elapsed=fmax(0,t-c.mem_edge),rise=1e-9,tau=115.4e-9;\n    c.visible_latch=5*clampval(elapsed/rise,0,1);\n    /* Analytic 100 ohm x 1.154 nF response to this 1 ns DAC ramp. */\n    if(elapsed<rise)c.fblock=5/rise*(elapsed+tau*expm1(-elapsed/tau));\n    else{\n      double end=5/rise*(rise+tau*expm1(-rise/tau));\n      c.fblock=5-(5-end)*exp(-(elapsed-rise)/tau);\n    }\n  }else{\n    c.visible_latch=0;c.fblock=lp(c.fblock,0,115.4e-9);\n  }\n  if(!c.discharging)c.ss=fmin(5.05,c.ss+20e-6*timestep/1.5e-6);\n  double slot=c.phase*timestep;\n  double threshold=clampval((fmin(c.cmd+injection,c.ss)-1.41393442623)/2.50819672131,0,.5);\n  double trip=(c.amp+slot*22500>threshold || c.ildelay[id]>.5)?5.:0.;\n  c.trip=lp(c.trip,trip,115.415603271e-9);\n  if(c.phase==0)c.sw=1;\n  if((c.trip>2.5 && slot>=100e-9) || slot>=4.8e-6)c.sw=0;\n  int allowed=c.sw && c.fblock<2.5 && slot<4.8e-6;\n  int upper=(c.iteration/c.ticks)%2==0;\n  double g1=allowed && upper?5:0,g2=allowed && !upper?5:0;\n  c.gate1=lp(c.gate1,g1,(g1>2.5?268.75:193.75)*1.15415603271e-9);\n  c.gate2=lp(c.gate2,g2,(g2>2.5?268.75:193.75)*1.15415603271e-9);\n  c.answer[G14]=c.gate1>2.5;c.answer[G23]=c.gate2>2.5;\n  c.answer[OVG]=c.ovgate;c.answer[MEM]=c.visible_latch;c.answer[CMD]=c.cmd;\n  c.answer[SERVO]=c.servo;c.answer[FBK]=k;c.answer[LED]=led;c.answer[OVDRV]=c.ov;\n  c.answer[UVG]=c.uvgate;c.answer[ILPIN]=c.ilim;\n  double progress=clampval((t-open_time)/1e-6,0,1);\n  c.answer[LOAD]=5*(1-progress)+v*progress/1.2;\n  c.answer[GUARD]=c.guard;c.answer[GCMD]=fire_guard?5:0;c.answer[INJDRIVE]=ug;\n  c.answer[ILCMP]=c.ildelay[c.ptr]*5;c.answer[MEMARM]=armed?c.ilim:0;\n  c.answer[FBLOCK]=c.fblock;c.answer[SHUNTAMP]=shunt/.099;c.answer[SWTRIP]=c.trip;\n  c.answer[IBIAS]=supply+.0025+v/(rp+rb)+(v-ref)/38000+(v-refov)/47000+v/48632+v/47626+17e-6;\n  c.ptr=(c.ptr+1)%DELAY_BUFFER;c.phase=(c.phase+1)%c.ticks;++c.iteration;\n}\n"
+Show off
+}
+Parameter {
+Variable "StartFcn"
+Value "reset_controller(ParamRealData(0,0)); c.answer[LOAD]=5;"
+Show off
+}
+Parameter {
+Variable "OutputFcn"
+Value "for (int i=0;i<NOUT;i++) OutputSignal(i,0)=c.answer[i];"
+Show off
+}
+Parameter {
+Variable "UpdateFcn"
+Value "advance(InputSignal(0,0),InputSignal(1,0),CurrentTime,ParamRealData(1,0),ParamRealData(2,0),InputSignal(2,0)); DiscState(0)=c.iteration;"
+Show off
+}
+
+}
+Component {
+Type CScript
+Name "Secondary demand"
+Show on
+Position [1230, 670]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "NumInputs"
+Value "[1 1]"
+Show off
+}
+Parameter {
+Variable "NumOutputs"
+Value "1"
+Show off
+}
+Parameter {
+Variable "NumContStates"
+Value "0"
+Show off
+}
+Parameter {
+Variable "NumDiscStates"
+Value "0"
+Show off
+}
+Parameter {
+Variable "NumZCSignals"
+Value "0"
+Show off
+}
+Parameter {
+Variable "DirectFeedthrough"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Ts"
+Value "-1"
+Show off
+}
+Parameter {
+Variable "OutputFcn"
+Value "OutputSignal(0,0)=InputSignal(0,0)+InputSignal(1,0);"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "Upper clamp VGS"
+Show on
+Position [670, 545]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "3"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "Fault latch"
+Show on
+Position [670, 580]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "4"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "Control command"
+Show on
+Position [670, 615]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "5"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "Precision servo"
+Show on
+Position [670, 650]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "6"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "TL431 cathode"
+Show on
+Position [670, 685]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "7"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "LED current"
+Show on
+Position [670, 720]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "8"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "OV comparator"
+Show on
+Position [670, 755]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "9"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "UV gate"
+Show on
+Position [670, 790]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "10"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "ILIM"
+Show on
+Position [670, 825]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "11"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "External sink"
+Show on
+Position [915, 570]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "12"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "Gate Q1-Q4"
+Show on
+Position [915, 620]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "13"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "Gate Q2-Q3"
+Show on
+Position [915, 670]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "14"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "Source lead R"
+Show on
+Position [45, 145]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "R"
+Value "0.02"
+Show off
+}
+}
+Component {
+Type Inductor
+Name "Source lead L"
+Show on
+Position [70, 115]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "L"
+Value "1e-07"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "1.673"
+Show off
+}
+}
+Component {
+Type Voltmeter
+Name "L1 volts"
+Show on
+Position [1070, 140]
+Direction right
+Flipped off
+LabelPosition south
+}
+Component {
+Type Output
+Name "Guard input"
+Show on
+Position [1190, 620]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "15"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Component {
+Type Output
+Name "Guard command"
+Show on
+Position [1190, 654]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "16"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Component {
+Type Output
+Name "Injection drive"
+Show on
+Position [1190, 688]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "17"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Component {
+Type Output
+Name "Cycle limit comparator"
+Show on
+Position [1190, 722]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "18"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Component {
+Type Output
+Name "Armed memory input"
+Show on
+Position [1190, 756]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "19"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Component {
+Type Output
+Name "Gate inhibit RC"
+Show on
+Position [1190, 790]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "20"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Component {
+Type Output
+Name "Shunt amps"
+Show on
+Position [1190, 824]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "21"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Component {
+Type Output
+Name "Cycle trip RC"
+Show on
+Position [1190, 858]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "22"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Component {
+Type Output
+Name "Inductor voltage"
+Show on
+Position [1190, 892]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "23"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+}
+Connection {
+Type Signal
+SrcComponent "Gate Q1"
+SrcTerminal 1
+DstComponent "Q1"
+DstTerminal 3
+}
+Connection {
+Type Signal
+SrcComponent "Gate Q2"
+SrcTerminal 1
+DstComponent "Q2"
+DstTerminal 3
+}
+Connection {
+Type Signal
+SrcComponent "Gate Q3"
+SrcTerminal 1
+DstComponent "Q3"
+DstTerminal 3
+}
+Connection {
+Type Signal
+SrcComponent "Gate Q4"
+SrcTerminal 1
+DstComponent "Q4"
+DstTerminal 3
+}
+Connection {
+Type Wire
+SrcComponent "Source lead L"
+SrcTerminal 2
+Points [55, 105]
+DstComponent "Input filter"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "Input filter"
+SrcTerminal 2
+Points [245, 105]
+Branch {
+DstComponent "DC link"
+DstTerminal 1
+}
+Branch {
+Points [350, 105]
+Branch {
+DstComponent "Q1"
+DstTerminal 1
+}
+Branch {
+Points [515, 105]
+DstComponent "Q3"
+DstTerminal 1
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "Q2"
+SrcTerminal 2
+Points [350, 305; 365, 305]
+Branch {
+Branch {
+DstComponent "RC13"
+DstTerminal 1
+}
+Branch {
+DstComponent "Primary shunt"
+DstTerminal 1
+}
+}
+Branch {
+Points [515, 305]
+DstComponent "Q4"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "J1"
+SrcTerminal 2
+Points [55, 380; 150, 380]
+Branch {
+DstComponent "Input filter"
+DstTerminal 3
+}
+Branch {
+Points [245, 380]
+Branch {
+DstComponent "DC link"
+DstTerminal 2
+}
+Branch {
+Points [365, 380]
+Branch {
+DstComponent "RC13"
+DstTerminal 2
+}
+Branch {
+DstComponent "Primary shunt"
+DstTerminal 2
+}
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "Q1"
+SrcTerminal 2
+Points [350, 180]
+Branch {
+DstComponent "Q2"
+DstTerminal 1
+}
+Branch {
+DstComponent "T1 primary R"
+DstTerminal 1
+}
+}
+Connection {
+Type Wire
+SrcComponent "Q3"
+SrcTerminal 2
+Points [515, 235]
+Branch {
+DstComponent "Q4"
+DstTerminal 1
+}
+Branch {
+Points [705, 235; 705, 230]
+DstComponent "T1 ETD34"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "T1 primary R"
+SrcTerminal 2
+DstComponent "T1 leakage"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "T1 leakage"
+SrcTerminal 2
+Points [705, 180; 705, 200]
+DstComponent "T1 ETD34"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "T1 ETD34"
+SrcTerminal 3
+Points [810, 185; 810, 155]
+DstComponent "S1 winding"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "T1 ETD34"
+SrcTerminal 6
+Points [810, 255; 810, 280]
+DstComponent "S2 winding"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "S1 winding"
+SrcTerminal 2
+Points [905, 155]
+Branch {
+DstComponent "D1"
+DstTerminal 1
+}
+Branch {
+DstComponent "RSN1"
+DstTerminal 1
+}
+}
+Connection {
+Type Wire
+SrcComponent "RSN1"
+SrcTerminal 2
+DstComponent "CSN1"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "S2 winding"
+SrcTerminal 2
+Points [905, 280]
+Branch {
+DstComponent "CSN1"
+DstTerminal 2
+}
+Branch {
+DstComponent "D2"
+DstTerminal 1
+}
+}
+Connection {
+Type Wire
+SrcComponent "D1"
+SrcTerminal 2
+Points [1015, 155; 1015, 190]
+Branch {
+Branch {
+DstComponent "L1 ETD29"
+DstTerminal 1
+}
+Branch {
+DstComponent "L1 volts"
+DstTerminal 1
+}
+}
+Branch {
+Points [1015, 280]
+DstComponent "D2"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "L1 ETD29"
+SrcTerminal 2
+Branch {
+DstComponent "L1 winding"
+DstTerminal 1
+}
+Branch {
+DstComponent "L1 volts"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "L1 winding"
+SrcTerminal 2
+DstComponent "L1 current"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "L1 current"
+SrcTerminal 2
+Points [1275, 190]
+Branch {
+DstComponent "Output bank"
+DstTerminal 1
+}
+Branch {
+Points [1380, 190]
+Branch {
+DstComponent "J2 load"
+DstTerminal 1
+}
+Branch {
+Points [1450, 190]
+DstComponent "J2 voltage"
+DstTerminal 1
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "T1 ETD34"
+SrcTerminal 4
+Points [835, 205; 835, 220]
+Branch {
+DstComponent "T1 ETD34"
+DstTerminal 5
+}
+Branch {
+Points [1180, 220; 1180, 360; 1275, 360]
+Branch {
+DstComponent "Output bank"
+DstTerminal 2
+}
+Branch {
+Points [1380, 360]
+Branch {
+DstComponent "J2 load"
+DstTerminal 2
+}
+Branch {
+Points [1450, 360]
+DstComponent "J2 voltage"
+DstTerminal 2
+}
+}
+}
+}
+Connection {
+Type Signal
+SrcComponent "L1 current"
+SrcTerminal 3
+Points [1210, 140]
+DstComponent "Send L1 current"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "J2 voltage"
+SrcTerminal 3
+DstComponent "Send J2 voltage"
+DstTerminal 1
+}
+
+
+Connection {
+Type Signal
+SrcComponent "Observe VOUT"
+SrcTerminal 1
+Points [1115, 445]
+Branch {
+Points [1115, 465]
+DstComponent "VOUT data"
+DstTerminal 1
+}
+Branch {
+Points [1300, 445; 1300, 460]
+DstComponent "J2 and L1"
+DstTerminal 1
+}
+}
+Connection {
+Type Signal
+SrcComponent "Observe IL"
+SrcTerminal 1
+Points [1115, 495]
+Branch {
+Points [1115, 515]
+DstComponent "IL data"
+DstTerminal 1
+}
+Branch {
+Points [1300, 495; 1300, 470]
+DstComponent "J2 and L1"
+DstTerminal 2
+}
+}
+Connection {
+Type Signal
+SrcComponent "J2 FB"
+SrcTerminal 1
+DstComponent "FW8 control and protection"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "Primary shunt"
+SrcTerminal 3
+DstComponent "FW8 control and protection"
+DstTerminal 2
+}
+Connection {
+Type Signal
+SrcComponent "Command injection"
+SrcTerminal 1
+DstComponent "FW8 control and protection"
+DstTerminal 3
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 16
+DstComponent "Secondary demand"
+DstTerminal 2
+}
+Connection {
+Type Signal
+SrcComponent "Secondary demand"
+SrcTerminal 3
+DstComponent "J2 load"
+DstTerminal 3
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 6
+DstComponent "Upper clamp VGS"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 7
+DstComponent "Fault latch"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 8
+DstComponent "Control command"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 9
+DstComponent "Precision servo"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 10
+DstComponent "TL431 cathode"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 11
+DstComponent "LED current"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 12
+DstComponent "OV comparator"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 13
+DstComponent "UV gate"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 14
+DstComponent "ILIM"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 15
+Branch {
+DstComponent "Secondary demand"
+DstTerminal 1
+}
+Branch {
+DstComponent "External sink"
+DstTerminal 1
+}
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 4
+Branch {
+DstComponent "Send G14"
+DstTerminal 1
+}
+Branch {
+DstComponent "Gate Q1-Q4"
+DstTerminal 1
+}
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 5
+Branch {
+DstComponent "Send G23"
+DstTerminal 1
+}
+Branch {
+DstComponent "Gate Q2-Q3"
+DstTerminal 1
+}
+}
+Connection {
+Type Wire
+SrcComponent "J1"
+SrcTerminal 1
+DstComponent "Source lead R"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "Source lead R"
+SrcTerminal 2
+DstComponent "Source lead L"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 17
+DstComponent "Guard input"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 18
+DstComponent "Guard command"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 19
+DstComponent "Injection drive"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 20
+DstComponent "Cycle limit comparator"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 21
+DstComponent "Armed memory input"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 22
+DstComponent "Gate inhibit RC"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 23
+DstComponent "Shunt amps"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "FW8 control and protection"
+SrcTerminal 24
+DstComponent "Cycle trip RC"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "L1 volts"
+SrcTerminal 3
+DstComponent "Inductor voltage"
+DstTerminal 1
+}
+Annotation {
+Name "<html><body><p><b>Group 15 &nbsp;|&nbsp; Layout F power stage</b></p></body></html>"
+Position [760, 25]
+}
+Annotation {
+Name "<html><body><p>40 V / 5 A screened overload corner</p></body></html>"
+Position [760, 48]
+}
+Annotation {
+Name "<html><body><p>Closed-loop gate commands from sampled current and isolated feedback</p></body></html>"
+Position [370, 552]
+}
+Annotation {
+Name "<html><body><p>Primary AGND is below RC13. The transformer centre tap returns to secondary SGND.</p></body></html>"
+Position [1035, 406]
+}
+}
+}

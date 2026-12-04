@@ -1,0 +1,66 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "baseline_sha256": "ef282e032aa6e14fbbd7aca6dd7944d1e06dfdd8c1582ab3d740d733029a33c5",
+  "outline_F_mm": [
+    185.5,
+    124.5
+  ],
+  "outline_FW_mm": [
+    185.5,
+    124.5
+  ],
+  "actual_area_F_mm2": 23086.75,
+  "actual_area_FW_mm2": 23086.75,
+  "area_change_pct": 0.0,
+  "FW_routed_windows": 0,
+  "board_polygon_mm": [
+    [
+      143.5,
+      -8.0
+    ],
+    [
+      143.5,
+      112.5
+    ],
+    [
+      141.5,
+      114.5
+    ],
+    [
+      -40.0,
+      114.5
+    ],
+    [
+      -42.0,
+      112.5
+    ],
+    [
+      -42.0,
+      -8.0
+    ],
+    [
+      -40.0,
+      -10.0
+    ],
+    [
+      141.5,
+      -10.0
+    ],
+    [
+      143.5,
+      -8.0
+    ]
+  ],
+  "axial_corridor_y_mm": [
+    -15.304997076,
+    10.05500275
+  ],
+  "HS2_required_airflow_m_s": 1,
+  "HS1_required_free_air_beyond_pins_mm": 25,
+  "J1_wire_approach_direction": [
+    -1.0,
+    0.0
+  ],
+  "capacitance_body_check": "Coordinate and primitive envelopes in native KiCad VRML; component model tolerances and installed air speed are bench checks.",
+  "remaining_heat_test": "Installed HS1 interface, both diode junction temperatures and HS2 inlet speed at enclosure conditions remain pending."
+}

@@ -1,0 +1,151 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "reference_order": [
+    "C3",
+    "C7",
+    "C8",
+    "C9",
+    "C10"
+  ],
+  "mesh_pitch_mm": 0.5,
+  "contact_fraction": 0.65,
+  "iterations": 13,
+  "residuals": [
+    0.021846122898807312,
+    0.026509219311248132,
+    0.025054167310012906,
+    0.019265352228014662,
+    0.01932796382313003,
+    0.011300002817625419,
+    0.011558649191682598,
+    0.01931619716906025,
+    0.009825563301345238,
+    0.01219598174095124
+  ],
+  "R20_mohm": [
+    [
+      1.7533104925776677,
+      0.5751070213024412,
+      0.39809020224495073,
+      0.5112742530264889,
+      0.4211529663988894
+    ],
+    [
+      0.5751070213024412,
+      2.140969613710836,
+      1.4455296509329387,
+      1.5397552674791828,
+      1.4659359269124599
+    ],
+    [
+      0.39809020224495073,
+      1.4455296509329387,
+      2.240226527862734,
+      1.8248959714955109,
+      1.9955968869518739
+    ],
+    [
+      0.5112742530264889,
+      1.5397552674791828,
+      1.8248959714955113,
+      3.1836478546662432,
+      2.647640703504119
+    ],
+    [
+      0.42115296639888933,
+      1.4659359269124597,
+      1.9955968869518736,
+      2.6476407035041185,
+      3.054832266509546
+    ]
+  ],
+  "L_nH": [
+    [
+      17.55388036675651,
+      15.677815225735605,
+      15.68648731503408,
+      15.624254048483461,
+      15.851263471408762
+    ],
+    [
+      15.677815225735602,
+      18.839313685683948,
+      16.185842045768744,
+      17.592259848687082,
+      16.207056306427784
+    ],
+    [
+      15.68648731503408,
+      16.18584204576874,
+      19.10746144520886,
+      16.737487979640974,
+      17.8721565758704
+    ],
+    [
+      15.624254048483461,
+      17.592259848687082,
+      16.737487979640978,
+      21.60618268746655,
+      18.884094948335637
+    ],
+    [
+      15.851263471408764,
+      16.207056306427784,
+      17.8721565758704,
+      18.884094948335637,
+      21.296049539387745
+    ]
+  ],
+  "pad_distance_rows": [
+    {
+      "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+      "reference": "C3",
+      "VOUT_to_nearest_L1_2_pad_center_mm": 14.899610733170176,
+      "SGND_to_nearest_T1_CT_center_mm": 61.98967172037612,
+      "prospective_pad_center_roundtrip_mm": 76.8892824535463,
+      "grid_feed_representative_contact_mm": 16.035533905932738,
+      "grid_return_representative_contact_mm": 81.30115433949865,
+      "grid_representative_roundtrip_mm": 97.33668824543139
+    },
+    {
+      "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+      "reference": "C7",
+      "VOUT_to_nearest_L1_2_pad_center_mm": 8.80414107110966,
+      "SGND_to_nearest_T1_CT_center_mm": 55.89585762827152,
+      "prospective_pad_center_roundtrip_mm": 64.69999869938118,
+      "grid_feed_representative_contact_mm": 17.95974746830583,
+      "grid_return_representative_contact_mm": 79.264833995939,
+      "grid_representative_roundtrip_mm": 97.22458146424484
+    },
+    {
+      "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+      "reference": "C8",
+      "VOUT_to_nearest_L1_2_pad_center_mm": 8.925250696759166,
+      "SGND_to_nearest_T1_CT_center_mm": 61.37277002058811,
+      "prospective_pad_center_roundtrip_mm": 70.29802071734728,
+      "grid_feed_representative_contact_mm": 22.11660171779821,
+      "grid_return_representative_contact_mm": 82.78564927611043,
+      "grid_representative_roundtrip_mm": 104.90225099390864
+    },
+    {
+      "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+      "reference": "C9",
+      "VOUT_to_nearest_L1_2_pad_center_mm": 22.801598628166403,
+      "SGND_to_nearest_T1_CT_center_mm": 69.89067820532293,
+      "prospective_pad_center_roundtrip_mm": 92.69227683348933,
+      "grid_feed_representative_contact_mm": 38.758737341529134,
+      "grid_return_representative_contact_mm": 92.09326112068518,
+      "grid_representative_roundtrip_mm": 130.8519984622143
+    },
+    {
+      "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+      "reference": "C10",
+      "VOUT_to_nearest_L1_2_pad_center_mm": 22.848634532505436,
+      "SGND_to_nearest_T1_CT_center_mm": 74.3436406157245,
+      "prospective_pad_center_roundtrip_mm": 97.19227514822992,
+      "grid_feed_representative_contact_mm": 36.066349186104034,
+      "grid_return_representative_contact_mm": 97.97803743153563,
+      "grid_representative_roundtrip_mm": 134.04438661763965
+    }
+  ]
+}

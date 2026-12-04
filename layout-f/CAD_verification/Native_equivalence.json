@@ -1,0 +1,42 @@
+{
+  "FW7_SHA256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "FW8_SHA256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "immutable_copper_and_other_native_objects": "cc5df8ceab6a26d3ccb54f998abff847d4d2a31fbdab4c2afaf23709d3b3f790",
+  "normalization": "Only the title block and the single CC14 footprint block are removed before comparing native bytes. Every CC14 land is separately compared. Copper/stackup/outline and all other native records match exactly.",
+  "native_footprints": 286,
+  "all_ref_centers_and_rotations_equal": true,
+  "identical_other_footprints": 285,
+  "native_tracks_and_vias": 4450,
+  "vias": 682,
+  "zones": 107,
+  "mapped_numbered_native_lands": 726,
+  "logical_pin_nodes": 706,
+  "physical_schematic_disagreements": 0,
+  "all_schematic_pins_identical": true,
+  "manufacturing": "All four copper Gerbers, all through/blind drill programs, mask, paste, board edge, front legend, and IPC-D-356 have identical commands after ignoring date/revision headers. Only bottom legend changes.",
+  "CC14": {
+    "old": "MKS2B042201F00KSSD",
+    "new": "MKS2B041501E00JSSD",
+    "land1_size_mm": [
+      1.5,
+      1.5
+    ],
+    "land2_size_mm": [
+      1.5,
+      1.5
+    ],
+    "drill_mm": 0.75,
+    "lead_spacing_mm": 5,
+    "body_old_mm": [
+      7.2,
+      5,
+      10
+    ],
+    "body_new_mm": [
+      7.2,
+      4.5,
+      9.5
+    ],
+    "model": "KiCad generic rectangular radial STEP body. OpenCascade bounds at native coordinates relative to pin 1 are x=-1.10 to 6.10, y=\u00b12.25, top z=9.50 mm. The through-lead extent is shared with the old model. The new body is contained in the old envelope."
+  }
+}

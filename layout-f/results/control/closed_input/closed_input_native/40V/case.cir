@@ -1,0 +1,128 @@
+Final feedback AC injection fixture (not a physical board circuit)
+.include "TL431_native.lib"
+Vref5 ref5 0 5.1
+Rdown vcommand 0 1010
+Rf1 out fbref 37620
+Rf2 fbref 0 10100
+Cf1 fbref comp 1.045e-08
+Rlead comp fbk 28987
+Rf3 out leda 267.3
+Vledsense leda ledp 0
+Rbias leda fbk 68.68
+Dled ledp fbk OPTOLED
+.model OPTOLED D(Is=1p N=2 Rs=2 Cjo=50p)
+Xtl431 fbk 0 fbref TL431
+Rf4 ref5 vcommand 1010
+Cf2 vcommand 0 4.935e-10
+Bopto0 opto0 0 V=max(0,I(Vledsense)*1.6)
+Ropto opto0 opto 1k
+Copto opto 0 5.30516476973e-09
+Bcollector vcommand 0 I=max(0,V(opto))*tanh(max(0,V(vcommand))/.15)
+* Well-conditioned DC bias servo with AC injection. Not converter components.
+Vdcj2 out zout 12
+Bdcservo trimdc 0 V=2.5+2000*(v(vcommand)-2.1706815605)
+Rdctrim trimdc acservo 10k
+.nodeset v(out)=12 v(fbk)=5.8 v(fbref)=2.49 v(vcommand)=2.17068 v(trimdc)=2.5 v(acservo)=2.5 v(opto)=.0009
+.options reltol=1e-6 gmin=1e-12
+Cservosense out acout 1
+Racbias acout 0 1G
+Racc_top acout accp 38016.149999999994
+Racc_bot accp 0 9995.75
+Cacc_sense accp 0 105.0n
+Racc_int 0 accn 33330.0
+Cacc_int accn servobuf 100n
+* Physical CP2 has no parallel resistor.
+Gacc 0 servo accp accn .1
+Racc_pole servo 0 1meg
+Cacc_pole servo 0 1.5915n
+Ebuf servobuf 0 servo 0 1
+Cservoinj servobuf acservo 1
+Racc_trim acservo fbref 101000.0
+Rshelf1 vcommand shelf_1 715
+Cshelf1 shelf_1 0 1.5e-05
+Rshelf2 vcommand shelf_2 475
+Cshelf2 shelf_2 0 5.1e-08
+* TLV1811DBVR, LT1634AIS8-2.5 and BSS123LT1G. SGND only.
+* Offset source represents the aggregate equivalent J2 threshold error used in this specimen.
+Rovrefbias out fwovref 47k
+Bovrefmin fwovref 0 I=8u*max(0,min(1,V(fwovref,0)/2.5))
+Bovshunt fwovref 0 I=max(0,(V(fwovref,0)-2.5)/.5)
+Covref fwovref 0 60p IC=0
+Rovtopa out fwovdiv 38.3k
+Rovtopb fwovdiv fwovplus 332
+Rovbottom fwovplus 0 10k
+Rovhyst fwovout fwovplus 9.09Meg
+Bovcmd fwovdrv 0 V=max(0,V(out,0))*min(1,max(0,(V(out,0)-2.4)/.3))*(.5+.5*tanh((V(fwovplus,fwovref)-(0/4.86745))/.0005))
+Rovsend fwovdrv fwovtx 1k
+Tovdelay fwovtx 0 fwovrx 0 Z0=1k TD=4.65e-07
+Rovterm fwovrx 0 1k
+Bovbuf fwovbuf 0 V=2*V(fwovrx,0)
+Rovdrv fwovbuf fwovout 60
+Rovgate fwovout fwovgate 1k
+Rovoff fwovgate 0 100k
+Covgs fwovgate 0 16p
+Covgd fwovgate fwovdrain 4p IC=0
+Covds fwovdrain 0 6p IC=0
+* Level-1 channel adjusted to the 10 V Rds(on) envelope, including the 25 C max 6 ohm.
+Movsink fwovdrain fwovgate 0 0 FWOVMOS W=1u L=1u
+.model FWOVMOS NMOS(Level=1 Vto=2.8 Kp=0.023148148148148 Lambda=0 Is=1p)
+Rovlimit fbk fwovdrain 47
+Bovquiescent out 0 I=8.5u*min(1,max(0,V(out,0)/2.7))
+Bovoutputrail out 0 I=max(0,V(fwovbuf,fwovout)/60)
+* TLV1812 channel B, reference on fwuvref, P-channel BSS84.
+Ruvref accref fwuvref 100000
+Cuvref fwuvref 0 2.2e-06 IC=0
+Ruvins fwuvref 0 227000000
+Iuvbias fwuvref 0 0
+Ruvtopa out fwuvdiv 37.4k
+Ruvtopb fwuvdiv fwuvplus 226
+Ruvbottom fwuvplus 0 10k
+Ruvhyst fwuvout fwuvplus 7.50Meg
+Buvcmd fwuvdrv 0 V=max(0,V(out,0))*min(1,max(0,(V(out,0)-2.4)/.3))*(.5+.5*tanh((V(fwuvplus,fwuvref)-(0/4.76762))/.0005))
+Ruvsend fwuvdrv fwuvtx 1k
+Tuvdelay fwuvtx 0 fwuvrx 0 Z0=1k TD=4.65e-07
+Ruvterm fwuvrx 0 1k
+Buvbuf fwuvbuf 0 V=2*V(fwuvrx,0)
+Ruvdrv fwuvbuf fwuvout 60
+Ruvgate fwuvout fwuvgate 1k
+Ruvoff fwuvgate leda 100k
+Cuvgs fwuvgate leda 68p IC=0
+Cuvgd fwuvgate fwuvdrain 5p IC=0
+Cuvds fwuvdrain leda 5p IC=0
+Muvsink fwuvdrain fwuvgate leda leda FWUVMOS W=1u L=1u
+.model FWUVMOS PMOS(Level=1 Vto=-2 Kp=0.033333333333333 Lambda=0 Is=1p)
+Ruvlimit fwuvdrain fbk 10
+Buvquiescent out 0 I=8.5u*min(1,max(0,V(out,0)/2.7))
+Buvoutputrail out 0 I=max(0,V(fwuvbuf,fwuvout)/60)
+Vaux_precision accref 0 2.5
+
+
+Vzsrc zport 0 DC 0 AC 1
+Bzoutput zout 0 V=(+0.0024350269257785062*v(zx0) +0.18730976352142356*v(zx1) +0.8116756419261687*v(zx2) +0*v(zx3))
+Bza0 za0 0 V=(-0.69417934662910885*v(zx0) +0.040362617302061948*v(zx1) +0.28805819234895264*v(zx2) -4.7504743093733737*v(zx3) +4.7753648014241863*v(zcmd) -0.15998569059298071*v(zport))
+Tzx0 za0 0 zx0 0 Z0=1 TD=5.1020408163265306e-06
+Rzx0 zx0 0 1
+Bza1 za1 0 V=(+0.0029598842062968475*v(zx0) +0.20406056533645531*v(zx1) +0.7937280720794968*v(zx2) -0.0011095215595772227*v(zx3) +0.0010657819788192583*v(zcmd) +0.00028113976290725909*v(zport))
+Tzx1 za1 0 zx1 0 Z0=1 TD=5.1020408163265306e-06
+Rzx1 zx1 0 1
+Bza2 za2 0 V=(+0.0015462258129282827*v(zx0) +0.053147106838367958*v(zx1) +0.94578622475137553*v(zx2) -0.00033981555541045611*v(zx3) +0.00031959771562091487*v(zcmd) +0.00012995183278919693*v(zport))
+Tzx2 za2 0 zx2 0 Z0=1 TD=5.1020408163265306e-06
+Rzx2 zx2 0 1
+Bza3 za3 0 V=(+0.068140251577019181*v(zx0) -0.0041315472676637585*v(zx1) -0.030198363482697117*v(zx2) -0.80849312636512405*v(zx3) -0.19250825738876892*v(zcmd) +0.0064364766710155088*v(zport))
+Tzx3 za3 0 zx3 0 Z0=1 TD=5.1020408163265306e-06
+Rzx3 zx3 0 1
+Bzsink zport 0 I=(-0.16101910936553693*v(zx0) +0.018734551786184953*v(zx1) +0.14875335726778766*v(zx2) -0.45441434413332038*v(zx3) +1.4216132405731281*v(zcmd) -0.066681751739333023*v(zport))
+Ccmdblock vcommand acactual 1
+Rblock acactual 0 1G
+Ephysicalctrl zdelay 0 acactual 0 4.03944083543583
+Tcmdtransport zdelay 0 zcmd 0 z0=1 td=400n
+Rcmdmatch zcmd 0 1
+.control
+op
+set wr_singlescale
+set numdgt=12
+ac dec 400 10 19600
+wrdata zin.dat -1/i(Vzsrc)
+quit
+.endc
+.end

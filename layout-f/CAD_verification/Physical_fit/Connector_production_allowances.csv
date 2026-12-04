@@ -1,0 +1,6 @@
+﻿Part A,Part B,Minimum native surface gap mm,Remaining design allowance mm,Basis,board_sha256
+LCON1,RPRE1,3.53296279831531,1.0440225010169424,"Three-dimensional nominal surfaces. Choke maximum envelope, radial placement each 0.25, 0.50 lead forming plus 0.015 mm wire-radius allowance.",ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab
+LCON1,J1,2.0524986890556334,1.44,Housing seated on opposite side. Assumed 1.60 mm board with 10% thickness reserve. Tails evaluated separately.,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab
+LCON1,J1 solder tails,5.9000604481120735,3.6761201508137065,Native faces entering the PCB. Includes connector metal 0.25 allowance and both positions.,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab
+RPRE1,QBP2,3.0500642794251593,,Resistor formed leads checked against front-mounted QBP2.,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab
+DCON1,RBS2,1.8378326951226118,,Native package outlines and pins on component face.,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab

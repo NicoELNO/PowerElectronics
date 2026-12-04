@@ -1,0 +1,152 @@
+{
+  "Annotated_layout.pdf": {
+    "pages": 2,
+    "sha256": "ba7fd9fcc39ac593cde716b093a08465a0165fb888b4dd50eca9ab0b02c8b540",
+    "sheets": [
+      {
+        "page": 1,
+        "words": 320,
+        "width_pt": 1100.0,
+        "height_pt": 735.0
+      },
+      {
+        "page": 2,
+        "words": 308,
+        "width_pt": 1100.0,
+        "height_pt": 735.0
+      }
+    ]
+  },
+  "Copper_layers.pdf": {
+    "pages": 4,
+    "sha256": "cc8def26b02e0879b7781253002f587e6cec99aa0cb194e5105e557a4600be3d",
+    "sheets": [
+      {
+        "page": 1,
+        "words": 26,
+        "width_pt": 1100.0,
+        "height_pt": 735.0
+      },
+      {
+        "page": 2,
+        "words": 27,
+        "width_pt": 1100.0,
+        "height_pt": 735.0
+      },
+      {
+        "page": 3,
+        "words": 27,
+        "width_pt": 1100.0,
+        "height_pt": 735.0
+      },
+      {
+        "page": 4,
+        "words": 26,
+        "width_pt": 1100.0,
+        "height_pt": 735.0
+      }
+    ]
+  },
+  "Layout_bottom.pdf": {
+    "pages": 1,
+    "sha256": "70ff6b44e80d72072ad1a34ca34abf5433f03f0391bd940f81c26925fd70b83b",
+    "sheets": [
+      {
+        "page": 1,
+        "words": 152,
+        "width_pt": 1100.0,
+        "height_pt": 735.0
+      }
+    ]
+  },
+  "Layout_top.pdf": {
+    "pages": 1,
+    "sha256": "688aa178d8f8918a02e2748c4a80eb86cd48a172890886febfd1a4553c8abd10",
+    "sheets": [
+      {
+        "page": 1,
+        "words": 208,
+        "width_pt": 1100.0,
+        "height_pt": 735.0
+      }
+    ]
+  },
+  "Schematic.pdf": {
+    "pages": 12,
+    "sha256": "8fdb92abf2746460f46867b8d35f6cc206cc04c1b8a1ec40e6efd94035732e8c",
+    "sheets": [
+      {
+        "page": 1,
+        "words": 399,
+        "width_pt": 1190.6,
+        "height_pt": 907.1
+      },
+      {
+        "page": 2,
+        "words": 330,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 3,
+        "words": 273,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 4,
+        "words": 296,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 5,
+        "words": 203,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 6,
+        "words": 187,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 7,
+        "words": 243,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 8,
+        "words": 246,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 9,
+        "words": 196,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 10,
+        "words": 216,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 11,
+        "words": 303,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      },
+      {
+        "page": 12,
+        "words": 224,
+        "width_pt": 1190.5,
+        "height_pt": 841.9
+      }
+    ]
+  }
+}

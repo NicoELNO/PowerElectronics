@@ -1,0 +1,2341 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-04T01:04:46",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad",
+            "violations": [
+                {
+                    "description": "Assigned footprint (tp4_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP4 [TestPoint]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 214.63
+                            },
+                            "uuid": "adca130e-e897-5e41-906b-508398c29ebb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (compact_c1) doesn't match footprint filters (CP_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C_Polarized]",
+                            "pos": {
+                                "x": 30.48,
+                                "y": 88.9
+                            },
+                            "uuid": "033dfd03-a5ad-5755-99cf-870820a3bd0b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (compact_j1) doesn't match footprint filters (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_01x02]",
+                            "pos": {
+                                "x": 44.45,
+                                "y": 144.78
+                            },
+                            "uuid": "e04bc4fc-f165-582b-9f19-afb33b475196"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (c5_c_1206_3216metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C]",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 88.9
+                            },
+                            "uuid": "5b2a7803-80b6-54f5-b609-552c8b4989ed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp5_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP5 [TestPoint]",
+                            "pos": {
+                                "x": 62.23,
+                                "y": 214.63
+                            },
+                            "uuid": "99d81b1c-f559-5df3-a45d-b9f2e8f49dab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (c6_c_1206_3216metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C]",
+                            "pos": {
+                                "x": 87.63,
+                                "y": 88.9
+                            },
+                            "uuid": "bbe5eb71-b750-50c2-9d00-a12988f716d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp6_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP6 [TestPoint]",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 214.63
+                            },
+                            "uuid": "a5cc9007-e601-5346-939a-4e5150c901d1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp13_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP13 [TestPoint]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 214.63
+                            },
+                            "uuid": "96a14c50-14ba-59d0-b208-6976eebe6cd8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc13_vishay_wsl2512_0r1) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC13 [R]",
+                            "pos": {
+                                "x": 161.29,
+                                "y": 160.02
+                            },
+                            "uuid": "5b73128e-19d9-57a7-801b-bc1c3af2ba46"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp14_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP14 [TestPoint]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 214.63
+                            },
+                            "uuid": "8bb1e0b4-0c79-546c-bccd-9fe4efafc1b9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp15_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP15 [TestPoint]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 214.63
+                            },
+                            "uuid": "09b775f5-eec1-5cd5-bd07-e38e7c14c51a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp16_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP16 [TestPoint]",
+                            "pos": {
+                                "x": 242.57,
+                                "y": 214.63
+                            },
+                            "uuid": "86ebea42-5019-561b-9934-e27b24ba9bd8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (output_cap_f12) doesn't match footprint filters (CP_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C_Polarized]",
+                            "pos": {
+                                "x": 270.51,
+                                "y": 190.5
+                            },
+                            "uuid": "35225fad-6985-4733-a9cf-3b33d7f8ec53"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp17_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP17 [TestPoint]",
+                            "pos": {
+                                "x": 278.13,
+                                "y": 214.63
+                            },
+                            "uuid": "7bf87a2c-f0ed-5aeb-bfc5-c9a5cd2be923"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d1_st_psmc_to277a) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [STPS10M120SF]",
+                            "pos": {
+                                "x": 293.37,
+                                "y": 82.55
+                            },
+                            "uuid": "754af5df-3d93-5011-9b55-c091e37ca0f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d2_st_psmc_to277a) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [STPS10M120SF]",
+                            "pos": {
+                                "x": 293.37,
+                                "y": 119.38
+                            },
+                            "uuid": "f5e61b53-35e0-51d4-b26c-6e51e2837728"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (output_cap_f12) doesn't match footprint filters (CP_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C_Polarized]",
+                            "pos": {
+                                "x": 300.99,
+                                "y": 190.5
+                            },
+                            "uuid": "64512598-672f-41cc-a9fe-bbc5c4884de6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'RECT'",
+                            "pos": {
+                                "x": 312.42,
+                                "y": 100.33
+                            },
+                            "uuid": "8858f592-a881-50a1-bb29-267392d92905"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Assigned footprint (tp18_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP18 [TestPoint]",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 214.63
+                            },
+                            "uuid": "6f29708a-5d98-5f72-9a71-37a8cf474fd1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (etd29_choke_b66359b) doesn't match footprint filters (Choke_* *Coil* Inductor_* L_*)",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [L]",
+                            "pos": {
+                                "x": 331.47,
+                                "y": 100.33
+                            },
+                            "uuid": "d2dfc70a-6533-5dbc-8816-6f010d5fcadf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (output_cap_f12) doesn't match footprint filters (CP_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C_Polarized]",
+                            "pos": {
+                                "x": 331.47,
+                                "y": 190.5
+                            },
+                            "uuid": "c62de54a-ba3f-40f1-bfe9-d869b8672fbd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (panasonic_oscon_c10_6.3x9.9) doesn't match footprint filters (CP_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C_Polarized]",
+                            "pos": {
+                                "x": 355.6,
+                                "y": 119.38
+                            },
+                            "uuid": "a4990b91-9f0b-5a4b-a8cb-e1b09f8d52b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (output_cap_f12) doesn't match footprint filters (CP_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C_Polarized]",
+                            "pos": {
+                                "x": 361.95,
+                                "y": 190.5
+                            },
+                            "uuid": "61395680-6767-4d46-9cc4-ae7b2f58d2b6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (compact_j2) doesn't match footprint filters (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_01x02]",
+                            "pos": {
+                                "x": 364.49,
+                                "y": 166.37
+                            },
+                            "uuid": "e51ecaa9-7e04-5556-ac4d-8e8ad213605c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (c4_c_1206_3216metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C]",
+                            "pos": {
+                                "x": 388.62,
+                                "y": 119.38
+                            },
+                            "uuid": "5fb580c8-3f22-5000-b4b4-d285e832d1f4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp1_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP1 [TestPoint]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 270.51
+                            },
+                            "uuid": "7758038e-c1ab-5cb9-a5d5-23af8fc70a01"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc8_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC8 [C]",
+                            "pos": {
+                                "x": 30.48,
+                                "y": 213.36
+                            },
+                            "uuid": "1150abcb-0aea-5cda-9c71-a5f30f2dd9dd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc7_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC7 [R]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 138.43
+                            },
+                            "uuid": "4e3bf049-30bb-5a72-aa4e-f875bc26a89f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc8_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC8 [R]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 161.29
+                            },
+                            "uuid": "2d5d904c-eaef-5773-b47f-ef58e1d7f642"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp2_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP2 [TestPoint]",
+                            "pos": {
+                                "x": 54.61,
+                                "y": 270.51
+                            },
+                            "uuid": "9f93f8d1-1858-5d43-96a8-93c3db6e2c99"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc9_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC9 [C]",
+                            "pos": {
+                                "x": 57.15,
+                                "y": 213.36
+                            },
+                            "uuid": "3563107c-ea54-5522-a58d-06b46e78ddf3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp3_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP3 [TestPoint]",
+                            "pos": {
+                                "x": 82.55,
+                                "y": 270.51
+                            },
+                            "uuid": "67ab8f43-2b92-556b-ae09-1597d2ec4db7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc9_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC9 [R]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 138.43
+                            },
+                            "uuid": "82168cd0-c61c-52d0-98aa-6d168c8bd1cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc10_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC10 [R]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 161.29
+                            },
+                            "uuid": "d2abe37b-27c7-5879-a58e-b78cfdd76db4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc7_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC7 [C]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 177.8
+                            },
+                            "uuid": "fd431e8b-f20f-5a0f-9b7d-c63b365e19c2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc11_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC11 [R]",
+                            "pos": {
+                                "x": 110.49,
+                                "y": 207.01
+                            },
+                            "uuid": "028689e0-ca4f-5c62-9270-2cc563b4c286"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp7_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP7 [TestPoint]",
+                            "pos": {
+                                "x": 111.76,
+                                "y": 270.51
+                            },
+                            "uuid": "62a727eb-890e-5e52-97f5-9a478fa7e1dc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc4_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC4 [R]",
+                            "pos": {
+                                "x": 139.7,
+                                "y": 62.23
+                            },
+                            "uuid": "7e04fcf8-daaf-59a0-82a7-fed7e185d903"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc5_bourns_3224w) doesn't match footprint filters (Potentiometer*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC5 [R_Potentiometer]",
+                            "pos": {
+                                "x": 139.7,
+                                "y": 93.98
+                            },
+                            "uuid": "71d3cd50-0947-5651-bbd0-ba56f7416f27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp8_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP8 [TestPoint]",
+                            "pos": {
+                                "x": 140.97,
+                                "y": 270.51
+                            },
+                            "uuid": "9fbfaaf3-2bf5-543b-afa0-af0146ef845b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc6_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC6 [R]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 137.16
+                            },
+                            "uuid": "608b80d6-7b70-5c59-8383-c48143b8c761"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc10_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC10 [C]",
+                            "pos": {
+                                "x": 151.13,
+                                "y": 213.36
+                            },
+                            "uuid": "473eed1d-0eb1-5218-a036-1ac8b28313b3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp9_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP9 [TestPoint]",
+                            "pos": {
+                                "x": 170.18,
+                                "y": 270.51
+                            },
+                            "uuid": "0e52ddbe-f765-572c-8cc2-12215d446db4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc11_c_1206_3216metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC11 [C]",
+                            "pos": {
+                                "x": 177.8,
+                                "y": 213.36
+                            },
+                            "uuid": "6e81382f-9983-5d47-a6fe-bef3d7690caa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc6_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC6 [C]",
+                            "pos": {
+                                "x": 180.34,
+                                "y": 137.16
+                            },
+                            "uuid": "fbc59a72-7158-5123-8557-4f8d3eb09bea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc4_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC4 [C]",
+                            "pos": {
+                                "x": 181.61,
+                                "y": 68.58
+                            },
+                            "uuid": "53f74293-279d-5022-b18d-9422a7243a4e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp10_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP10 [TestPoint]",
+                            "pos": {
+                                "x": 199.39,
+                                "y": 270.51
+                            },
+                            "uuid": "93938f1a-6e83-5ca4-847b-fc81edf0f6bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc5_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC5 [C]",
+                            "pos": {
+                                "x": 209.55,
+                                "y": 68.58
+                            },
+                            "uuid": "1c1919a1-5461-58b9-bff4-641fb4a6a84b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc12_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC12 [C]",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 213.36
+                            },
+                            "uuid": "ee05abfa-4be1-5f5d-a91d-3c344c5dd717"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp11_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP11 [TestPoint]",
+                            "pos": {
+                                "x": 228.6,
+                                "y": 270.51
+                            },
+                            "uuid": "ba5d467a-2c0f-56cc-9410-ce8f423eba3e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc13_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC13 [C]",
+                            "pos": {
+                                "x": 246.38,
+                                "y": 213.36
+                            },
+                            "uuid": "35a41547-c10d-5496-ab9f-22b84f28286e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp12_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TP12 [TestPoint]",
+                            "pos": {
+                                "x": 256.54,
+                                "y": 270.51
+                            },
+                            "uuid": "40a0c345-103b-5849-950b-049e83943fb9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc1_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC1 [R]",
+                            "pos": {
+                                "x": 257.81,
+                                "y": 119.38
+                            },
+                            "uuid": "d0ec7949-dccb-5706-aa94-b15bf0b0e832"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc12_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC12 [R]",
+                            "pos": {
+                                "x": 273.05,
+                                "y": 213.36
+                            },
+                            "uuid": "5e43f033-bb94-5165-b896-3d18d8a7b3f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc1_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC1 [C]",
+                            "pos": {
+                                "x": 289.56,
+                                "y": 140.97
+                            },
+                            "uuid": "445d45ae-e9d1-5f91-bf96-905aa07e2be7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc3_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC3 [R]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 119.38
+                            },
+                            "uuid": "0588ccc3-b918-5c7a-9de2-aefd8b692d54"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rc2_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RC2 [R]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 153.67
+                            },
+                            "uuid": "4b37d07f-f20b-5de5-b5e7-e4d477a8dbe3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc2_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC2 [C]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 213.36
+                            },
+                            "uuid": "6a0a2b0b-99d3-563b-99cd-a15fe3ec0664"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cc3_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CC3 [C]",
+                            "pos": {
+                                "x": 377.19,
+                                "y": 213.36
+                            },
+                            "uuid": "a8246f5b-f165-56c6-924e-c8e820a125df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (sot-23) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DTR1 [BAT54]",
+                            "pos": {
+                                "x": 322.58,
+                                "y": 157.48
+                            },
+                            "uuid": "0c9e80ef-4d5a-5ba3-9ae4-e4e2ffbd13ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d1_st_psmc_to277a) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DFW1 [STPS10M120SF]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 40.64
+                            },
+                            "uuid": "1f34b94c-2315-5546-aaaf-1cb8c20c4e1a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d1_st_psmc_to277a) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DFW2 [STPS10M120SF]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 67.31
+                            },
+                            "uuid": "b5fe7f8b-42ee-5fc4-9642-a682e6333d07"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d1_st_psmc_to277a) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DFW3 [STPS10M120SF]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 93.98
+                            },
+                            "uuid": "78b6754f-0fbb-5731-8586-ecdaf6919ec6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (d1_st_psmc_to277a) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DFW4 [STPS10M120SF]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 120.65
+                            },
+                            "uuid": "0e261763-bcbc-5167-8d5c-831e76f34913"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (tp8_testpoint_pad_d1.0mm) doesn't match footprint filters (Pin* Test*)",
+                    "items": [
+                        {
+                            "description": "Symbol TPCT1 [TestPoint]",
+                            "pos": {
+                                "x": 289.56,
+                                "y": 234.95
+                            },
+                            "uuid": "8bc8b922-9fe5-5f63-8398-a155df57924c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (dg1_d_sma) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DG1 [D_Schottky]",
+                            "pos": {
+                                "x": 38.1,
+                                "y": 204.47
+                            },
+                            "uuid": "55efc4f0-ab8d-5a89-92ec-e543709b4a85"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg13_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG13 [R]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 119.38
+                            },
+                            "uuid": "95095508-289c-58d0-95b4-26c6a2665d63"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg1_r_1206_3216metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG1 [R]",
+                            "pos": {
+                                "x": 55.88,
+                                "y": 179.07
+                            },
+                            "uuid": "7785240f-ad96-5124-ad75-f6791da6e8cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg2_r_1206_3216metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG2 [R]",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 204.47
+                            },
+                            "uuid": "e60db499-ea96-58ab-abe3-86aa9f6cc6bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg3_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG3 [R]",
+                            "pos": {
+                                "x": 92.71,
+                                "y": 231.14
+                            },
+                            "uuid": "03cb6591-e5b9-52ed-8ad1-b4115a9ff711"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg14_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG14 [R]",
+                            "pos": {
+                                "x": 102.87,
+                                "y": 119.38
+                            },
+                            "uuid": "57f244c9-2329-5fa6-b234-e259db5ba4db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cg3_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CG3 [C]",
+                            "pos": {
+                                "x": 124.46,
+                                "y": 67.31
+                            },
+                            "uuid": "a2c7a257-2f02-5bd5-b104-ce4642145ada"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cg1_c_1206_3216metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CG1 [C]",
+                            "pos": {
+                                "x": 124.46,
+                                "y": 109.22
+                            },
+                            "uuid": "fd96329c-ebf4-5e1a-b6bb-7abf4f19ae57"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (compact_dg2) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DG2 [D_Schottky]",
+                            "pos": {
+                                "x": 134.62,
+                                "y": 204.47
+                            },
+                            "uuid": "df8f6c9a-7591-5362-8b9a-700c016cb72d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg4_r_1206_3216metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG4 [R]",
+                            "pos": {
+                                "x": 152.4,
+                                "y": 179.07
+                            },
+                            "uuid": "af64b197-b73f-577e-a0dc-345e9b0d9327"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cg4_c_1206_3216metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CG4 [C]",
+                            "pos": {
+                                "x": 156.21,
+                                "y": 67.31
+                            },
+                            "uuid": "b0c2b45b-e71a-54cc-aaa8-f1be3f0f98d2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg17_r_2512_6332metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG17 [R]",
+                            "pos": {
+                                "x": 171.45,
+                                "y": 109.22
+                            },
+                            "uuid": "34076db8-e040-55cf-b72e-358f54cf6a02"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg5_r_1206_3216metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG5 [R]",
+                            "pos": {
+                                "x": 173.99,
+                                "y": 204.47
+                            },
+                            "uuid": "aac7a8ee-285e-51f9-a78a-11b094099cbf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg6_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG6 [R]",
+                            "pos": {
+                                "x": 189.23,
+                                "y": 231.14
+                            },
+                            "uuid": "541e67c6-cd48-53df-a354-1726e03f8aea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (dg3_d_sma) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DG3 [D_Schottky]",
+                            "pos": {
+                                "x": 229.87,
+                                "y": 204.47
+                            },
+                            "uuid": "0b65ff1b-fa63-548e-a1bd-fd0076bc1c9e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg7_r_1206_3216metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG7 [R]",
+                            "pos": {
+                                "x": 247.65,
+                                "y": 179.07
+                            },
+                            "uuid": "09043710-37e8-5bd9-b30c-c9877eb32f93"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg15_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG15 [R]",
+                            "pos": {
+                                "x": 254.0,
+                                "y": 119.38
+                            },
+                            "uuid": "c51ddae7-e0d6-510c-b315-2916a0bace1d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg8_r_1206_3216metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG8 [R]",
+                            "pos": {
+                                "x": 270.51,
+                                "y": 204.47
+                            },
+                            "uuid": "b1be0b0b-5ce7-526a-8b66-4f9e4c4b288a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg9_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG9 [R]",
+                            "pos": {
+                                "x": 284.48,
+                                "y": 231.14
+                            },
+                            "uuid": "2b0b1aaf-2711-5333-b63f-3f816fb096b5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg16_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG16 [R]",
+                            "pos": {
+                                "x": 306.07,
+                                "y": 119.38
+                            },
+                            "uuid": "25ea818c-9d6b-568f-8b59-4bd8bb3d9f9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cg5_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CG5 [C]",
+                            "pos": {
+                                "x": 326.39,
+                                "y": 67.31
+                            },
+                            "uuid": "097ded1d-9e65-53ef-bf32-e5998be3f384"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cg2_c_1206_3216metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CG2 [C]",
+                            "pos": {
+                                "x": 326.39,
+                                "y": 109.22
+                            },
+                            "uuid": "a8c45290-2fdf-5e3a-b984-4f245bfd27f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (dg4_d_sma) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DG4 [D_Schottky]",
+                            "pos": {
+                                "x": 326.39,
+                                "y": 204.47
+                            },
+                            "uuid": "04ec3c88-2f64-5661-9899-e107d0d702c8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg10_r_1206_3216metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG10 [R]",
+                            "pos": {
+                                "x": 344.17,
+                                "y": 179.07
+                            },
+                            "uuid": "1fd3ba20-7d22-5a4c-9ac8-92306a8ac416"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cg6_c_1206_3216metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CG6 [C]",
+                            "pos": {
+                                "x": 359.41,
+                                "y": 67.31
+                            },
+                            "uuid": "3dd1e66e-095a-578e-8ff8-bf2999a120c0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg11_r_1206_3216metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG11 [R]",
+                            "pos": {
+                                "x": 365.76,
+                                "y": 204.47
+                            },
+                            "uuid": "d77d4957-bb74-5cff-97fd-956a9c589642"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg18_r_2512_6332metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG18 [R]",
+                            "pos": {
+                                "x": 374.65,
+                                "y": 109.22
+                            },
+                            "uuid": "b231e621-c0b7-54b7-bdaf-a849bd71bd72"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rg12_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RG12 [R]",
+                            "pos": {
+                                "x": 381.0,
+                                "y": 231.14
+                            },
+                            "uuid": "7e6a0c29-bef7-59da-86cb-7cbbee6fec30"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ac05_p25) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RPRE1 [R]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 67.31
+                            },
+                            "uuid": "a8e72429-4455-5e4f-ba63-2085af58c6ce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (j7_jst_xh_b2b-xh-a_1x02_p2.50mm_vertical) doesn't match footprint filters (Connector*:*_1x??_*)",
+                    "items": [
+                        {
+                            "description": "Symbol J7 [Conn_01x02]",
+                            "pos": {
+                                "x": 30.48,
+                                "y": 57.15
+                            },
+                            "uuid": "21008f72-e359-55fb-a420-0efcf6eaf65f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ca6_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CA6 [C]",
+                            "pos": {
+                                "x": 41.91,
+                                "y": 176.53
+                            },
+                            "uuid": "bda68dff-9f13-5c15-98c9-b859489ad5a1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ca1_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CA1 [C]",
+                            "pos": {
+                                "x": 66.04,
+                                "y": 57.15
+                            },
+                            "uuid": "f437bc89-2d77-5284-b2ad-a8544fbbc70d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (da1_sot-23) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DA1 [BAT54]",
+                            "pos": {
+                                "x": 80.01,
+                                "y": 223.52
+                            },
+                            "uuid": "32417fd9-7109-5f38-8dc6-5a107e71a29e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (sot-23) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DA2 [BAT54]",
+                            "pos": {
+                                "x": 80.01,
+                                "y": 246.38
+                            },
+                            "uuid": "c457f558-fa77-5369-aa74-0b9c8c51dc57"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ra6_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RA6 [R]",
+                            "pos": {
+                                "x": 82.55,
+                                "y": 171.45
+                            },
+                            "uuid": "e3a9ae08-e7cb-5496-a478-76d3bb3fdcff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ra1_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RA1 [R]",
+                            "pos": {
+                                "x": 113.03,
+                                "y": 91.44
+                            },
+                            "uuid": "c8aee9a0-0629-5f5c-a640-6c91f56af89d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ra7_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RA7 [R]",
+                            "pos": {
+                                "x": 120.65,
+                                "y": 171.45
+                            },
+                            "uuid": "bfd327a3-a02e-5a90-9d6b-a724b6860323"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ra2_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RA2 [R]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 113.03
+                            },
+                            "uuid": "f0b8b6a9-bbcb-5f09-b48c-e9d59c551cb1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ca2_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CA2 [C]",
+                            "pos": {
+                                "x": 165.1,
+                                "y": 57.15
+                            },
+                            "uuid": "a118f026-15c5-5a40-8677-6e5cfb41015f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ra3_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RA3 [R]",
+                            "pos": {
+                                "x": 168.91,
+                                "y": 91.44
+                            },
+                            "uuid": "7661aba3-2e16-5758-bca2-1df9c31e6b2a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ra4_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RA4 [R]",
+                            "pos": {
+                                "x": 187.96,
+                                "y": 179.07
+                            },
+                            "uuid": "5e8c3fd2-0ef5-52e3-b790-8f994123e69e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ca3_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CA3 [C]",
+                            "pos": {
+                                "x": 193.04,
+                                "y": 57.15
+                            },
+                            "uuid": "de818fc4-7585-51ee-a771-ba5557be4caf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ra5_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RA5 [R]",
+                            "pos": {
+                                "x": 236.22,
+                                "y": 151.13
+                            },
+                            "uuid": "b9932d28-704e-5f48-a8b7-1ebfa9920ecd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (compact_da3) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DA3 [BAT54]",
+                            "pos": {
+                                "x": 257.81,
+                                "y": 223.52
+                            },
+                            "uuid": "7bb375a1-f348-5362-8e04-0ef251322d56"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (compact_da4) doesn't match footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+                    "items": [
+                        {
+                            "description": "Symbol DA4 [BAT54]",
+                            "pos": {
+                                "x": 257.81,
+                                "y": 246.38
+                            },
+                            "uuid": "dbd8e5df-ac61-5c36-9c90-30f8c11b0bdd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ra8_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RA8 [R]",
+                            "pos": {
+                                "x": 313.69,
+                                "y": 111.76
+                            },
+                            "uuid": "af4e1530-fabc-5795-993f-972ad8466efe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ca4_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CA4 [C]",
+                            "pos": {
+                                "x": 350.52,
+                                "y": 138.43
+                            },
+                            "uuid": "2f00f081-9559-593c-8b77-324e9c1a7d1c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (ca5_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CA5 [C]",
+                            "pos": {
+                                "x": 382.27,
+                                "y": 64.77
+                            },
+                            "uuid": "244f64d7-757d-504b-b13c-23c469bbf6e8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rf1_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RF1 [R]",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 87.63
+                            },
+                            "uuid": "ff7d2521-2978-547b-a3ab-ead2e1f5d6fd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rf2_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RF2 [R]",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 146.05
+                            },
+                            "uuid": "15aace90-a606-5d99-9bb1-53af093c6ea3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cf1_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CF1 [C]",
+                            "pos": {
+                                "x": 119.38,
+                                "y": 111.76
+                            },
+                            "uuid": "6c8b9e92-d8f8-53d7-9629-9815b0eb330d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (feedback_r0805) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RF6 [R]",
+                            "pos": {
+                                "x": 139.7,
+                                "y": 80.01
+                            },
+                            "uuid": "98dcf2f8-7c1a-41fe-8c8c-4e0a2289a516"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (feedback_r0805) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RF7 [R]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 111.76
+                            },
+                            "uuid": "d593534d-df8a-46e0-87a6-f7072aac5fcf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rf3_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RF3 [R]",
+                            "pos": {
+                                "x": 176.53,
+                                "y": 72.39
+                            },
+                            "uuid": "0d73ba05-2d1b-5638-b5b7-b26daa86ac2e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (4n35_x006_w10.16) doesn't match footprint filters (DIP*W7.62mm*)",
+                    "items": [
+                        {
+                            "description": "Symbol UF2 [4N35]",
+                            "pos": {
+                                "x": 209.55,
+                                "y": 100.33
+                            },
+                            "uuid": "c56ac9cc-9d37-5058-b1f7-6b36270a3534"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (rf4_r_0805_2012metric) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RF4 [R]",
+                            "pos": {
+                                "x": 276.86,
+                                "y": 72.39
+                            },
+                            "uuid": "8dbae6cf-cfed-5af3-b98c-39c40a5f5edb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (feedback_r0805) doesn't match footprint filters (R_*)",
+                    "items": [
+                        {
+                            "description": "Symbol RF5 [R]",
+                            "pos": {
+                                "x": 300.99,
+                                "y": 132.08
+                            },
+                            "uuid": "7267d842-889c-4279-82a8-f55e5de04421"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (cf2_c_0805_2012metric) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CF2 [C]",
+                            "pos": {
+                                "x": 326.39,
+                                "y": 132.08
+                            },
+                            "uuid": "8fa7d6fb-90ae-5da3-a140-c552c55b1010"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (avx_taj_a_3216) doesn't match footprint filters (CP_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CF3 [C_Polarized]",
+                            "pos": {
+                                "x": 351.79,
+                                "y": 148.59
+                            },
+                            "uuid": "ec9a5f21-8d84-5935-be4b-02de68a68b38"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (we_hcf_2815_74436410150) doesn't match footprint filters (Choke_* *Coil* Inductor_* L_*)",
+                    "items": [
+                        {
+                            "description": "Symbol LCON1 [L]",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 58.42
+                            },
+                            "uuid": "0cdc6c93-f5bc-5a45-822f-7ddeab6a23ca"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (wima_mkp4_31.5x17x29_p27.5) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CFD1 [C]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 125.73
+                            },
+                            "uuid": "d3864c47-babe-5797-85cd-7e96704cd544"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Four items connected at 2273300, 1866900",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 6,35 mm",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 186.69
+                            },
+                            "uuid": "dfa85b83-32a8-555c-8b0f-02f823c2ad7c"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 35,56 mm",
+                            "pos": {
+                                "x": 227.33,
+                                "y": 186.69
+                            },
+                            "uuid": "105ab3f7-b00d-5b09-80a7-a6f437701d27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "description": "Assigned footprint (wima_mkp4_31.5x17x29_p27.5) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CFD2 [C]",
+                            "pos": {
+                                "x": 274.32,
+                                "y": 125.73
+                            },
+                            "uuid": "adda5595-50d6-5a8d-a058-c62ab4de2b37"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Assigned footprint (wima_mkp4_31.5x17x29_p27.5) doesn't match footprint filters (C_*)",
+                    "items": [
+                        {
+                            "description": "Symbol CFD3 [C]",
+                            "pos": {
+                                "x": 322.58,
+                                "y": 125.73
+                            },
+                            "uuid": "334ccc2a-d547-552d-9de7-c1af67803900"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                }
+            ]
+        },
+        {
+            "path": "/Current-mode control and current sensing/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/7e0ee777-ce88-5217-99f5-377bf91b82ba",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'RT_TRIM'",
+                            "pos": {
+                                "x": 139.7,
+                                "y": 66.04
+                            },
+                            "uuid": "54a13182-6fe1-57a4-9759-4545f984af47"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Gate drivers and gate discharge networks/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/7767cd7c-a073-54f9-95c2-970e84d9b40d",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'OFF_Q1'",
+                            "pos": {
+                                "x": 41.91,
+                                "y": 204.47
+                            },
+                            "uuid": "069187cf-ad83-5481-bf2e-d5adeb526450"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'OFF_Q2'",
+                            "pos": {
+                                "x": 138.43,
+                                "y": 204.47
+                            },
+                            "uuid": "de384942-baa4-5be1-b829-de86beb5b382"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'OFF_Q3'",
+                            "pos": {
+                                "x": 233.68,
+                                "y": 204.47
+                            },
+                            "uuid": "4f68fe53-6488-5bc9-9bec-c06ede84af72"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'OFF_Q4'",
+                            "pos": {
+                                "x": 330.2,
+                                "y": 204.47
+                            },
+                            "uuid": "51fb566a-6dfc-5cf7-8cc0-1aad6eb8c6e0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Auxiliary supply and bootstrap precharge/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/1a13db2d-a253-53c1-ba89-bb0974223ddb",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'RESET_N'",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 113.03
+                            },
+                            "uuid": "6d081f36-a10b-5818-802b-e7615a32e644"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'PNP_BASE'",
+                            "pos": {
+                                "x": 168.91,
+                                "y": 113.03
+                            },
+                            "uuid": "08252d60-c5ae-5952-bebf-2a1fda9f55db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'NPN_BASE'",
+                            "pos": {
+                                "x": 240.03,
+                                "y": 151.13
+                            },
+                            "uuid": "bc464ff4-c174-50ef-ad08-1580a8ec518d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Isolated feedback and compensation/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/39500dcb-f4fb-533b-aa2f-a0531adb378a",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'FB_COMP'",
+                            "pos": {
+                                "x": 123.19,
+                                "y": 111.76
+                            },
+                            "uuid": "a4fb36e2-f5d3-42a7-b27c-209dad4e688f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'VCOMMAND_SHELF_L'",
+                            "pos": {
+                                "x": 351.79,
+                                "y": 132.08
+                            },
+                            "uuid": "ec078528-7e52-5fa7-be1b-8a641645e679"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'VCOMMAND_SHELF_H'",
+                            "pos": {
+                                "x": 379.73,
+                                "y": 132.08
+                            },
+                            "uuid": "cbd8c09a-80a0-594e-97d2-8bbf3314ff7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Primary trip and secondary damping/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/3538e1c0-792e-5ed2-91af-a92b65c6418f",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'TRIM_TOP'",
+                            "pos": {
+                                "x": 97.79,
+                                "y": 209.55
+                            },
+                            "uuid": "b7a13333-7b92-5a14-b561-21c080ee7556"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'SNUB_MID'",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 59.69
+                            },
+                            "uuid": "6090f4d3-175c-59e6-b4bf-2a015c836e6f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'TRIP_OUT'",
+                            "pos": {
+                                "x": 237.49,
+                                "y": 157.48
+                            },
+                            "uuid": "18a37f39-d45e-5f05-b5c8-c9b10599d547"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'TRIP_D'",
+                            "pos": {
+                                "x": 294.64,
+                                "y": 157.48
+                            },
+                            "uuid": "f182d90a-a1fe-5451-ab34-6a2d5be6561b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Input precharge and path proving/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/3d971703-aa4d-56c2-b33a-0760b8dccbe2",
+            "violations": []
+        },
+        {
+            "path": "/Supply qualification and bootstrap enable/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/76db786a-90b9-5f65-97f0-254700222b4a",
+            "violations": []
+        },
+        {
+            "path": "/Bridge clamps, damping and Kelvin sense/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/f1bd7aa1-d758-543f-9ce1-8582f5c31031",
+            "violations": []
+        },
+        {
+            "path": "/Secondary precision feedback and J2 calibration/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/54c3ab03-02a7-55d4-8f91-701d45eaa940",
+            "violations": []
+        },
+        {
+            "path": "/Input filter and floating bypass/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/7900e159-bb0b-5252-a725-f7090f3ca298",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'BPXFR'",
+                            "pos": {
+                                "x": 67.31,
+                                "y": 176.53
+                            },
+                            "uuid": "7c7c1c3e-b099-5fd6-8a1d-ec8056631141"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'FILM1'",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 115.57
+                            },
+                            "uuid": "b248bcaa-8a4b-53af-be71-36dd182bafdc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'FILM2'",
+                            "pos": {
+                                "x": 274.32,
+                                "y": 115.57
+                            },
+                            "uuid": "ea24edd6-f18c-5317-8f0a-524fcb48cc21"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'FILM3'",
+                            "pos": {
+                                "x": 322.58,
+                                "y": 115.57
+                            },
+                            "uuid": "ac4e6756-5443-5733-afcd-aa806dfb18aa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        },
+        {
+            "path": "/Secondary output transient window/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/f1236e43-b649-5849-ba9c-1c1a4747dbf6",
+            "violations": [
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'CL_SER'",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 49.53
+                            },
+                            "uuid": "f92437a5-4a9c-54ee-ae78-d37fec079858"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "description": "Global label only appears once in the schematic",
+                    "items": [
+                        {
+                            "description": "Global Label 'CL_USER'",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 222.25
+                            },
+                            "uuid": "0beb8805-7a06-5044-bfef-6c2cb92e7f36"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        }
+    ],
+    "source": "Group15_FullBridge.kicad_sch"
+}

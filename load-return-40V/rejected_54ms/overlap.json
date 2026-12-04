@@ -1,0 +1,130 @@
+{
+  "initial_200us": {
+    "begin_s": 0.054,
+    "end_s": 0.0542,
+    "bins": 20,
+    "cycle_mean_difference": {
+      "j2_V": {
+        "rms": 0.009226877534183994,
+        "max_abs": 0.010160308283280628,
+        "first_difference": -0.0008168111782396181,
+        "last_difference": -0.010160308283280628
+      },
+      "latch_V": {
+        "rms": 0.0,
+        "max_abs": 0.0,
+        "first_difference": 0.0,
+        "last_difference": 0.0
+      },
+      "command_V": {
+        "rms": 0.013692114382530008,
+        "max_abs": 0.041900043695682676,
+        "first_difference": -0.035130559791686,
+        "last_difference": -0.00025570879847736094
+      },
+      "choke_A": {
+        "rms": 0.24327457977059522,
+        "max_abs": 0.7916961156394695,
+        "first_difference": -0.2273216319019138,
+        "last_difference": -0.013726860465693491
+      },
+      "bus_V": {
+        "rms": 0.04753662592395714,
+        "max_abs": 0.1794852852187745,
+        "first_difference": -0.1794852852187745,
+        "last_difference": 0.017639992705539953
+      },
+      "servo_V": {
+        "rms": 0.00024075922606267957,
+        "max_abs": 0.0004217344215557972,
+        "first_difference": -4.282407766176277e-07,
+        "last_difference": -0.0004217344215557972
+      }
+    }
+  },
+  "validated_interval": {
+    "begin_s": 0.0542,
+    "end_s": 0.055389999999999995,
+    "bins": 119,
+    "cycle_mean_difference": {
+      "j2_V": {
+        "rms": 0.019251315719242913,
+        "max_abs": 0.05062144666993085,
+        "first_difference": -0.010114771866970074,
+        "last_difference": -0.012507385677785976
+      },
+      "latch_V": {
+        "rms": 0.0,
+        "max_abs": 0.0,
+        "first_difference": 0.0,
+        "last_difference": 0.0
+      },
+      "command_V": {
+        "rms": 0.4812546305923688,
+        "max_abs": 2.1813524038005885,
+        "first_difference": -0.00022375995930845605,
+        "last_difference": -0.000952292583140224
+      },
+      "choke_A": {
+        "rms": 1.2205791896323812,
+        "max_abs": 6.1100377705463345,
+        "first_difference": 0.00044710541123382797,
+        "last_difference": -0.018855895082173113
+      },
+      "bus_V": {
+        "rms": 0.13897282700592892,
+        "max_abs": 0.4157939768846646,
+        "first_difference": 0.01643188819551966,
+        "last_difference": 0.00630705982912616
+      },
+      "servo_V": {
+        "rms": 0.0003859212244587853,
+        "max_abs": 0.0007028703298384009,
+        "first_difference": -0.00044432639783797967,
+        "last_difference": -0.0002794543915114467
+      }
+    }
+  },
+  "earlier_native_valid_until_s": 0.055392759999991,
+  "measured_common_end_s": 0.055392759999991,
+  "accepted": false,
+  "rms_limits": {
+    "j2_V": 0.01,
+    "choke_A": 0.15,
+    "command_V": 0.05,
+    "bus_V": 0.1,
+    "servo_V": 0.025
+  },
+  "j2_max_difference_limit_V": 0.03,
+  "comparator_crossing": "Both trajectories evaluated at BSS123 model threshold VGS = 2.8 V. Previous controller replay was forced by archived native J2.",
+  "gate_comparison": {
+    "assertions": {
+      "earlier_J2_driven_controller_ms_after_restore": [
+        10.325095474956463,
+        10.943960802227725
+      ],
+      "direct_native_ms_after_restore": [
+        10.347580242653121,
+        10.967095873918579
+      ],
+      "last_minus_earlier_us": [
+        22.484767696659414,
+        23.135071690855156
+      ]
+    },
+    "releases": {
+      "earlier_J2_driven_controller_ms_after_restore": [
+        10.342455691838406,
+        10.96156029151734
+      ],
+      "direct_native_ms_after_restore": [
+        10.36510596242491,
+        10.984443854164034
+      ],
+      "last_minus_earlier_us": [
+        22.65027058650365,
+        22.883562646694443
+      ]
+    }
+  }
+}

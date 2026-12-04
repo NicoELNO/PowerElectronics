@@ -1,0 +1,26 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | settled_floor release_40
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 538203
+last = 8.000000000000e-04
+event_margin        =  2.73570e-01 at=  1.09352e-04
+event_current       =  5.14095e+00 at=  1.09387e-04
+event_primary       =  2.10221e+00 at=  1.05270e-04
+event_fault         =  0.00000e+00 at=  8.00000e-04
+entire_trip_margin  =  2.49648e-01 at=  1.41016e-05
+entire_choke_peak   =  5.31492e+00 at=  9.41126e-06
+j1mean              =  4.00065e+01 from=  1.00000e-04 to=  8.00000e-04
+bridge_mean         =  3.99274e+01 from=  1.00000e-04 to=  8.00000e-04
+event_voltage       =  1.07058e+01 at=  4.19399e-04
+ngspice-47 done

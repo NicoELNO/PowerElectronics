@@ -1,0 +1,8 @@
+* Wurth Elektronik LTspice family model, WE-HCF.lib
+* Official library commit: 1bee3b805fbf84138e07315c862fed2d44d68b33
+.subckt 2815_74436410150_1.5u  1 2
+Rp 1 2 1082
+Cp 1 2 9.173p
+Rs 1 N3 0.00133
+L1 N3 2 1.486u
+.ends 2815_74436410150_1.5u

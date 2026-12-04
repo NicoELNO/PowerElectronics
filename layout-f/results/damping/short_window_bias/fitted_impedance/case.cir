@@ -1,0 +1,63 @@
+Group 15 Layout F ed334be3f722 | 60 V / 5 A | fitted | impedance
+Ccross42 filt_in bus 4.05523168147p
+Ccross30 f_feed bus 0.00423072981857p
+Ccross17 j1protected bus 0.24136206373p
+Ccross16 j1protected filt_in 0.349922815996p
+Ccross15 j1protected f_feed 3.28592483159p
+Kpcb12 Lfoil1 Lfoil2 0.256557864391
+Kpcb02 Lfoil0 Lfoil2 0.22010180358
+Kpcb01 Lfoil0 Lfoil1 0.238674807975
+Rj1guard connector fw_lcon_route 0.00095394521532284
+Lfwroute fw_lcon_route fw_lcon_pad1 7.9094918209859e-09 IC=1.14
+Rfw_winding fw_lcon_pad1 fw_lcon_core 0.002034216
+Lj1guard fw_lcon_core j1protected 1.486e-06 IC=1.14
+Cj1guard fw_lcon_pad1 j1protected 9.173e-12 IC=0.00456
+Rfw_manufacturer_core fw_lcon_pad1 j1protected 1082
+Vinput terminal 0 60.0229 AC 0
+Rfeed terminal source_l 20m
+Lsource source_l connector 100n ic=1.115
+Dguardcatch Lcatch_pcb_n fw_lcon_pad1 DESTR
+Lcatch_pcb j1protected Lcatch_pcb_n 1.91565834122e-09
+.model DESTR D(Is=12n N=1.6 Rs=.028 Cjo=110p Vj=.8 M=.5 Tt=20n BV=200 IBV=1m)
+Vqb1 f_feed filt_in .045
+Rbypass1 j1protected source_common 0.0023
+Rbypass2 source_common bypass_route 0.0023
+Rbypassroute Lr_bypass_n f_feed 0.00232595474875
+Lr_bypass bypass_route Lr_bypass_n 3.04564213206e-09
+Rprebranch j1protected f_feed 10
+Rballast0 filt_in fb0a 0.015
+Rloss0 fb0a fb0c 0.0244723461646
+Lfoil0 fb0c fb0d 4.25652340893e-08
+Cfilm0 fb0d 0 1e-05 ic=59.94425
+Rballast1 filt_in fb1a 0.015
+Rloss1 fb1a fb1c 0.0245274854826
+Lfoil1 fb1c fb1d 4.35505502325e-08
+Cfilm1 fb1d 0 1e-05 ic=59.94425
+Rballast2 filt_in fb2a 0.015
+Rloss2 fb2a fb2c 0.0254529110827
+Lfoil2 fb2c fb2d 4.45287238525e-08
+Cfilm2 fb2d 0 1e-05 ic=59.94425
+Rchoke filt_in zchoke 0.0149206950213
+Lchoke zchoke bus 6.80423392165e-06 ic=1.115
+Cchoke filt_in bus 19.005324062563364p ic=0.0161898
+Lbulkesl bus clead 10n ic=0
+Rcin clead ci 84m
+Cinput ci 0 100u ic=60
+Rc5 bus c5e 10m
+Lc5 c5e c5i 1n
+Cc5 c5i 0 3.5e-07 ic=60
+Rc6 bus c6e 10m
+Lc6 c6e c6i 1n
+Cc6 c6i 0 3.5e-07 ic=60
+Istage bus 0 DC 1.09665
+Iprobe 0 bus DC 0 AC 1
+.control
+set wr_singlescale
+set numdgt=13
+op
+print v(connector) v(bus)
+ac dec 1400 10 30Meg
+wrdata curve.dat v(bus) v(filt_in) v(connector)
+quit
+.endc
+.end

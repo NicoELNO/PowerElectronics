@@ -1,0 +1,15 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "fixture": "60V/field_sensitivity/A_125_2_2_2_mirror",
+  "witness_receipt_sha256": "09436e472c17b8cc69196decba9702e50cd7a431688ae995beab2272f72082fd",
+  "checks": {
+    "intact_accepted": true,
+    "changed_device_model_rejected": true,
+    "changed_case_rejected": true,
+    "truncated_waveform_rejected": true,
+    "missing_recovery_row_rejected": true,
+    "incomplete_end_time_rejected": true,
+    "changed_solver_rejected": true,
+    "restored_accepted": true
+  }
+}

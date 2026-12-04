@@ -1,0 +1,78 @@
+board_sha256,circuit,reference,pad,pin_function,expected_net,from_schematic,from_copper,physical_lands,purpose
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input and precharge,J1,1,Pin_1_1,AGND,AGND,AGND,1,Input return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input and precharge,J1,2,Pin_2_2,J1_PLUS,J1_PLUS,J1_PLUS,1,Connector positive
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input and precharge,LCON1,1,1_1,J1_PLUS,J1_PLUS,J1_PLUS,1,Connector side of choke
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input and precharge,LCON1,2,2_2,VIN_RAW,VIN_RAW,VIN_RAW,1,Protected side of choke
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input and precharge,DCON1,1,K_1,J1_PLUS,J1_PLUS,J1_PLUS,1,"ES3D cathode, package band toward J1"
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input and precharge,DCON1,2,A_2,VIN_RAW,VIN_RAW,VIN_RAW,1,ES3D anode
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input and precharge,RPRE1,1,,VIN_RAW,VIN_RAW,VIN_RAW,1,Source side of 10 ohm series resistor
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input and precharge,RPRE1,2,,VIN_FEED,VIN_FEED,VIN_FEED,1,Filter side of 10 ohm series resistor
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,1,G_1,BPG1,BPG1,BPG1,1,Individual MOSFET gate
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,2,S_2,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,3,S_3,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,4,S_4,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,5,S_5,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,6,S_6,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,7,D_7,VIN_RAW,VIN_RAW,VIN_RAW,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,8,D_8,VIN_RAW,VIN_RAW,VIN_RAW,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,9,D_9,VIN_RAW,VIN_RAW,VIN_RAW,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,10,D_10,VIN_RAW,VIN_RAW,VIN_RAW,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,11,D_11,VIN_RAW,VIN_RAW,VIN_RAW,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,12,D_12,VIN_RAW,VIN_RAW,VIN_RAW,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP1,13,D_13,VIN_RAW,VIN_RAW,VIN_RAW,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,1,G_1,BPG2,BPG2,BPG2,1,Individual MOSFET gate
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,2,S_2,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,3,S_3,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,4,S_4,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,5,S_5,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,6,S_6,BPS,BPS,BPS,1,Common-source point and floating driver return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,7,D_7,VIN_FEED,VIN_FEED,VIN_FEED,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,8,D_8,VIN_FEED,VIN_FEED,VIN_FEED,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,9,D_9,VIN_FEED,VIN_FEED,VIN_FEED,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,10,D_10,VIN_FEED,VIN_FEED,VIN_FEED,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,11,D_11,VIN_FEED,VIN_FEED,VIN_FEED,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,12,D_12,VIN_FEED,VIN_FEED,VIN_FEED,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Power bypass,QBP2,13,D_13,VIN_FEED,VIN_FEED,VIN_FEED,1,Drain side of 10 ohm bypass
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bypass gate driver,UBD1,4,VSSP_4,AGND,AGND,AGND,1,J7-side reference
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bypass gate driver,UBD1,5,VSSS_5,BPS,BPS,BPS,1,Floating secondary return at the two MOSFET sources
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bypass gate driver,UBD1,6,VDDM_6,BPVM,BPVM,BPVM,1,Floating reservoir midpoint
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bypass gate driver,UBD1,7,VDDH_7,BPVH,BPVH,BPVH,1,Floating positive supply
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bypass gate driver,UBD1,8,VDRV_8,BPDRV,BPDRV,BPDRV,1,Floating gate-drive output
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Precharge completion,UB2,2,-IN_2,FILTER_PA,FILTER_PA,FILTER_PA,1,Inverting sense at the damped film input
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Precharge completion,UB2,3,+IN_3,VIN_RAW,VIN_RAW,VIN_RAW,1,Noninverting sense after the connector choke
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Precharge completion,UB2,6,OUT_6,DELTA_O,DELTA_O,DELTA_O,1,Difference-amplifier output
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Precharge completion,UB2,1,REFB_1,HALF5,HALF5,HALF5,1,Independent buffered 2.5 V reference
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Precharge completion,UB2,5,REFA_5,HALF5,HALF5,HALF5,1,Independent buffered 2.5 V reference
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,RFD1,1,,FILTER_PA,FILTER_PA,FILTER_PA,1,Feed into individual 15 milliohm resistor
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,RFD1,2,,FILM1,FILM1,FILM1,1,Single damped capacitor branch
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,CFD1,1,,FILM1,FILM1,FILM1,1,10 uF film capacitor after its own damper
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,CFD1,2,,AGND,AGND,AGND,1,Primary return for this branch
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,RFD2,1,,FILTER_PA,FILTER_PA,FILTER_PA,1,Feed into individual 15 milliohm resistor
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,RFD2,2,,FILM2,FILM2,FILM2,1,Single damped capacitor branch
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,CFD2,1,,FILM2,FILM2,FILM2,1,10 uF film capacitor after its own damper
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,CFD2,2,,AGND,AGND,AGND,1,Primary return for this branch
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,RFD3,1,,FILTER_PA,FILTER_PA,FILTER_PA,1,Feed into individual 15 milliohm resistor
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,RFD3,2,,FILM3,FILM3,FILM3,1,Single damped capacitor branch
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,CFD3,1,,FILM3,FILM3,FILM3,1,10 uF film capacitor after its own damper
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Input damping,CFD3,2,,AGND,AGND,AGND,1,Primary return for this branch
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Primary current sense,RC13,1,,PGND_S,PGND_S,PGND_S,1,Top of current shunt
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Primary current sense,RC13,2,,AGND,AGND,AGND,1,Bottom of current shunt
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Primary current sense,RK1,1,,PGND_S,PGND_S,PGND_S,1,High-side Kelvin link
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Primary current sense,RK1,2,,KS_HIGH,KS_HIGH,KS_HIGH,1,High sense signal
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Primary current sense,RK2,1,,AGND,AGND,AGND,1,Low-side Kelvin link
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Primary current sense,RK2,2,,KS_LOW,KS_LOW,KS_LOW,1,Low sense signal
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bridge drivers,UG1,7,VSS_7,PGND_S,PGND_S,PGND_S,1,VSS and exposed pad return above the current shunt
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bridge drivers,UG1,9,EP_(VSS)_9,PGND_S,PGND_S,PGND_S,1,VSS and exposed pad return above the current shunt
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bridge drivers,UG2,7,VSS_7,PGND_S,PGND_S,PGND_S,1,VSS and exposed pad return above the current shunt
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Bridge drivers,UG2,9,EP_(VSS)_9,PGND_S,PGND_S,PGND_S,1,VSS and exposed pad return above the current shunt
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,UF1,1,K_1,FB_K,FB_K,FB_K,1,TL431 cathode
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,UF1,2,REF_2,FB_REF,FB_REF,FB_REF,1,TL431 reference
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,UF1,3,A_3,SGND,SGND,SGND,1,TL431 anode
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,J2,1,Pin_1_1,SGND,SGND,SGND,1,Isolated secondary return
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,J2,2,Pin_2_2,VOUT,VOUT,VOUT,1,Regulated output
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,RF1,1,,VOUT,VOUT,VOUT,1,Fixed fast-loop divider top
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,RF1,2,,FB_REF,FB_REF,FB_REF,1,Fixed fast-loop divider midpoint
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,RP1,1,,J2_KP,J2_KP,J2_KP,1,Once-selected precision-divider input
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,RP1,2,,PREC_DIV,PREC_DIV,PREC_DIV,1,Precision-divider midpoint
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,UCL1,2,IN_A−_2,CL_REF,CL_REF,CL_REF,1,Fast independent overvoltage threshold
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,Isolated feedback,UCL1,6,IN_B−_6,UV_REF_DELAY,UV_REF_DELAY,UV_REF_DELAY,1,Delayed undervoltage reference

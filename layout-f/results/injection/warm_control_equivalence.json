@@ -1,0 +1,55 @@
+{
+  "source_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "applicable_routed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "old_bom_CC14": {
+    "Reference": "CC14",
+    "Quantity": "1",
+    "Value or description": "2.2u / 50V",
+    "Manufacturer part number / drawing": "MKS2B042201F00KSSD",
+    "Footprint / mounting": "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm",
+    "Population": "Fitted",
+    "Rating and notes": "WIMA polyester film, +/-10%, 5 mm pitch. Measure effective capacitance over installed conditions."
+  },
+  "new_bom_CC14": {
+    "Reference": "CC14",
+    "Quantity": "1",
+    "Value or description": "1.5u / 50V",
+    "Manufacturer part number / drawing": "MKS2B041501E00JSSD",
+    "Footprint / mounting": "Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm",
+    "Population": "Fitted",
+    "Rating and notes": "Primary soft start. WIMA MKS 2 polyester film, 1.5 uF, 50 V, +/-5%, pitch 5 mm. Body 7.2 x 4.5 x 9.5 mm."
+  },
+  "identical_routed_electrical_model": true,
+  "native_geometry_receipt_sha256": "1978c1d62c87d998f8694f2bbfb1418cb15b24b7486b6be88e5acb5fa3ca679a",
+  "FW7_params_sha256": "6d93f194176a9443957c0295e6ee2aef5cf23191b3675a31ffb6b9b4da902215",
+  "FW8_params_sha256": "55703646b4f5c9552abae05fd16bd114271e9ec620c22d30a5e3d13b2740aa2f",
+  "numeric_extraction_sha256": "4cc942a207910823fb2f2966ca529d326c02f50bea54593557735b3e699bc423",
+  "identical_regenerated_native_state_decks": 30,
+  "closed_power_plant_specimens": 19926,
+  "minimum_regulated_command_V": 1.8101643776699285,
+  "maximum_regulated_command_V": 2.2416765965624412,
+  "warm_soft_start_equilibrium_V": 5.049999744975013,
+  "minimum_small_signal_headroom_V": 2.8083231484125717,
+  "SS_clear_margin_above_5V_ADC_full": 0.049999744975012916,
+  "warm_signed_witness": {
+    "plus": {
+      "last_s": 0.0125,
+      "latch_max": 0.0,
+      "max_driven_command_V": 2.180877694346,
+      "minimum_soft_start_headroom_V": 2.869122050629013
+    },
+    "minus": {
+      "last_s": 0.0125,
+      "latch_max": 0.0,
+      "max_driven_command_V": 2.186365195875,
+      "minimum_soft_start_headroom_V": 2.863634549100013
+    }
+  },
+  "signed_models_include_fitted_1p5u": true,
+  "warm_derivative": "At every retained bias SS > PWM command; d min(command, SS) / d SS = 0. The fault latch is clear and SS exceeds its digital full threshold. CC14 changes neither the power Jacobian nor either feedback reference in this operating region.",
+  "scope": "Settled continuous operation only. Startup, discharge/restart and latched faults require cases on the new soft-start population.",
+  "stored_data": "The archived source traces and their original SHA are retained. The target applicability is documented by the independent regeneration and equal numeric input checks in this folder.",
+  "signed_fast_crossover_Hz": 937.5659704678917,
+  "signed_fast_PM_deg": 70.79879748842804,
+  "archived_native_waveforms_sha256": "ea373011282dc38b34f4139c403cff132f575f847370add8e44ed339cffd9656"
+}

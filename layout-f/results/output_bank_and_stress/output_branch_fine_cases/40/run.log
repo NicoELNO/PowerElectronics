@@ -1,0 +1,56 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | stage 40v
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 120400
+end_time = 8.000000000000e-04
+c3_avg              =  -4.80604e-03 from=  7.00000e-04 to=  8.00000e-04
+c3_rms              =  3.43168e-02 from=  7.00000e-04 to=  8.00000e-04
+c3_min              =  -1.11791e-01 at=  7.90164e-04
+c3_max              =  3.58740e-02 at=  7.04771e-04
+c7_avg              =  -1.76742e-02 from=  7.00000e-04 to=  8.00000e-04
+c7_rms              =  3.06037e-02 from=  7.00000e-04 to=  8.00000e-04
+c7_min              =  -7.20628e-02 at=  7.90176e-04
+c7_max              =  2.60008e-02 at=  7.04781e-04
+c8_avg              =  -1.76505e-02 from=  7.00000e-04 to=  8.00000e-04
+c8_rms              =  2.88889e-02 from=  7.00000e-04 to=  8.00000e-04
+c8_min              =  -6.37463e-02 at=  7.90179e-04
+c8_max              =  2.31350e-02 at=  7.04782e-04
+c9_avg              =  -1.76044e-02 from=  7.00000e-04 to=  8.00000e-04
+c9_rms              =  2.38619e-02 from=  7.00000e-04 to=  8.00000e-04
+c9_min              =  -4.04256e-02 at=  7.90914e-04
+c9_max              =  1.33934e-02 at=  7.04800e-04
+c10_avg             =  -1.76057e-02 from=  7.00000e-04 to=  8.00000e-04
+c10_rms             =  2.42333e-02 from=  7.00000e-04 to=  8.00000e-04
+c10_min             =  -4.12282e-02 at=  7.90848e-04
+c10_max             =  1.42862e-02 at=  7.04802e-04
+l1_avg              =  4.94515e+00 from=  7.00000e-04 to=  8.00000e-04
+l1_rms              =  4.94631e+00 from=  7.00000e-04 to=  8.00000e-04
+l1_min              =  4.73194e+00 at=  7.90176e-04
+l1_max              =  5.13274e+00 at=  7.04781e-04
+t1p_avg             =  7.31159e-05 from=  7.00000e-04 to=  8.00000e-04
+t1p_rms             =  1.72863e+00 from=  7.00000e-04 to=  8.00000e-04
+t1p_min             =  -2.24517e+00 at=  7.05186e-04
+t1p_max             =  2.24303e+00 at=  7.10186e-04
+t1s1_avg            =  2.47283e+00 from=  7.00000e-04 to=  8.00000e-04
+t1s1_rms            =  3.45632e+00 from=  7.00000e-04 to=  8.00000e-04
+t1s1_min            =  -8.38806e-01 at=  7.05186e-04
+t1s1_max            =  5.58077e+00 at=  7.00185e-04
+t1s2_avg            =  2.47232e+00 from=  7.00000e-04 to=  8.00000e-04
+t1s2_rms            =  3.45575e+00 from=  7.00000e-04 to=  8.00000e-04
+t1s2_min            =  -8.36619e-01 at=  7.10186e-04
+t1s2_max            =  5.58377e+00 at=  7.05186e-04
+j2_avg              =  1.20281e+01 from=  7.00000e-04 to=  8.00000e-04
+j2_rms              =  1.20281e+01 from=  7.00000e-04 to=  8.00000e-04
+j2_min              =  1.20079e+01 at=  7.95139e-04
+j2_max              =  1.20425e+01 at=  7.00220e-04
+ngspice-47 done

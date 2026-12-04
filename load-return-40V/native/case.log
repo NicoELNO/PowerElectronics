@@ -1,0 +1,31 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | 40 v, 5 a
+
+ASCII raw file "native.raw"
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+No. of Data Columns : 32  
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+doAnalyses: TRAN:  Timestep too small; time = 0.00639279, timestep = 1.4375e-20: trouble with node "fbref"
+
+
+run simulation(s) aborted
+
+No. of Data Rows : 3748389
+
+Total analysis time (seconds) = 675.655
+
+Total elapsed time (seconds) = 675.668 
+
+Total DRAM available = 49068.824 MB.
+DRAM currently available = 30580.180 MB.
+Maximum ngspice program size =   10.793 MB.
+Current ngspice program size =   10.508 MB.
+

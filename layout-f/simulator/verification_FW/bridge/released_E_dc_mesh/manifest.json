@@ -1,0 +1,100 @@
+{
+  "board_sha256": "be2a5f1cc2c45de0c1f10b4ce95a5a583060db8d5945c1b02184c35a0d61c433",
+  "pitch_mm": 0.28,
+  "stack_centre_z_mm": [
+    0.0,
+    0.2125,
+    1.2975,
+    1.51
+  ],
+  "contact_fraction": 0.75,
+  "edge_count": 540974,
+  "energy_iterations": 0,
+  "relative_residual": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "loop_nH": {
+    "C5": 54.12379963718219,
+    "C6": 35.87187263836189
+  },
+  "loop_mohm": {
+    "C5": 7.8635028336919035,
+    "C6": 7.77836008506409
+  },
+  "devices": {
+    "1": {
+      "blocker_copper_nH": 1.6598650433022368,
+      "freewheel_copper_nH": 4.571988798356281,
+      "driver_output_and_return_nH": 18.897377883133515,
+      "snubber_copper_nH": 20.913586063193826
+    },
+    "2": {
+      "blocker_copper_nH": 1.6576087437334734,
+      "freewheel_copper_nH": 4.488955936468051,
+      "driver_output_and_return_nH": 61.57005817870205,
+      "snubber_copper_nH": 23.22165570649254
+    },
+    "3": {
+      "blocker_copper_nH": 1.9712605689108889,
+      "freewheel_copper_nH": 4.675152184017967,
+      "driver_output_and_return_nH": 26.864900963278192,
+      "snubber_copper_nH": 19.65187151353496
+    },
+    "4": {
+      "blocker_copper_nH": 1.656227250609971,
+      "freewheel_copper_nH": 4.399186952277174,
+      "driver_output_and_return_nH": 49.43060233562671,
+      "snubber_copper_nH": 23.322228864494708
+    }
+  },
+  "min_eigen_nH": 0.555965488694706,
+  "seconds": 16.74513578414917
+}

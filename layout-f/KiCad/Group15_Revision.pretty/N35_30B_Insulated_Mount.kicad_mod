@@ -1,0 +1,220 @@
+(footprint "N35_30B_Insulated_Mount"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Bottom side. Four insulating sleeves. 31 x 31 x 1.5 mm bonded RECT spreader. See assembly drawings.")
+	(property "Reference" ""
+		(at 0 -18.6 0)
+		(layer "F.SilkS")
+		(uuid "62f46001-2c24-4fcc-aec2-55c1dd98f5f6")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec101778-1436-4299-bbaa-c1560690b661")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bbb35a99-9703-48fe-b62e-ca75a75d7641")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7018889e-b8a4-4101-b771-a33d90a9a4ec")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -15.5 -9.9) (xy 15.5 -9.9) (xy 15.5 9.9) (xy -15.5 9.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "db0a69d3-6614-4ff4-8e05-a7e171327017")
+	)
+	(fp_poly
+		(pts
+			(xy -8.5 -15.5) (xy 8.5 -15.5) (xy 8.5 -9.9) (xy -8.5 -9.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "3632faaf-c6ff-4c7d-82ad-6f7b1b024502")
+	)
+	(fp_poly
+		(pts
+			(xy -8.5 9.9) (xy 8.5 9.9) (xy 8.5 15.5) (xy -8.5 15.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "6849e595-fc55-4b85-a1dc-62661771184e")
+	)
+	(fp_line
+		(start -17.75 -17.75)
+		(end 17.75 -17.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "54e2369e-8776-46f6-b9cf-c920df1a3ce5")
+	)
+	(fp_line
+		(start -17.75 17.75)
+		(end -17.75 -17.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "89e2500e-5b0d-4dd3-b1e8-88b72744ee47")
+	)
+	(fp_line
+		(start 17.75 -17.75)
+		(end 17.75 17.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "df30092e-d7b4-4331-aa8f-5969cda253f6")
+	)
+	(fp_line
+		(start 17.75 17.75)
+		(end -17.75 17.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c7384c69-2034-4618-821c-af441d7d70e4")
+	)
+	(fp_line
+		(start -17.5 -17.5)
+		(end 17.5 -17.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "178aa548-2a36-48bb-bf0f-2f1487a0f4c9")
+	)
+	(fp_line
+		(start -17.5 17.5)
+		(end -17.5 -17.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "48d6d8f8-2292-4215-b52f-9aaf3ed94a68")
+	)
+	(fp_line
+		(start 17.5 -17.5)
+		(end 17.5 17.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c06f9190-683f-4991-a124-1bd52d96b7f2")
+	)
+	(fp_line
+		(start 17.5 17.5)
+		(end -17.5 17.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "71031a67-a1f4-429c-94bb-7c53479b7733")
+	)
+	(pad "" np_thru_hole circle
+		(at -12.5 -14)
+		(size 4.3 4.3)
+		(drill 4.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "12edab8b-300a-49f2-a3e5-fcf4e660ae52")
+	)
+	(pad "" np_thru_hole circle
+		(at -12.5 14)
+		(size 4.3 4.3)
+		(drill 4.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ef7dfc22-5eeb-4e34-9c5b-ade099cff693")
+	)
+	(pad "" np_thru_hole circle
+		(at 12.5 -14)
+		(size 4.3 4.3)
+		(drill 4.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "6d82d364-ace1-4ba7-b6cf-1caf75a9082f")
+	)
+	(pad "" np_thru_hole circle
+		(at 12.5 14)
+		(size 4.3 4.3)
+		(drill 4.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "7d733751-87ec-4569-941c-d3849986b490")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/N35-30B-machined.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/models/HS1_stack.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

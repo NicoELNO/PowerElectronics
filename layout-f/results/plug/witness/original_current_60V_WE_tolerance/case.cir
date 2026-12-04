@@ -1,0 +1,104 @@
+Group 15 Layout FW | Precharge cold connection, first 150 us; Layout E + candidate filter and source-to-source MOSFETs
+* FW board SHA256 ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab; retained bridge compares to the released E fixture.
+Ccross42 pa bus 4.05523168147p
+Ccross30 feed bus 0.00423072981857p
+Ccross17 raw bus 0.24136206373p
+Ccross16 raw pa 0.349922815996p
+Ccross15 raw feed 3.28592483159p
+Kpcb12 Lfilm1 Lfilm2 0.256557864391
+Kpcb02 Lfilm0 Lfilm2 0.22010180358
+Kpcb01 Lfilm0 Lfilm1 0.238674807975
+Loffpcb0 raw f_off_raw 1.52282106603e-09
+Loffpcb1 feed f_off_feed 1.52282106603e-09
+Lfilm0 pa f0r 4.25652340893e-08
+Rfilm0 f0r f0c 0.0394823461646
+Cfilm0 f0c 0 1.1e-05 
+Lfilm1 pa f1r 4.35505502325e-08
+Rfilm1 f1r f1c 0.0395374854826
+Cfilm1 f1c 0 1.1e-05 
+Lfilm2 pa f2r 4.45287238525e-08
+Rfilm2 f2r f2c 0.0404629110827
+Cfilm2 f2c 0 1.1e-05 
+Rfront conn fw_lcon_route 0.00095394521532284
+Lfwroute fw_lcon_route fw_lcon_pad1 7.9094918209859e-09 
+Rvendor_loss fw_lcon_pad1 raw 1082
+Rfw_winding fw_lcon_pad1 fw_lcon_core 2.034216m
+Lfront fw_lcon_core raw 1.275u
+Cfront fw_lcon_pad1 raw 18.346p
+Vj j1 0 PWL(0 0 0.01u 60)
+Rlead j1 lead 20m
+Llead lead conn 100n
+Dfly Lcatch_pcb_n fw_lcon_pad1 dcatch
+Lcatch_pcb raw Lcatch_pcb_n 1.91565834122e-09
+.model dcatch D(Is=12n N=1.6 Rs=.028 Cjo=190p Vj=.8 M=.5 Tt=35n BV=200 IBV=1m)
+RB3 raw 0 10k
+Rpre raw feed 9.5
+* Dbody models off body diode and nonlinear Cds. Dgd adds Crss. No channel current assumed while assessing off-gate excursion.
+.model body D(is=3e-9 n=1.2 rs=.0025 cjo=68.27572n vj=.8 m=0.5 fc=.45)
+.model miller D(is=1e-35 n=300 cjo=10.93611n vj=.8 m=.85 fc=.45)
+Dbody1 common f_off_raw body
+Dbody2 common f_off_feed body
+Dgd1 gate1 f_off_raw miller
+Dgd2 gate2 f_off_feed miller
+Cgs1 gate1 common 109.089n
+Cgs2 gate2 common 109.089n
+Rbleed1 gate1 common 470k
+Rbleed2 gate2 common 470k
+Rg1 gate1 drive 11.28
+Rg2 gate2 drive 11.28
+Rout drive common 1g
+* No bias initially. Body diode is forward path; idealized low-drop reverse-blocking QB1 gives upper charging current.
+Bqb feed pa I=max(v(feed,pa)-0.02,0)/.007
+Cqb feed pa .8n
+Rbleedbus pa 0 600k
+Lfilter pa x 8.16423392165e-06
+Rfilter x bus 0.0149206950213
+Lbulk bus cc 10n
+Rbulk cc cc2 .084
+Cbulk cc2 0 120u
+Lc1 bus c1 1n
+Rc1 c1 c11 .010
+Cc1 c11 0 1.1u
+Lc2 bus c2 1n
+Rc2 c2 c21 .010
+Cc2 c21 0 1.1u
+.options rshunt=1e12 cshunt=10f method=gear reltol=3e-5 abstol=2e-10
+ .tran 2n 20u 0 0.12n uic
+.control
+run
+let source=-i(vj)
+let g1=v(gate1)-v(common)
+let g2=v(gate2)-v(common)
+let block1=v(f_off_raw)-v(common)
+let block2=v(f_off_feed)-v(common)
+meas tran peak max source
+meas tran lpeak max i(Lfilter)
+meas tran lmin min i(Lfilter)
+meas tran vgs1 max g1
+meas tran vgs2 max g2
+meas tran vds1 max block1
+meas tran vds2 max block2
+meas tran max_conn max v(conn)
+meas tran max_raw max v(raw)
+let v_lcon=v(fw_lcon_pad1)-v(raw)
+let v_lfil=0.999481406132041*(v(pa)-v(x))+0.830906333940992*(v(x)-v(bus))
+meas tran lcon_max max v_lcon
+meas tran lcon_min min v_lcon
+meas tran lfil_max max v_lfil
+meas tran lfil_min min v_lfil
+let high60=(abs(v_lcon)>60)
+let high250=(abs(v_lcon)>250)
+meas tran above60_s integ high60
+meas tran above250_s integ high250
+meas tran diode_max max i(Lcatch_pcb)
+meas tran diode_min min i(Lcatch_pcb)
+meas tran bus_max max v(bus)
+meas tran bus_min min v(bus)
+meas tran min_conn min v(conn)
+meas tran min_jcurr min source
+set wr_singlescale
+set wr_vecnames
+wrdata wave.dat v_lcon v_lfil source v(conn) v(raw) i(Lcatch_pcb) v(bus)
+quit
+.endc
+.end

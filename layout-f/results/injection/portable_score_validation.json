@@ -1,0 +1,12 @@
+{
+  "crossover_Hz": 937.5659704678917,
+  "phase_margin_deg": 70.79879748842804,
+  "sampled_fast_crossover_Hz": 955.0898830067497,
+  "sampled_fast_PM_deg": 71.08944498180865,
+  "largest_window_phase_shift_deg": 0.4981360618795291,
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "assessed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "measured_source_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "warm_equivalence_sha256": "c27da157e63e595ad3c7f40ef8e3ec0e5dc923f19b1e69d49c2b4d36c2cc95f1",
+  "source_archive_sha256": "ea373011282dc38b34f4139c403cff132f575f847370add8e44ed339cffd9656"
+}

@@ -1,0 +1,30 @@
+{
+  "crossover_Hz": 937.5659704678917,
+  "phase_margin_deg": 70.79879748842804,
+  "bracket_Hz": [
+    800.0,
+    1000.0
+  ],
+  "last_window_s": [
+    0.0075,
+    0.0125
+  ],
+  "tone_amplitude_V": 0.003,
+  "J2_DC_plus": 12.000008531880608,
+  "J2_DC_minus": 12.000005917390064,
+  "largest_window_gain_shift_dB": 0.05582479835293725,
+  "largest_window_phase_shift_deg": 0.4981360618795291,
+  "J2_min_plus_V": 11.98774543021,
+  "J2_max_plus_V": 12.0105560218,
+  "VCOMMAND_mean_plus_V": 2.1652277563984583,
+  "J2_min_minus_V": 11.98964560728,
+  "J2_max_minus_V": 12.01253393938,
+  "VCOMMAND_mean_minus_V": 2.1652261925937357,
+  "sampled_fast_crossover_Hz": 955.0898830067497,
+  "sampled_fast_PM_deg": 71.08944498180865,
+  "switched_minus_sampled_Hz": -17.523912538857985,
+  "switched_minus_sampled_deg": -0.290647493380618,
+  "fast_PM_45_to_75_deg": true,
+  "original_board_sha256": "c641c32b68671b1446e3316c70263a86347bd5ae49520cbb8919dafe9c309da5",
+  "board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400"
+}

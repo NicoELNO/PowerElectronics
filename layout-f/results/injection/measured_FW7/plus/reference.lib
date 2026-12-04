@@ -1,0 +1,96 @@
+* Room nominal, TL431BI: 2.495 V, Iref 2 uA, slope -1.4 mV/V up to VKA 10V.
+* ENGINEERING ADAPTATION: TI linear dynamics retained; smooth 2V compliance output.
+* Compare with original vendor library using validate_models.py; not a vendor release.
+* PSpice Model Editor - Version 16.0.0
+*$
+* TL431
+*****************************************************************************
+* (C) Copyright 2009 Texas Instruments Incorporated. All rights reserved.                                            
+*****************************************************************************
+** This model is designed as an aid for customers of Texas Instruments.                                             
+** TI and its licensors and suppliers make no warranties, either expressed                                           
+** or implied, with respect to this model, including the warranties of                                                    
+** merchantability or fitness for a particular purpose. The model is                                                      
+** provided solely on an "as is" basis. The entire risk as to its quality                                                    
+** and performance is with the customer                                                                                              
+*****************************************************************************
+*
+* This model was developed for Texas Instruments Incorporated by:
+*   AEi Systems, LLC
+*   5777 W. Century Blvd., Suite 876
+*   Los Angeles, California  90045
+*
+* This model is subject to change without notice. Neither Texas Instruments Incorporated 
+* nor AEi Systems is responsible for updating this model.
+* For more information regarding modeling services, model libraries and simulation 
+* products, please call AEi Systems at (310) 216-1144, or contact AEi Systems by email: 
+* info@AENG.com. Or visit AEi Systems on the web at http://www.AENG.com.
+*
+*****************************************************************************
+*
+** Released by: Analog eLab Design Center, Texas Instruments Inc.
+* Part: TL431
+* Date: 29NOV2017
+* Model Type: Transient and AC  
+* Simulator: PSPICE  
+* Simulator Version: 16.0.0.p001
+* Datasheet: SLVS543J - AUGUST 2004 - REVISED DECEMBER 2005 
+*
+*****************************************************************************
+*
+* Updates:
+*
+* Final 2.10
+* Modified the clamping diode parameters( Rs & N).
+* Replaced the dc volatage source of 2.495 V with ABM E27.
+* Modified internal feedback and reference implementation.
+* Implemented internal resistors using VCVS.
+* Validated the comparator open loop mode in PSpice 16.2 after model modification.
+*
+* Final 2.00
+* Changed encrypted model to unencrypted.
+*
+* Final 1.00
+* Release to Web.
+*
+*****************************************************************************
+.SUBCKT TL431 7 6 11 
+*             K A FDBK 
+R_R18         0 N16955548  1 TC=0,0 
+C_C17         N16955362 0  1n  
+C_C18         2 6  0.5u ic=-0.0095519972205428
+C_C19         3 4  0.08u ic=-0.0095519972205428
+C_C22         N16955548 0  1n  
+E_E27         VREF 0 VALUE { 0.5*(V(11,0)+V(ref_of_ka)-SQRT((V(11,0)-V(ref_of_ka))^2+1e-10)) }
+Bref_of_ka ref_of_ka 0 V=2.495-.0014*min(max(V(7,6)-2.495,0),7.505)
+R_R14         0 N16955362  1 TC=0,0 
+* Removed unused ideal current-monitor branch. 
+E_E28         N16955936 0 11 6 1
+Iref_bias 11 6 DC 2u
+B_KA 7 6 I=(0.865*(-(V(3)-V(6))+SQRT((V(3)-V(6))^2+1e-10))+1U)*0.5*(1+TANH((V(7,6)-2.5)/0.05))
+G_G4         6 2 VREF N16955936 0.11
+R_R16         0 N16955493  1 TC=0,0 
+C_C21         N16955493 0  1n  
+V_V19         N16985445 0 0Vdc
+* Exact algebraic reduction of the three TI VCVS/current-monitor resistors.
+R_EQ23 2 6 16.6
+R_EQ24 4 6 11
+R_EQ25 3 2 101
+.ENDS
+*$
+.subckt TL431_H8 1 2 3 4  
+H_H8         3 4 VH_H8 1
+VH_H8         1 2 0V
+.ends TL431_H8
+*$
+.model DCLAMP d
++ is=1.35e-011
++ rs=0.05
++ n=0.1
++ cjo=4.5e-011
++ vj=0.75
++ m=0.302
++ tt=5.04e-008
++ bv=100
++ ibv=0.001
+*$

@@ -1,0 +1,10 @@
+{
+  "source": "parallel_regulation_60/60",
+  "board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "files": {
+    "case.cir": "dd167b15d80cc60ca5517ab6ca91527ef5aef0c6693c79ad7e030d31f9aea7b6",
+    "reference.lib": "cb7016ea77c8922bfc3e3bc5e6a70c5ae5e67dc3b43a0490510b6b80128540c2",
+    "conditions.json": "58997cf8b7cdc592661d168cbc730701bcf59cd5c8998d43847ef0dbaa9eb973"
+  },
+  "simulation_sha256": "d7b1c7e468f77f48b615f6708815c68ec3d46a54bfe1958e4d51292088e00526"
+}

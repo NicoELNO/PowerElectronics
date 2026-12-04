@@ -1,0 +1,1922 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-04T01:04:52",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [
+        {
+            "description": "Group15_Layout:Compact_C1 doesn't match symbol's footprint filters (CP_*)",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 62.0
+                    },
+                    "uuid": "5a7e940c-901f-4e14-910c-3c6c3e3a2f58"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Control:Panasonic_OSCON_C10_6.3x9.9 doesn't match symbol's footprint filters (CP_*)",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 96.0
+                    },
+                    "uuid": "409f5955-75e3-4c46-bd4c-b4dffe4464fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:C4_C_1206_3216Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 102.0
+                    },
+                    "uuid": "70bd0948-e3b9-424d-9332-94ac7a78d612"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:C5_C_1206_3216Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 17.2,
+                        "y": 3.0
+                    },
+                    "uuid": "065ec957-73be-45fd-8b7d-d67d486eede5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:C6_C_1206_3216Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 47.2,
+                        "y": 3.0
+                    },
+                    "uuid": "f5741330-6f9d-4f1c-8b73-fd77ae346f79"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Compact:Output_Cap_F12 doesn't match symbol's footprint filters (CP_*)",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 90.0
+                    },
+                    "uuid": "bc376923-3691-486a-b550-dbb881d4a567"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Compact:Output_Cap_F12 doesn't match symbol's footprint filters (CP_*)",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 90.0
+                    },
+                    "uuid": "ddaddd84-0c66-44f5-b2e4-004aa6fbbfe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Compact:Output_Cap_F12 doesn't match symbol's footprint filters (CP_*)",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 104.0
+                    },
+                    "uuid": "1b0b44aa-6ca6-4582-ba05-76225a39ffa4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Compact:Output_Cap_F12 doesn't match symbol's footprint filters (CP_*)",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 104.0
+                    },
+                    "uuid": "56fdeb36-47b0-4574-a8ce-c5db2e8838ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:D1_ST_PSMC_TO277A doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 123.0,
+                        "y": 20.0
+                    },
+                    "uuid": "2afca8c6-5929-403a-9af1-80d59d10eb32"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:D2_ST_PSMC_TO277A doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 123.0,
+                        "y": 40.0
+                    },
+                    "uuid": "833be4b6-0fa7-4243-addc-428764f08d0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:Compact_J1 doesn't match symbol's footprint filters (Connector*:*_1x??_*)",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": -36.5,
+                        "y": 11.0
+                    },
+                    "uuid": "faf464a7-281b-476d-9c0c-7b0fd1cd825b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:Compact_J2 doesn't match symbol's footprint filters (Connector*:*_1x??_*)",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 85.5
+                    },
+                    "uuid": "5345d7dc-78f7-41f7-81a7-5e22af04c5ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Magnetics:ETD29_Choke_B66359B doesn't match symbol's footprint filters (Choke_* *Coil* Inductor_* L_*)",
+            "items": [
+                {
+                    "description": "Footprint L1",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 68.5
+                    },
+                    "uuid": "833992e1-05b2-4f7b-a9e6-daffc2867c70"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC13_Vishay_WSL2512_0R1 doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC13",
+                    "pos": {
+                        "x": 37.2,
+                        "y": 32.0
+                    },
+                    "uuid": "f0d32e8a-0a6d-42e0-861f-1db9cead416d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP4_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 94.0
+                    },
+                    "uuid": "d0a8860c-7d90-4a3b-b3a2-8df570f5ed83"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP5_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 95.0,
+                        "y": 104.5
+                    },
+                    "uuid": "9d1809eb-eb77-4c2b-b383-0b298a97adea"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP6_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP6",
+                    "pos": {
+                        "x": 51.25,
+                        "y": 77.25
+                    },
+                    "uuid": "d1bd8d36-3407-43c2-8841-b08d3b4bd5c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP13_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP13",
+                    "pos": {
+                        "x": 8.71,
+                        "y": 4.75
+                    },
+                    "uuid": "b89fd00a-7a83-4862-a556-8ab968e4a5b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP14_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP14",
+                    "pos": {
+                        "x": 24.21,
+                        "y": 5.75
+                    },
+                    "uuid": "ada424c8-58f2-44e7-bab5-a5b59009a9b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP15_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP15",
+                    "pos": {
+                        "x": 40.21,
+                        "y": 5.75
+                    },
+                    "uuid": "8b6b1d9e-2302-4386-8551-facf8659f7be"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP16_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP16",
+                    "pos": {
+                        "x": 48.96,
+                        "y": 7.5
+                    },
+                    "uuid": "f18586a9-acdb-4d17-87e0-c50c9d11ad8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP17_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP17",
+                    "pos": {
+                        "x": 70.25,
+                        "y": 30.0
+                    },
+                    "uuid": "a9b55032-a508-443c-9d0c-ac73b2780ecf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP18_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP18",
+                    "pos": {
+                        "x": 70.25,
+                        "y": 45.0
+                    },
+                    "uuid": "373ac3da-e4dd-4291-b348-a75b4b8635d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC1_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC1",
+                    "pos": {
+                        "x": 54.25,
+                        "y": 79.0
+                    },
+                    "uuid": "84cf8482-b060-433a-a2c0-d5bdcafd13dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC2_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC2",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 81.75
+                    },
+                    "uuid": "bdeb04ca-ab79-4342-ba4d-8fa47aefa40b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC3_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC3",
+                    "pos": {
+                        "x": 68.25,
+                        "y": 79.0
+                    },
+                    "uuid": "5165927a-9c9e-474a-9015-f2809be9b688"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC4_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC4",
+                    "pos": {
+                        "x": 32.25,
+                        "y": 100.0
+                    },
+                    "uuid": "ab79b3f1-52ee-4ad3-976e-bc7925b91f47"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC5_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC5",
+                    "pos": {
+                        "x": 32.5,
+                        "y": 103.0
+                    },
+                    "uuid": "a6c292aa-ddab-4410-92b3-05a9e1e7b013"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC6_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC6",
+                    "pos": {
+                        "x": 35.25,
+                        "y": 108.0
+                    },
+                    "uuid": "67f38e9f-a940-4346-807c-4189b4a1438a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC7_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC7",
+                    "pos": {
+                        "x": 45.75,
+                        "y": 103.5
+                    },
+                    "uuid": "4c78e022-0834-49b2-82ad-55456b9009ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC8_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC8",
+                    "pos": {
+                        "x": 48.75,
+                        "y": 102.75
+                    },
+                    "uuid": "73c213b2-dc4e-4588-9f74-b4ff099e13d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC9_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC9",
+                    "pos": {
+                        "x": 50.25,
+                        "y": 99.0
+                    },
+                    "uuid": "6ee4b65b-15a0-4420-8e9c-6235484435c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC10_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC10",
+                    "pos": {
+                        "x": 47.75,
+                        "y": 88.75
+                    },
+                    "uuid": "90faf9dc-7eee-48e8-afa5-39e5bd6d627b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC11_C_1206_3216Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC11",
+                    "pos": {
+                        "x": 50.25,
+                        "y": 86.0
+                    },
+                    "uuid": "5ed18b8c-b52d-41d3-a274-6b4cb25feeb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC12_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC12",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 87.0
+                    },
+                    "uuid": "140710c4-68be-4f5f-aa4c-a9b1c2d02885"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CC13_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CC13",
+                    "pos": {
+                        "x": 43.5,
+                        "y": 87.0
+                    },
+                    "uuid": "b94511ff-804e-44c9-8a15-95f6c37dd6e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC1_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC1",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 78.0
+                    },
+                    "uuid": "c06eece5-23ca-4aa0-982d-98ec746a0c9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC2_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC2",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 84.0
+                    },
+                    "uuid": "4d189533-060c-4c29-a608-43f3839e3161"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC3_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC3",
+                    "pos": {
+                        "x": 52.75,
+                        "y": 82.0
+                    },
+                    "uuid": "ae806e34-3d6c-4a15-8a1f-fd6a07bc1c3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC4_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC4",
+                    "pos": {
+                        "x": 33.0,
+                        "y": 97.0
+                    },
+                    "uuid": "22ae128c-acd1-49e2-ac2c-f5cc47ff17f0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Revision:RC5_Bourns_3224W doesn't match symbol's footprint filters (Potentiometer*)",
+            "items": [
+                {
+                    "description": "Footprint RC5",
+                    "pos": {
+                        "x": 29.25,
+                        "y": 94.0
+                    },
+                    "uuid": "5c49c3a8-d13b-4134-bcb3-25a504ceaf1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC6_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC6",
+                    "pos": {
+                        "x": 36.25,
+                        "y": 105.0
+                    },
+                    "uuid": "9f99ede5-fd7e-4455-acef-4bdb34153b34"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC7_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC7",
+                    "pos": {
+                        "x": 36.25,
+                        "y": 102.5
+                    },
+                    "uuid": "cb368dc3-3812-4937-938b-68cf4904b0c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC8_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC8",
+                    "pos": {
+                        "x": 35.0,
+                        "y": 94.0
+                    },
+                    "uuid": "fcdf1ea4-250a-44fb-a1fa-95ac3bacb6e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC9_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC9",
+                    "pos": {
+                        "x": 48.75,
+                        "y": 105.5
+                    },
+                    "uuid": "7906f0e9-0e82-4316-9a73-b642d5bcf9ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC10_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC10",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 103.0
+                    },
+                    "uuid": "91a745fe-18c3-4c0d-a948-486016d31c00"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC11_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC11",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 93.0
+                    },
+                    "uuid": "88357994-5bd4-4615-aa6b-bd7a39456422"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RC12_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RC12",
+                    "pos": {
+                        "x": 46.5,
+                        "y": 85.75
+                    },
+                    "uuid": "6da23b6b-0143-43f6-bba6-7ff0370e6d1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP1_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 109.25
+                    },
+                    "uuid": "f815ce81-604b-4d86-a76e-e14565bcaf36"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP2_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 83.0
+                    },
+                    "uuid": "50c28b35-7663-415a-96a9-d38c4747583c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP3_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 41.25,
+                        "y": 83.0
+                    },
+                    "uuid": "3788096b-da2d-44e1-ab3a-b9a88a8b651d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP7_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP7",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 85.0
+                    },
+                    "uuid": "358ca4c6-d646-4f02-a348-23097ecf8bff"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP8_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP8",
+                    "pos": {
+                        "x": 39.25,
+                        "y": 102.75
+                    },
+                    "uuid": "2d3f3554-eb62-41f4-9114-915f1e88448f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP9_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP9",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 102.5
+                    },
+                    "uuid": "9816cffe-1a8c-4380-86ea-3c5830446477"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP10_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP10",
+                    "pos": {
+                        "x": 41.25,
+                        "y": 110.0
+                    },
+                    "uuid": "f74eff12-f648-4c34-a58d-7caf2795bfea"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP11_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP11",
+                    "pos": {
+                        "x": 50.25,
+                        "y": 96.0
+                    },
+                    "uuid": "250d1e26-b84c-437e-af48-96ad2b1d4a69"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP12_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TP12",
+                    "pos": {
+                        "x": 50.25,
+                        "y": 90.75
+                    },
+                    "uuid": "c9ee3695-d01c-49b4-827e-31615d727156"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CG1_C_1206_3216Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CG1",
+                    "pos": {
+                        "x": 15.95,
+                        "y": 21.0
+                    },
+                    "uuid": "46eb5664-52d3-48b1-a5b0-94f18e497b45"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CG2_C_1206_3216Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CG2",
+                    "pos": {
+                        "x": 45.949999,
+                        "y": 21.0
+                    },
+                    "uuid": "78da5d29-d8e0-420d-b0e2-81c5f755c10a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CG3_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CG3",
+                    "pos": {
+                        "x": 24.6,
+                        "y": 18.85
+                    },
+                    "uuid": "9c3d234b-09b3-4b4b-b857-8f3f8c73cf63"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CG4_C_1206_3216Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CG4",
+                    "pos": {
+                        "x": 20.75,
+                        "y": 9.9
+                    },
+                    "uuid": "15c44643-3897-4f9e-a8f0-14d635678cc8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CG5_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CG5",
+                    "pos": {
+                        "x": 54.6,
+                        "y": 18.85
+                    },
+                    "uuid": "f6313d26-67ca-4c49-86cb-0a062f4326c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CG6_C_1206_3216Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CG6",
+                    "pos": {
+                        "x": 50.75,
+                        "y": 9.9
+                    },
+                    "uuid": "33d12dd8-8f5f-4ccf-8415-578514adb91e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:DG1_D_SMA doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DG1",
+                    "pos": {
+                        "x": 6.35,
+                        "y": 15.9
+                    },
+                    "uuid": "d5864324-e43e-449c-ab1e-a6a46a684add"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:Compact_DG2 doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DG2",
+                    "pos": {
+                        "x": 20.35,
+                        "y": 14.85
+                    },
+                    "uuid": "3b024a2f-5212-4f6b-aaa7-fa240e40da61"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:DG3_D_SMA doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DG3",
+                    "pos": {
+                        "x": 36.35,
+                        "y": 15.9
+                    },
+                    "uuid": "15b0c44e-3bac-493f-99c9-37c28a934013"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:DG4_D_SMA doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DG4",
+                    "pos": {
+                        "x": 50.35,
+                        "y": 14.85
+                    },
+                    "uuid": "0f345401-4fc8-47b1-acec-ba71d63a3497"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG1_R_1206_3216Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG1",
+                    "pos": {
+                        "x": 7.3,
+                        "y": 10.0
+                    },
+                    "uuid": "72a61ade-20c6-4982-b658-462c84f13d49"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG2_R_1206_3216Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG2",
+                    "pos": {
+                        "x": 4.949999,
+                        "y": 10.0
+                    },
+                    "uuid": "159ac0cd-6eea-4c59-8655-5cafd7a20c0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG3_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG3",
+                    "pos": {
+                        "x": 13.05,
+                        "y": 5.0
+                    },
+                    "uuid": "a0c6dcfb-b0af-4c1a-a660-89a380acd8c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG4_R_1206_3216Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG4",
+                    "pos": {
+                        "x": 21.3,
+                        "y": 6.15
+                    },
+                    "uuid": "8c02221c-94ca-4740-a1e9-135cda9e8ef3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG5_R_1206_3216Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG5",
+                    "pos": {
+                        "x": 17.2,
+                        "y": 11.4
+                    },
+                    "uuid": "9aa33bcf-2f9f-40fe-90fc-ae35cedf0a4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG6_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG6",
+                    "pos": {
+                        "x": 27.05,
+                        "y": 5.0
+                    },
+                    "uuid": "97f2d84c-e01e-4237-b65b-c743e2b18bef"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG7_R_1206_3216Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG7",
+                    "pos": {
+                        "x": 37.3,
+                        "y": 10.0
+                    },
+                    "uuid": "7aea1867-12e7-4f71-8340-ee717dcccea6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG8_R_1206_3216Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG8",
+                    "pos": {
+                        "x": 34.6,
+                        "y": 10.0
+                    },
+                    "uuid": "aa6d5045-5e85-4f85-99f8-10b95b9be96d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG9_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG9",
+                    "pos": {
+                        "x": 43.05,
+                        "y": 5.0
+                    },
+                    "uuid": "75d33744-bace-4d10-8d3e-9c4060cfd85b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG10_R_1206_3216Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG10",
+                    "pos": {
+                        "x": 51.3,
+                        "y": 6.15
+                    },
+                    "uuid": "7a1ce4ab-c967-49b1-ae89-2be05254d5d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG11_R_1206_3216Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG11",
+                    "pos": {
+                        "x": 47.2,
+                        "y": 11.4
+                    },
+                    "uuid": "86344006-0552-4148-975d-8f1f3b331b90"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG12_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG12",
+                    "pos": {
+                        "x": 57.05,
+                        "y": 5.0
+                    },
+                    "uuid": "5ff88f19-1b02-444a-8ac2-50b3fe676a18"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG13_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG13",
+                    "pos": {
+                        "x": 18.7,
+                        "y": 29.0
+                    },
+                    "uuid": "b773f4b3-5f09-44cb-a51d-c7830d3e73a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG14_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG14",
+                    "pos": {
+                        "x": 21.4,
+                        "y": 29.0
+                    },
+                    "uuid": "c6a67fca-2cec-411c-b6d3-a7258fd4a160"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG15_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG15",
+                    "pos": {
+                        "x": 48.7,
+                        "y": 29.0
+                    },
+                    "uuid": "d4615bdd-f48a-4dec-a613-ca83f6daf6c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG16_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG16",
+                    "pos": {
+                        "x": 51.4,
+                        "y": 29.0
+                    },
+                    "uuid": "1aa5a55a-1c54-4325-ab4d-653e67fe87bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG17_R_2512_6332Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG17",
+                    "pos": {
+                        "x": 22.8,
+                        "y": 33.75
+                    },
+                    "uuid": "96300c1a-a2d6-46eb-9a63-0cb702e0a4ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RG18_R_2512_6332Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RG18",
+                    "pos": {
+                        "x": 52.8,
+                        "y": 33.75
+                    },
+                    "uuid": "0b30bf6f-0f45-4ae3-8dca-f9e9b8532210"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CA1_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CA1",
+                    "pos": {
+                        "x": 22.75,
+                        "y": 80.0
+                    },
+                    "uuid": "7fa47ebe-a88f-468a-b24d-750c2832bb32"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CA2_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CA2",
+                    "pos": {
+                        "x": 29.25,
+                        "y": 80.0
+                    },
+                    "uuid": "b77800a2-8e24-40c9-a339-bd39e2d2ca3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CA3_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CA3",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 84.0
+                    },
+                    "uuid": "68dfacf3-7a64-4028-9809-df5e54cca7f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CA4_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CA4",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 101.0
+                    },
+                    "uuid": "1b3521c4-c73b-41a5-ad5c-c150877ab171"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CA5_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CA5",
+                    "pos": {
+                        "x": 62.625,
+                        "y": 98.0
+                    },
+                    "uuid": "f96865ed-0bdc-4d46-bd29-ac4307ee37ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CA6_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CA6",
+                    "pos": {
+                        "x": 27.75,
+                        "y": 77.75
+                    },
+                    "uuid": "50d414f4-2990-45e0-8484-934601d2dbb3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:DA1_SOT-23 doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DA1",
+                    "pos": {
+                        "x": 53.25,
+                        "y": 106.0
+                    },
+                    "uuid": "1618790b-146f-4e99-b80d-f6ec252ae2e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Package_TO_SOT_SMD:SOT-23 doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DA2",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 106.0
+                    },
+                    "uuid": "976bbb16-bc68-4008-af17-43db3e43785f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:Compact_DA3 doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DA3",
+                    "pos": {
+                        "x": 61.75,
+                        "y": 106.0
+                    },
+                    "uuid": "3529a342-f8a2-4635-87cf-53670875e3b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:Compact_DA4 doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DA4",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 105.5
+                    },
+                    "uuid": "97648f89-6458-4870-a610-62ce2c8354fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:J7_JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical doesn't match symbol's footprint filters (Connector*:*_1x??_*)",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 97.0
+                    },
+                    "uuid": "8f8085e3-0b8c-49b9-a452-f099224fe699"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RA1_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RA1",
+                    "pos": {
+                        "x": 27.0,
+                        "y": 86.0
+                    },
+                    "uuid": "50ca5d11-6440-4fd6-854d-8f1c76f59a5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RA2_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RA2",
+                    "pos": {
+                        "x": 30.0,
+                        "y": 86.0
+                    },
+                    "uuid": "cc377173-84a1-44dc-8fef-82e90f8983ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RA3_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RA3",
+                    "pos": {
+                        "x": 33.625,
+                        "y": 86.0
+                    },
+                    "uuid": "204e2784-5ee5-40c9-a6a0-b8640c6947d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RA4_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RA4",
+                    "pos": {
+                        "x": 30.75,
+                        "y": 90.0
+                    },
+                    "uuid": "75568f60-a9ad-4874-a17d-9d2a5c85c430"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RA5_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RA5",
+                    "pos": {
+                        "x": 34.5,
+                        "y": 88.25
+                    },
+                    "uuid": "2be5414e-7703-4fb1-b4d6-ea3e7f0b52ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RA6_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RA6",
+                    "pos": {
+                        "x": 23.75,
+                        "y": 85.0
+                    },
+                    "uuid": "f5c0f347-fe10-4f11-b8cf-cdec7a7faca4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RA7_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RA7",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 88.75
+                    },
+                    "uuid": "fb9fd093-5410-4858-a0dd-c342107bb623"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RA8_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RA8",
+                    "pos": {
+                        "x": 54.75,
+                        "y": 98.0
+                    },
+                    "uuid": "36ae187d-dda7-4912-90cc-af7e68496b21"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CF1_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CF1",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 101.5
+                    },
+                    "uuid": "daba7d23-f7f5-4c9e-98da-c605337885d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:CF2_C_0805_2012Metric doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CF2",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 110.0
+                    },
+                    "uuid": "e61a0ea2-d597-4cb2-9f54-1bb8999be2ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:AVX_TAJ_A_3216 doesn't match symbol's footprint filters (CP_*)",
+            "items": [
+                {
+                    "description": "Footprint CF3",
+                    "pos": {
+                        "x": 59.32,
+                        "y": 110.15
+                    },
+                    "uuid": "6999d6f7-f24f-5d49-8bee-bbade766c098"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RF1_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RF1",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 94.0
+                    },
+                    "uuid": "17f6fccc-18d2-4c6e-a7f7-e20f2cf4e564"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RF2_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RF2",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 103.5
+                    },
+                    "uuid": "4e235831-bf96-454c-a871-948becb87efd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RF3_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RF3",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 91.0
+                    },
+                    "uuid": "f60013b1-af32-494d-8bab-b1f293fa494e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:RF4_R_0805_2012Metric doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RF4",
+                    "pos": {
+                        "x": 66.25,
+                        "y": 109.25
+                    },
+                    "uuid": "1f6e64d5-f863-410d-aa2c-fbc32a2b5d24"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Compact:Feedback_R0805 doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RF5",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 108.5
+                    },
+                    "uuid": "cef3547a-8a28-455f-8ce3-e740da9dea88"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Compact:Feedback_R0805 doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RF6",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 100.5
+                    },
+                    "uuid": "a653c93a-03db-45fd-b10b-ee071934925f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Compact:Feedback_R0805 doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RF7",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 101.5
+                    },
+                    "uuid": "576f3d0a-333a-45e9-afdf-b2dd14078c19"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Control:4N35_X006_W10.16 doesn't match symbol's footprint filters (DIP*W7.62mm*)",
+            "items": [
+                {
+                    "description": "Footprint UF2",
+                    "pos": {
+                        "x": 86.58,
+                        "y": 102.08
+                    },
+                    "uuid": "1d0c11fe-6fdb-4020-8919-5b2a48d26f65"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Package_TO_SOT_SMD:SOT-23 doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DTR1",
+                    "pos": {
+                        "x": 49.6,
+                        "y": 97.75
+                    },
+                    "uuid": "1e237a4b-aedd-418e-87f7-7362f3636811"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Revision:AC05_P25 doesn't match symbol's footprint filters (R_*)",
+            "items": [
+                {
+                    "description": "Footprint RPRE1",
+                    "pos": {
+                        "x": -0.5,
+                        "y": 15.55
+                    },
+                    "uuid": "cd8976ff-d0a2-4d92-a5a9-82f1cd547c2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:D1_ST_PSMC_TO277A doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DFW1",
+                    "pos": {
+                        "x": 11.8,
+                        "y": 13.8
+                    },
+                    "uuid": "64c8041a-0f03-4873-a873-2bc30ce76f39"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:D1_ST_PSMC_TO277A doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DFW2",
+                    "pos": {
+                        "x": 25.8,
+                        "y": 13.8
+                    },
+                    "uuid": "0e6534ec-7a27-49e9-863e-491718cabf57"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:D1_ST_PSMC_TO277A doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DFW3",
+                    "pos": {
+                        "x": 41.8,
+                        "y": 13.8
+                    },
+                    "uuid": "b726eed2-7b19-4384-b3d0-fe86293384f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:D1_ST_PSMC_TO277A doesn't match symbol's footprint filters (TO-???* *_Diode_* *SingleDiode* D_*)",
+            "items": [
+                {
+                    "description": "Footprint DFW4",
+                    "pos": {
+                        "x": 55.8,
+                        "y": 13.8
+                    },
+                    "uuid": "3775fe7c-bdeb-4110-8d42-9223886863b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Layout:TP8_TestPoint_Pad_D1.0mm doesn't match symbol's footprint filters (Pin* Test*)",
+            "items": [
+                {
+                    "description": "Footprint TPCT1",
+                    "pos": {
+                        "x": 35.349999,
+                        "y": 100.25
+                    },
+                    "uuid": "9be7e16b-a433-4fb5-ba35-d5d591f3a277"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Filter:WIMA_MKP4_31.5x17x29_P27.5 doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CFD1",
+                    "pos": {
+                        "x": -18.0,
+                        "y": 53.0
+                    },
+                    "uuid": "516ed467-3a58-4927-8766-5de1f4200020"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Filter:WIMA_MKP4_31.5x17x29_P27.5 doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CFD2",
+                    "pos": {
+                        "x": -18.0,
+                        "y": 71.5
+                    },
+                    "uuid": "2c92ffa2-cf61-4b5b-a6ef-e677123f4b10"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Filter:WIMA_MKP4_31.5x17x29_P27.5 doesn't match symbol's footprint filters (C_*)",
+            "items": [
+                {
+                    "description": "Footprint CFD3",
+                    "pos": {
+                        "x": -18.0,
+                        "y": 90.0
+                    },
+                    "uuid": "94f707c2-5501-49cc-a3c0-c88bf70e4b6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Group15_Filter:WE_HCF_2815_74436410150 doesn't match symbol's footprint filters (Choke_* *Coil* Inductor_* L_*)",
+            "items": [
+                {
+                    "description": "Footprint LCON1",
+                    "pos": {
+                        "x": -16.5,
+                        "y": 2.4
+                    },
+                    "uuid": "247a574c-e084-45f6-90c9-078775ee4b97"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        }
+    ],
+    "source": "Group15_FullBridge.kicad_pcb",
+    "unconnected_items": [],
+    "violations": []
+}

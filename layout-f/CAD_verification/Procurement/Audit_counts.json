@@ -1,0 +1,19 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "original_BOM_sha256": "7d8e9b92299580347d640951b7e62677223a2eefc2977010b7290bbb41b7b553",
+  "BOM_row_count": 302,
+  "by_population": {
+    "Fitted": 252,
+    "DNP": 1,
+    "PCB land": 27,
+    "Mechanical": 14,
+    "Process material": 2,
+    "Subcomponent": 6
+  },
+  "fitted_exactly_Specification_item": 47,
+  "specification_rows_cross_referenced": 47,
+  "unique_manufacturer_order_codes": 17,
+  "RF1_additional_specification_only": 1,
+  "T1_L1_custom_wound": 2,
+  "FW8_BOM_note_before_RP1_calibration": "cf698e2c9736364485d3aab47bb078d202c07bea841ef3d9079d6a0fd5e96aaa"
+}

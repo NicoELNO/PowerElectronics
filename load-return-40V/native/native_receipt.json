@@ -1,0 +1,71 @@
+{
+  "absolute_origin_s": 0.049,
+  "restore_absolute_s": 0.04400125,
+  "signal_columns_full_adaptive": [
+    "t_s",
+    "j2_V",
+    "latch_V",
+    "ov_vgs_V"
+  ],
+  "signal_columns_interpolated": [
+    "t_s",
+    "j2_V",
+    "latch_V",
+    "ov_vgs_V",
+    "choke_A",
+    "command_V",
+    "bus_V",
+    "servo_V",
+    "ov_comparator_V",
+    "ov_differential_V",
+    "ov_sink_A",
+    "led_A",
+    "primary_guard_V",
+    "command_memory_V"
+  ],
+  "gui_max_step_s": 1e-07,
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "case_sha256": "111f8df5a567fe81face58edea29ed82df71cff9f988ac25506adc5e0275626a",
+  "reference_lib_sha256": "3afa1bd3909f3a9753a5f925a4a552f01576f38f30a4fffcb458d2ee99562aa9",
+  "ngspice_header_point_count": 3748389,
+  "accepted_points": 3748389,
+  "true_local_end_s": 0.00639279094203943,
+  "true_absolute_end_s": 0.05539279094203943,
+  "true_after_restore_ms": 11.39154094203943,
+  "requested_absolute_end_s": 0.05700125,
+  "preview": false,
+  "last_values": {
+    "t_s": 0.00639279094203943,
+    "j2_V": 12.07779555011883,
+    "latch_V": 0.0,
+    "ov_vgs_V": 1.334902563820961e-05,
+    "choke_A": 6.175386302311701,
+    "command_V": 2.28434858026379,
+    "bus_V": 39.90819387193352,
+    "servo_V": 2.494642755714868,
+    "ov_comparator_V": 1.620689866320919e-05,
+    "ov_differential_V": -0.01875847007939324,
+    "ov_sink_A": -5.876564066324785e-06,
+    "led_A": 0.0001264047761297959,
+    "primary_guard_V": 0.6665456485856918,
+    "command_memory_V": 1.921439712808962
+  },
+  "maxima": {
+    "j2_V": 12.16506957950951,
+    "latch_V": 0.0,
+    "ov_vgs_V": 12.03740307239724
+  },
+  "minima": {
+    "j2_V": 11.60409967415801,
+    "latch_V": 0.0,
+    "ov_vgs_V": -0.029432380081031
+  },
+  "requested_end_reached": false,
+  "native_timestep_failure": true,
+  "sha256_native.raw": "0f19483d234e3f059a57230c2a0e59562676e495c4f4348027666ed837cb085b",
+  "sha256_case.log": "580525349d60c2994326e09cff23bfd19dfb3067f546941eb80ba1ba56efb7d5",
+  "sha256_case.cir": "111f8df5a567fe81face58edea29ed82df71cff9f988ac25506adc5e0275626a",
+  "sha256_reference.lib": "3afa1bd3909f3a9753a5f925a4a552f01576f38f30a4fffcb458d2ee99562aa9",
+  "sha256_core_native.npz": "0ad1e18de2a395a9a3b0a899a4f9d15dc7d8e730674897bcaf8fc1a184849a39",
+  "sha256_trace_100ns.npz": "b9c516429bc1914a0e668c869c8ff69d2b35211337de25d2759370ef26ffb1ff"
+}

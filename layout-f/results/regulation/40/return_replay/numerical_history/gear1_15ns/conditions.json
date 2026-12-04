@@ -1,0 +1,30 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "line_V": 40,
+  "parent_case_sha256": "87d73520febd7ebf214c1da383f9eb40729e33a13e303053ceb03658ad6400b1",
+  "parent_reference_sha256": "7da3b6108b986c6e8f4c5aab4ee89bbee27f82888ea7293c5e145d48073a3369",
+  "parent_log_sha256": "293c93977361d29900605e332ddfc95305104aaec7a59298fdaf1b927bac2f3a",
+  "parent_true_end_s": 0.05105872094252,
+  "measured_preceding_native_wave_sha256": "245fbc486f0eab85ab02acf98a24b405b02613626b9428071fa9d5d8720a6fe7",
+  "case_sha256": "3c1e7164d528c99c3e32522ff2288eb1bfcda907726757c3b33a7653541a3c96",
+  "reference_lib_sha256": "d698b2cf7b83f603161bdc1c438e2fdf2c68975aa43242fb721490c5082db0f9",
+  "shifted_seconds": 0.038,
+  "precondition_s": 0.00200125,
+  "restoration_s": 0.00600125,
+  "end_s": 0.019001249999999997,
+  "initial_feedback": {
+    "command_V": 2.18113002068331,
+    "servo_V": 2.6262976459817438,
+    "LED_A": 0.000832961456934648,
+    "fbref_V": 2.49461458564037,
+    "cathode_V": 6.49714818280663,
+    "J2_DC_V": 12.0001,
+    "TL431_C18_V": -0.00952733374307557,
+    "TL431_C19_V": -0.00952733374307557,
+    "negative_integrator_input_V": 2.5,
+    "source_target_V": 2.1811300623933034
+  },
+  "recorded_choke_at_initial_clock_phase_A": 5.074399911252964,
+  "mean_source_A": 1.68693,
+  "mean_bus_V": 39.9134
+}

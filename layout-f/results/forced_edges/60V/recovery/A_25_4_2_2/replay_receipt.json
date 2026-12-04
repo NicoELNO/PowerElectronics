@@ -1,0 +1,26 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "end_s": 5.65e-06,
+  "source_solver_attempts": "original",
+  "input_sha256": {
+    "case.cir": "5f04f3bca86c9e4c04250b46918cd2cf2482f31030f280c90717761a1f190289",
+    "UCC27211_combined.lib": "7fd092cafd04eebb4a3e6a8646f68cac63fc917698d9f76f4f93fb734c3547e7",
+    ".spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3"
+  },
+  "tool_sha256": {
+    "ngspice_con.exe": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+    "libomp140.x86_64.dll": "644c49149f8a5d9275a83e9331a0adbd14620f930190e985d30b842107123597",
+    "samplerate.dll": "2e24802f94b584173de7358a5f26d3147226f417dcebeb69bee98994022483ce",
+    "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+    "stress.py": "1dcdda64293214070225a4048dfb9128c517b9c115ff01a4b3feb3728e0fe812",
+    "stress_cache.py": "079c45f523e58b76018c33fb00e8e0e36e5a7dc9e39fd34d83446e2d08f62a1a",
+    "recovery_edges.py": "5c41b3a3b39f9eaeaa690da76201d3cde1d61a1ec41f6aceeb941ade08292f66"
+  },
+  "output_sha256": {
+    "case.cir": "5f04f3bca86c9e4c04250b46918cd2cf2482f31030f280c90717761a1f190289",
+    "original.log": "b09e3d676c91a59a23526ac8d1a4a35eac73222c38908457fc650c1f1e572799",
+    "stress_result.json": "e42e879a3e6e6d4da35a234a946f3d3e80839491fd1e2d03cc874067e82efc32",
+    "waveform.csv": "d1037d9372552bc3e753c07f16631ae584fcdfe378de5c03cce4a4f06a03c20d",
+    "recovery_edges.csv": "1f9ea8db04bddaddbe5b82b855824775ed9531e5929f4b3ebbbeac99a6eb2376"
+  }
+}

@@ -1,0 +1,92 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-04T00:26:29",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad",
+            "violations": []
+        },
+        {
+            "path": "/Current-mode control and current sensing/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/7e0ee777-ce88-5217-99f5-377bf91b82ba",
+            "violations": []
+        },
+        {
+            "path": "/Gate drivers and gate discharge networks/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/7767cd7c-a073-54f9-95c2-970e84d9b40d",
+            "violations": []
+        },
+        {
+            "path": "/Auxiliary supply and bootstrap precharge/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/1a13db2d-a253-53c1-ba89-bb0974223ddb",
+            "violations": []
+        },
+        {
+            "path": "/Isolated feedback and compensation/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/39500dcb-f4fb-533b-aa2f-a0531adb378a",
+            "violations": []
+        },
+        {
+            "path": "/Primary trip and secondary damping/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/3538e1c0-792e-5ed2-91af-a92b65c6418f",
+            "violations": []
+        },
+        {
+            "path": "/Input precharge and path proving/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/3d971703-aa4d-56c2-b33a-0760b8dccbe2",
+            "violations": []
+        },
+        {
+            "path": "/Supply qualification and bootstrap enable/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/76db786a-90b9-5f65-97f0-254700222b4a",
+            "violations": []
+        },
+        {
+            "path": "/Bridge clamps, damping and Kelvin sense/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/f1bd7aa1-d758-543f-9ce1-8582f5c31031",
+            "violations": []
+        },
+        {
+            "path": "/Secondary precision feedback and J2 calibration/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/54c3ab03-02a7-55d4-8f91-701d45eaa940",
+            "violations": []
+        },
+        {
+            "path": "/Input filter and floating bypass/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/7900e159-bb0b-5252-a725-f7090f3ca298",
+            "violations": []
+        },
+        {
+            "path": "/Secondary output transient window/",
+            "uuid_path": "/2f99e581-f5d1-5a5e-b366-10f7171b5dad/f1236e43-b649-5849-ba9c-1c1a4747dbf6",
+            "violations": []
+        }
+    ],
+    "source": "Group15_FullBridge.kicad_sch"
+}

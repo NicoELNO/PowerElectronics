@@ -1,0 +1,65 @@
+{
+  "seed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "scope": "Nominal switched plant; reference Figure 9 25 C, native electrical fixture 27 C",
+  "line_V": 60,
+  "RF1_ohm": 38000,
+  "RP1_ohm": 37999.5,
+  "pole_Hz": 16000,
+  "CTR_anchor": 0.9,
+  "selected_parts": {
+    "RF4_ohm": 1000,
+    "RF5_ohm": 1000,
+    "RF7_ohm": 28700,
+    "CF1_F": 1.1e-08,
+    "CF2_F": 4.7e-10,
+    "CP2_F": 1e-07,
+    "VCOMMAND_series_to_AGND": [
+      {
+        "R_ohm": 715,
+        "C_F": 1.5e-05
+      },
+      {
+        "R_ohm": 475,
+        "C_F": 5.1e-08
+      }
+    ],
+    "secondary_OV_override": {
+      "limit_ohm": 47,
+      "propagation_s": 4.65e-07,
+      "MOS_on_ohm": 6,
+      "combined_rising_error_V": 0
+    },
+    "secondary_UV_override": {
+      "limit_ohm": 10,
+      "propagation_s": 4.65e-07,
+      "MOS_on_ohm": 10,
+      "combined_rising_error_V": 0,
+      "reference": "precision",
+      "reference_R_ohm": 100000,
+      "reference_C_F": 2.2e-06,
+      "insulation_ohm": 227000000.0,
+      "input_bias_A": 0
+    }
+  },
+  "initial_dc": {
+    "command_V": 2.15708795409708,
+    "servo_V": 2.6272316176094,
+    "LED_A": 0.000866240135272673,
+    "fbref_V": 2.494661944084,
+    "cathode_V": 6.47780530209908,
+    "J2_DC_V": 12.000001105804,
+    "TL431_C18_V": -0.00956436208702947,
+    "TL431_C19_V": -0.00956436208702947,
+    "negative_integrator_input_V": 2.5,
+    "source_target_V": 2.157088
+  },
+  "source_sha256": "7b4b565b1c9a18f55c01013c949425bb450095e5cdad19c1983f94da889cc61c",
+  "case_sha256": "e10a28a1270caaa452ed0b6daa34bcca9b7a2a9364fb9440f4bb60c816bd39ef",
+  "reference_lib_sha256": "cb7016ea77c8922bfc3e3bc5e6a70c5ae5e67dc3b43a0490510b6b80128540c2",
+  "opening_s": 0.04000125,
+  "restoration_s": 0.044001250000000006,
+  "end_s": 0.06400125000000001,
+  "pullup_power_reference": "Power at 5.1 V controller rail. Convert measured current at actual J7 regulator input for board budget.",
+  "secondary_power_reference": "J2 power into RF3, LED bypass, TL431 and associated components. Already drawn from the switched plant."
+}

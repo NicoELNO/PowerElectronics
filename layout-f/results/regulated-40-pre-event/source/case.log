@@ -1,0 +1,150 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | 40 v, 5 a
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+doAnalyses: TRAN:  Timestep too small; time = 0.0510587, timestep = 6.875e-20: trouble with node "vledsense#branch"
+
+
+run simulation(s) aborted
+
+No. of Data Rows : 12775030
+end_time = 5.105872094252e-02
+mean_early          =  1.20001e+01 from=  3.00000e-02 to=  3.10000e-02
+mean_late           =  1.20001e+01 from=  3.80000e-02 to=  3.90000e-02
+mean_j2             =  1.20001e+01 from=  3.90000e-02 to=  4.00000e-02
+ripple_j2           =  1.14951e-03 from=  3.99000e-02 to=  4.00000e-02
+mean_il             =  5.02023e+00 from=  3.90000e-02 to=  4.00000e-02
+peak_il             =  5.22907e+00 at=  3.99398e-02
+fault               =  0.00000e+00 at=  4.00000e-02
+duty                =  9.32350e-01 from=  3.99000e-02 to=  4.00000e-02
+valley_il           =  4.76185e+00 at=  3.99253e-02
+ripple_il           =  4.67224e-01 from=  3.99000e-02 to=  4.00000e-02
+guardhead           =  2.61064e-01 at=  3.99398e-02
+highest_ilim        =  7.14908e-01 at=  3.99398e-02
+peak_shunt          =  2.28406e-01 at=  3.99353e-02
+mean_j1             =  4.00003e+01 from=  3.90000e-02 to=  4.00000e-02
+mean_bus            =  3.99134e+01 from=  3.90000e-02 to=  4.00000e-02
+isource             =  -1.68693e+00 from=  3.90000e-02 to=  4.00000e-02
+ploss_bypass        =  1.96821e-02 from=  3.90000e-02 to=  4.00000e-02
+iguard_rms          =  1.68693e+00 from=  3.90000e-02 to=  4.00000e-02
+ifilter_rms         =  1.68693e+00 from=  3.90000e-02 to=  4.00000e-02
+ifilm1_rms          =  8.17453e-04 from=  3.90000e-02 to=  4.00000e-02
+ifilm2_rms          =  8.20833e-04 from=  3.90000e-02 to=  4.00000e-02
+ifilm3_rms          =  8.13241e-04 from=  3.90000e-02 to=  4.00000e-02
+fw_servo_mean       =  2.62630e+00 from=  3.90000e-02 to=  4.00000e-02
+fw_accp_mean        =  2.50005e+00 from=  3.90000e-02 to=  4.00000e-02
+eng_lcon_winding_vrms=  3.44105e-03 from=  3.99000e-02 to=  4.00000e-02
+eng_imag_min        =  -2.16864e-01 at=  3.99299e-02
+eng_imag_max        =  2.16268e-01 at=  3.99449e-02
+eng_imag_rms        =  1.32790e-01 from=  3.99000e-02 to=  4.00000e-02
+eng_imag_avg        =  -1.53384e-04 from=  3.99000e-02 to=  4.00000e-02
+eng_ipri_min        =  -2.27528e+00 at=  3.99353e-02
+eng_ipri_max        =  2.27397e+00 at=  3.99503e-02
+eng_ipri_rms        =  1.75570e+00 from=  3.99000e-02 to=  4.00000e-02
+eng_ipri_avg        =  -1.13608e-04 from=  3.99000e-02 to=  4.00000e-02
+eng_isec1_min       =  -2.51227e-01 at=  3.99453e-02
+eng_isec1_max       =  5.22551e+00 at=  3.99848e-02
+eng_isec1_rms       =  3.50353e+00 from=  3.99000e-02 to=  4.00000e-02
+eng_isec1_avg       =  2.51022e+00 from=  3.99000e-02 to=  4.00000e-02
+eng_isec2_min       =  -2.51255e-01 at=  3.99603e-02
+eng_isec2_max       =  5.22600e+00 at=  3.99398e-02
+eng_isec2_rms       =  3.50344e+00 from=  3.99000e-02 to=  4.00000e-02
+eng_isec2_avg       =  2.51011e+00 from=  3.99000e-02 to=  4.00000e-02
+eng_j1_source_w     =  6.75387e+01 from=  3.99000e-02 to=  4.00000e-02
+eng_connector_w     =  6.74818e+01 from=  3.99000e-02 to=  4.00000e-02
+eng_output_w        =  6.00006e+01 from=  3.99000e-02 to=  4.00000e-02
+eng_vp_vs           =  3.54721e-08 from=  3.99000e-02 to=  4.00000e-02
+eng_vpp_vs          =  1.79370e-03 from=  3.99000e-02 to=  4.00000e-02
+eng_vpn_vs          =  -1.79367e-03 from=  3.99000e-02 to=  4.00000e-02
+eng_d1_peak_reverse_v=  4.87236e+01 at=  3.99353e-02
+eng_d1_loss_w       =  1.82860e+00 from=  3.99000e-02 to=  4.00000e-02
+eng_d2_peak_reverse_v=  4.87292e+01 at=  3.99303e-02
+eng_d2_loss_w       =  1.82852e+00 from=  3.99000e-02 to=  4.00000e-02
+eng_choke_current_min=  4.76185e+00 at=  3.99253e-02
+eng_choke_current_max=  5.22907e+00 at=  3.99398e-02
+eng_flux_state_min  =  4.66607e+00 at=  3.99253e-02
+eng_flux_state_max  =  5.10374e+00 at=  3.99398e-02
+eng_shunt_v_min     =  -8.19639e-02 at=  3.99899e-02
+eng_shunt_v_max     =  2.28406e-01 at=  3.99353e-02
+eng_sense_v_min     =  4.77488e-03 at=  3.99252e-02
+eng_sense_v_max     =  2.05597e-01 at=  3.99398e-02
+eng_ramp_v_min      =  0.00000e+00 at=  3.99950e-02
+eng_ramp_v_max      =  1.12500e-01 at=  4.00000e-02
+eng_cmd_v_min       =  3.05862e-01 at=  3.99255e-02
+eng_cmd_v_max       =  3.05887e-01 at=  3.99630e-02
+eng_triphead_v_min  =  2.61064e-01 at=  3.99398e-02
+eng_triphead_v_max  =  8.66863e-01 at=  3.99252e-02
+eng_ilim_v_min      =  1.20925e-01 at=  3.99252e-02
+eng_ilim_v_max      =  7.14908e-01 at=  3.99398e-02
+eng_choke_rms       =  5.02185e+00 from=  3.99000e-02 to=  4.00000e-02
+eng_cycle0_vpp_vs   =  1.79383e-04 from=  3.99000e-02 to=  3.99100e-02
+eng_cycle0_vpn_vs   =  -1.79328e-04 from=  3.99000e-02 to=  3.99100e-02
+eng_cycle1_vpp_vs   =  1.79400e-04 from=  3.99100e-02 to=  3.99200e-02
+eng_cycle1_vpn_vs   =  -1.79395e-04 from=  3.99100e-02 to=  3.99200e-02
+eng_cycle2_vpp_vs   =  1.79137e-04 from=  3.99200e-02 to=  3.99300e-02
+eng_cycle2_vpn_vs   =  -1.79555e-04 from=  3.99200e-02 to=  3.99300e-02
+eng_cycle3_vpp_vs   =  1.79526e-04 from=  3.99300e-02 to=  3.99400e-02
+eng_cycle3_vpn_vs   =  -1.79070e-04 from=  3.99300e-02 to=  3.99400e-02
+eng_cycle4_vpp_vs   =  1.79535e-04 from=  3.99400e-02 to=  3.99500e-02
+eng_cycle4_vpn_vs   =  -1.79398e-04 from=  3.99400e-02 to=  3.99500e-02
+eng_cycle5_vpp_vs   =  1.79247e-04 from=  3.99500e-02 to=  3.99600e-02
+eng_cycle5_vpn_vs   =  -1.79484e-04 from=  3.99500e-02 to=  3.99600e-02
+eng_cycle6_vpp_vs   =  1.79369e-04 from=  3.99600e-02 to=  3.99700e-02
+eng_cycle6_vpn_vs   =  -1.79348e-04 from=  3.99600e-02 to=  3.99700e-02
+eng_cycle7_vpp_vs   =  1.79367e-04 from=  3.99700e-02 to=  3.99800e-02
+eng_cycle7_vpn_vs   =  -1.79377e-04 from=  3.99700e-02 to=  3.99800e-02
+eng_cycle8_vpp_vs   =  1.79363e-04 from=  3.99800e-02 to=  3.99900e-02
+eng_cycle8_vpn_vs   =  -1.79349e-04 from=  3.99800e-02 to=  3.99900e-02
+eng_cycle9_vpp_vs   =  1.79377e-04 from=  3.99900e-02 to=  4.00000e-02
+eng_cycle9_vpn_vs   =  -1.79365e-04 from=  3.99900e-02 to=  4.00000e-02
+primary_pullup_a    =  2.91887e-03 from=  3.90000e-02 to=  4.00000e-02
+primary_ref5_pullup_w=  1.48862e-02 from=  3.90000e-02 to=  4.00000e-02
+secondary_rf3_a     =  1.64395e-02 from=  3.90000e-02 to=  4.00000e-02
+secondary_rf3_branch_w=  1.97275e-01 from=  3.90000e-02 to=  4.00000e-02
+secondary_if_a      =  8.33002e-04 from=  3.90000e-02 to=  4.00000e-02
+ov_standby_sink_a   =  6.56481e-10 from=  3.90000e-02 to=  4.00000e-02
+uv_standby_sink_a   =  1.00836e-10 from=  3.90000e-02 to=  4.00000e-02
+secondary_assist_draw_a=  7.62821e-04 from=  3.90000e-02 to=  4.00000e-02
+secondary_assist_load_w=  9.15394e-03 from=  3.90000e-02 to=  4.00000e-02
+rc1_irms            =  6.37768e-08 from=  3.90000e-02 to=  4.00000e-02
+rc1_w               =  2.90843e-12 from=  3.90000e-02 to=  4.00000e-02
+rc2_irms            =  4.00138e-08 from=  3.90000e-02 to=  4.00000e-02
+rc2_w               =  7.60596e-13 from=  3.90000e-02 to=  4.00000e-02
+eng_q1_peak_vds     =  4.03800e+01 at=  3.99849e-02
+eng_q2_peak_vds     =  4.03864e+01 at=  3.99899e-02
+eng_q3_peak_vds     =  4.03804e+01 at=  3.99899e-02
+eng_q4_peak_vds     =  4.03859e+01 at=  3.99849e-02
+before              =  1.20001e+01 from=  3.99712e-02 to=  4.00013e-02
+precondition_start  =  1.20001e+01 from=  3.94500e-02 to=  3.95500e-02
+precondition_end    =  1.20001e+01 from=  3.98500e-02 to=  3.99500e-02
+settled_j2_min      =  1.19996e+01 at=  3.95753e-02
+settled_j2_max      =  1.20007e+01 at=  3.91749e-02
+settled_cmd_min     =  2.18109e+00 at=  3.97655e-02
+settled_cmd_max     =  2.18117e+00 at=  3.90030e-02
+settled_choke_peak  =  5.22979e+00 at=  3.90049e-02
+settled_latch_max   =  0.00000e+00 at=  4.00000e-02
+settled_guard_max   =  6.23992e-01 at=  3.94398e-02
+open_j2_min         =  1.20120e+01 at=  4.00013e-02
+open_j2_max         =  1.21658e+01 at=  4.00997e-02
+open_cmd_min        =  3.56602e-02 at=  4.24449e-02
+open_cmd_max        =  2.18112e+00 at=  4.00013e-02
+open_choke_peak     =  5.21967e+00 at=  4.00048e-02
+open_latch_max      =  0.00000e+00 at=  4.40012e-02
+open_guard_max      =  6.21933e-01 at=  4.00048e-02
+return_j2_min       =  1.13625e+01 at=  4.66153e-02
+return_j2_max       =  1.21615e+01 at=  5.10587e-02
+return_cmd_min      =  3.96603e-02 at=  4.40013e-02
+return_cmd_max      =  2.25597e+00 at=  5.10587e-02
+return_choke_peak   =  5.98926e+00 at=  5.09249e-02
+return_latch_max    =  0.00000e+00 at=  5.10587e-02
+return_guard_max    =  7.06430e-01 at=  5.10049e-02
+ngspice-47 done

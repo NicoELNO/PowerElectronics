@@ -1,0 +1,13 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "all_optional_advisories": true,
+  "KiCad": "10.0.7",
+  "ERC": 150,
+  "DRC": 0,
+  "unconnected": 0,
+  "schematic_parity": 127,
+  "numbered_lands": 726,
+  "logical_pin_nodes": 706,
+  "ignored_ERC_rules": [],
+  "ignored_DRC_rules": []
+}

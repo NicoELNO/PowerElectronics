@@ -1,0 +1,17 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "calibration_sha256": "21ed1cf33220c82b42b23ceb2261cf992e2feafe9904c45c8ba59a4c3a455e56",
+  "RP1_ohm": 37999.5,
+  "DC": {
+    "command_V": 2.11991899637435,
+    "servo_V": 3.935582889216,
+    "LED_A": 0.00209447551415436,
+    "fbref_V": 2.54259121107348,
+    "cathode_V": 4.57340609579433,
+    "J2_DC_V": 12.019695634978,
+    "TL431_C18_V": -0.0129257264025764,
+    "TL431_C19_V": -0.0129257264025764,
+    "negative_integrator_input_V": 2.5036438539881622,
+    "source_target_V": 2.119919
+  }
+}

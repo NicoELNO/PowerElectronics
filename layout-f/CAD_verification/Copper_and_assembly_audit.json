@@ -1,0 +1,202 @@
+{
+  "pcb_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "immediate_parent_pcb_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "assembly_fields_verified": [
+    "CCL1",
+    "CCL2",
+    "CP2",
+    "QCL1",
+    "QCL2",
+    "RCL1",
+    "RCL10",
+    "RCL11",
+    "RCL12",
+    "RCL13",
+    "RCL14",
+    "RCL15",
+    "RCL16",
+    "RCL2",
+    "RCL3",
+    "RCL4",
+    "RCL5",
+    "RCL6",
+    "RCL7",
+    "RCL8",
+    "RCL9",
+    "UCL1",
+    "UCL2"
+  ],
+  "verified_electrical_lands": 726,
+  "inherited_footprints": 264,
+  "inherited_tracks_and_vias": 4066,
+  "inherited_zone_outlines": 107,
+  "added_tracks": 346,
+  "added_through_vias": 38,
+  "new_models_present": [
+    [
+      "CCL1",
+      "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+    ],
+    [
+      "CCL2",
+      "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+    ],
+    [
+      "CP2",
+      "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+    ],
+    [
+      "QCL1",
+      "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+    ],
+    [
+      "QCL2",
+      "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+    ],
+    [
+      "RCL1",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL10",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL11",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL12",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL13",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL14",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL15",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL16",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+    ],
+    [
+      "RCL2",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL3",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL4",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL5",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL6",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL7",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL8",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "RCL9",
+      "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+    ],
+    [
+      "UCL1",
+      "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/VSSOP-8_3x3mm_P0.65mm.step"
+    ],
+    [
+      "UCL2",
+      "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
+    ]
+  ],
+  "min_gap_to_HS1_mm": 10.025,
+  "min_gap_to_HS2_airflow_mm": 47.47,
+  "min_gap_to_L1_mm": 1.25,
+  "verification_scope": "Native CAD ERC, strict clearance and connectivity, physical pin and population audit, package envelope comparison against stored major assembly bodies. Dual overvoltage override and undervoltage recovery path; CP2 100 nF C0G. UCL1 DGK0008A land pattern follows TI drawing 4214862/A.",
+  "FW6_reference_route_delta": {
+    "parent_sha256": "417628a1c907a1671add69cf07f99097c0192f961e8d2775cf31c4bff650e9ff",
+    "unchanged_existing_positions": 284,
+    "only_changed_existing_pad_net": [
+      [
+        [
+          "UCL1",
+          "6",
+          "18823ada-68c2-5728-aad1-1c26976b5001"
+        ],
+        "PREC_2V5",
+        "UV_REF_DELAY"
+      ]
+    ],
+    "new_fitted": [
+      "CCL2",
+      "RCL16"
+    ],
+    "changed_track_nets": [
+      "PREC_2V5",
+      "UV_REF_DELAY",
+      "SGND"
+    ],
+    "unchanged_pour_outlines": 107
+  },
+  "cc2_model_candidates": "TDK C3216X7R1H225K160AB duplicate material 1206 package profile, rated 50 V. IC UCL1 proper DGK0008A land width/pitch 0.45/0.65 mm.",
+  "immediate_parent_comparison": {
+    "FW7_SHA256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+    "FW8_SHA256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+    "immutable_copper_and_other_native_objects": "cc5df8ceab6a26d3ccb54f998abff847d4d2a31fbdab4c2afaf23709d3b3f790",
+    "normalization": "Only the title block and the single CC14 footprint block are removed before comparing native bytes. Every CC14 land is separately compared. Copper/stackup/outline and all other native records match exactly.",
+    "native_footprints": 286,
+    "all_ref_centers_and_rotations_equal": true,
+    "identical_other_footprints": 285,
+    "native_tracks_and_vias": 4450,
+    "vias": 682,
+    "zones": 107,
+    "mapped_numbered_native_lands": 726,
+    "logical_pin_nodes": 706,
+    "physical_schematic_disagreements": 0,
+    "all_schematic_pins_identical": true,
+    "manufacturing": "All four copper Gerbers, all through/blind drill programs, mask, paste, board edge, front legend, and IPC-D-356 have identical commands after ignoring date/revision headers. Only bottom legend changes.",
+    "CC14": {
+      "old": "MKS2B042201F00KSSD",
+      "new": "MKS2B041501E00JSSD",
+      "land1_size_mm": [
+        1.5,
+        1.5
+      ],
+      "land2_size_mm": [
+        1.5,
+        1.5
+      ],
+      "drill_mm": 0.75,
+      "lead_spacing_mm": 5,
+      "body_old_mm": [
+        7.2,
+        5,
+        10
+      ],
+      "body_new_mm": [
+        7.2,
+        4.5,
+        9.5
+      ],
+      "model": "KiCad generic rectangular radial STEP body. OpenCascade bounds at native coordinates relative to pin 1 are x=-1.10 to 6.10, y=\u00b12.25, top z=9.50 mm. The through-lead extent is shared with the old model. The new body is contained in the old envelope."
+    }
+  },
+  "base_centered_fw3_pcb_sha256": "4cfe2046a6c930f57722cb607964cdc7f44a935ac326d89cd5f3c04182e66ea3"
+}

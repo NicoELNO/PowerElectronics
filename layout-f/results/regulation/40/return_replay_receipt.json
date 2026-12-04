@@ -1,0 +1,124 @@
+{
+  "method": "observed_return_only",
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "input_V": 40,
+  "primary_actual_end_s": 0.05105872094252,
+  "primary_trace_end_s": 0.05105871499946,
+  "primary_planned_end_s": 0.06400125000000001,
+  "replay_actual_end_s": 0.006392790942039,
+  "original_epoch_offset_s": 0.049,
+  "qualified_event_end_s": 0.055392790942039,
+  "restored_observation_ms": 11.391540942038993,
+  "regulation_and_power": "First native run only; 39\u201340 ms and 39.9\u201340 ms windows.",
+  "release_peak_and_return_minimum": "First native run, both extrema preceding the solver interruption.",
+  "settling_time": "Sustained settling time unconfirmed. Recent excursions and the solver stop preclude a lasting-recovery claim.",
+  "plot_join": "Primary data through its actual stop; only subsequent replay samples are appended.",
+  "maximum_observed_return_latch_V": 0.0,
+  "overlap": {
+    "source_observations_end_s": 0.05105872094252,
+    "reconstruction_s": 0.049,
+    "full_overlap_ms": 2.0587209425199995,
+    "scored_from_s": 0.0492,
+    "complete_cycle_means": {
+      "initial_overlap": {
+        "J2": {
+          "rms": 4.610563809651709e-05,
+          "max_abs": 6.952312345909206e-05,
+          "first_bin": 5.116112318326316e-05,
+          "last_bin": 6.952312345909206e-05
+        },
+        "latch": {
+          "rms": 0.0,
+          "max_abs": 0.0,
+          "first_bin": 0.0,
+          "last_bin": 0.0
+        },
+        "Vcommand": {
+          "rms": 2.348375090311752e-05,
+          "max_abs": 7.814619826929103e-05,
+          "first_bin": -7.814619826929103e-05,
+          "last_bin": -8.632592867652278e-06
+        },
+        "choke": {
+          "rms": 0.004745471098298246,
+          "max_abs": 0.010108671746905884,
+          "first_bin": 0.007221223153576872,
+          "last_bin": -0.0008304450410436814
+        },
+        "bus": {
+          "rms": 0.05074827829016056,
+          "max_abs": 0.22117285945429188,
+          "first_bin": -0.22117285945429188,
+          "last_bin": 0.00036166624324351915
+        },
+        "servo": {
+          "rms": 1.0686923042686918e-06,
+          "max_abs": 1.9723594997245186e-06,
+          "first_bin": 1.6904504995807201e-07,
+          "last_bin": 1.9723594997245186e-06
+        }
+      },
+      "qualified_overlap": {
+        "J2": {
+          "rms": 0.0004109317652154391,
+          "max_abs": 0.0006766902723072121,
+          "first_bin": 7.61542970337814e-05,
+          "last_bin": 0.0006635195075794798
+        },
+        "latch": {
+          "rms": 0.0,
+          "max_abs": 0.0,
+          "first_bin": 0.0,
+          "last_bin": 0.0
+        },
+        "Vcommand": {
+          "rms": 8.143816921369831e-06,
+          "max_abs": 3.1731015225133774e-05,
+          "first_bin": -8.550165466747472e-06,
+          "last_bin": -7.603306834802481e-06
+        },
+        "choke": {
+          "rms": 0.006229690010569562,
+          "max_abs": 0.027406328774887356,
+          "first_bin": 0.0024341309661419785,
+          "last_bin": -0.004524288229954543
+        },
+        "bus": {
+          "rms": 0.0007739565995506138,
+          "max_abs": 0.002300983970037862,
+          "first_bin": -0.0002631522371387973,
+          "last_bin": -0.0010836980381867534
+        },
+        "servo": {
+          "rms": 5.804648959598209e-05,
+          "max_abs": 0.0001129233694214804,
+          "first_bin": 2.302757571293057e-06,
+          "last_bin": 0.00011235012318699944
+        }
+      }
+    }
+  },
+  "files_sha256": {
+    "case.cir": "87d73520febd7ebf214c1da383f9eb40729e33a13e303053ceb03658ad6400b1",
+    "reference.lib": "7da3b6108b986c6e8f4c5aab4ee89bbee27f82888ea7293c5e145d48073a3369",
+    "spice.rc": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    ".spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "conditions.json": "08f2904bb313ea69cf6520ed7b8f36d1eaa7a9045aa4ac29b78307d96e5f042e",
+    "case.log": "293c93977361d29900605e332ddfc95305104aaec7a59298fdaf1b927bac2f3a",
+    "primary_observed_event.csv": "44a6b5aa334d135e905c51625985328aeee855f7f0acf9cd6bb1b706ee31cbb5",
+    "event_trace.csv": "a3a4435f3d5bac15566194207efddd027615662217383c36d54c64c078140702",
+    "bridge_current_adaptive.csv": "0d803a8b6398c0d8902d276ffac5b0d1b12263173f76c72ed744695b3ac19232",
+    "return_replay/case.cir": "29a6ba2c0a99b798862eff1d749b13bc7aed11f61da9ab4a78a4df5fdff59158",
+    "return_replay/reference.lib": "3afa1bd3909f3a9753a5f925a4a552f01576f38f30a4fffcb458d2ee99562aa9",
+    "return_replay/spice.rc": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "return_replay/.spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "return_replay/case.log": "9738a62eb9de5117aaf2281878774168b80646287c7a39213e7953e99fd378b9",
+    "return_replay/conditions.json": "50557fb15ed361e8549aaa7b3412127ebdd2052ac6774c846480b103a03d15ac",
+    "return_replay/overlap_result.json": "a595ede3755a30a03bf1ad1c0b278b580d4a89662af5641d3c4b5b23a0c85277",
+    "return_replay/overlap_cycle_means.csv": "e6da7be4fcd9cfe06a3fea4136184a8e906feefeda8f12a8c4fbed9fec50efd1",
+    "return_replay/replay_event.csv": "42491bac5e74da38c1bf41099f519afbe0f58cc10732462d674889ceaefb23fa",
+    "return_replay/reconstruction/controller_state.json": "2854fad366d077441d2ff146b9698c5bc9ea49f87fc39f29c477f7a097a7a2e6",
+    "return_replay/reconstruction/passive_states.json": "97d007c98d0239665f9954625a07dc01b2378d5cf7d831c1d88cd391c719e15e"
+  },
+  "result_csv_sha256": "bd86d7952deb5f11827bd02d3755a02f439c0e0bbef1eeaea6eb4076f60d787b"
+}

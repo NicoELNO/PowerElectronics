@@ -1,0 +1,25 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "routed_input_sha256": "619b3604ec1c8d4dcd42d6d589b6741e84b6188f072d3c3df0589c6c517e0778",
+  "seed_sha256": "7b4b565b1c9a18f55c01013c949425bb450095e5cdad19c1983f94da889cc61c",
+  "detailed_case_sha256": "2046e45c44e8bd4bea4bb74e92a313c6690407f5268d4f64c0f8c6b157f818eb",
+  "detailed_metrics_sha256": "257bfdc766d8bdb74262586407b59835d47a1eb91c32240f6adcd1c947e39a63",
+  "DC_bias_window": "700\u2013800 microseconds; AC-only cross-check",
+  "cases": {
+    "fitted_transfer": "336888e505f76f508565d21fc159e26c97ea64bb950319fa1075bcf48c4a3ccb",
+    "fitted_impedance": "5dd9fb9482c467b0b81be80a3643985931ca5d82f65d09dc680ea16efef04956",
+    "shorted_transfer": "f7b8b196d5407821f8dcc04af0f47e7d777f707c1d4595da4baf0c795eee3508",
+    "shorted_impedance": "5802ae0f203957b1cefbf5dded97c648d446b630df1f5facb1ea010c6d8dada4"
+  },
+  "J1_V": 60,
+  "J2_load_A": 5,
+  "source_current_A": 1.09665,
+  "number_of_dampers": 3,
+  "resistance_each_ohm": 0.015,
+  "frequency_Hz": [
+    10,
+    30000000.0
+  ],
+  "same_decks_except_three_dampers": true,
+  "dc_bridge_load": "Same independent current source in both AC comparisons"
+}

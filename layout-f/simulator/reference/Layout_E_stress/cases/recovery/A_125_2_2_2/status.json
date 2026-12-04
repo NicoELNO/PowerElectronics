@@ -1,0 +1,8 @@
+{
+  "case": "recovery/A_125_2_2_2",
+  "board_sha256": "be2a5f1cc2c45de0c1f10b4ce95a5a583060db8d5945c1b02184c35a0d61c433",
+  "code": 0,
+  "end_s": 5.65e-06,
+  "measure_error": false,
+  "seconds": 19.8
+}

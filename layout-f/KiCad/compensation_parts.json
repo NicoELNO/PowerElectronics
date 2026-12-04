@@ -1,0 +1,46 @@
+{
+  "RF8": {
+    "value": "715",
+    "mpn": "CRCW0603715RFKEA",
+    "note": "1%, 100 ppm/K. Primary compensation, low-frequency branch.",
+    "fpid": "Resistor_SMD:R_0603_1608Metric",
+    "nets": [
+      "V_COMMAND",
+      "VCOMMAND_SHELF_L"
+    ],
+    "uuid": "cd1e898b-5403-58ce-a07b-7b876ad0f2ee"
+  },
+  "CF3": {
+    "value": "15u",
+    "mpn": "TAJA156K010RNJ",
+    "note": "15 uF, 10%, 10 V. Tantalum, positive to RF8. AVX TAJ case A.",
+    "fpid": "Group15_Layout:AVX_TAJ_A_3216",
+    "nets": [
+      "VCOMMAND_SHELF_L",
+      "AGND"
+    ],
+    "uuid": "ec9a5f21-8d84-5935-be4b-02de68a68b38"
+  },
+  "RF9": {
+    "value": "475",
+    "mpn": "CRCW0603475RFKEA",
+    "note": "1%, 100 ppm/K. Primary compensation, high-frequency branch.",
+    "fpid": "Resistor_SMD:R_0603_1608Metric",
+    "nets": [
+      "V_COMMAND",
+      "VCOMMAND_SHELF_H"
+    ],
+    "uuid": "3aa4e960-e302-5465-b94b-3393f72947f9"
+  },
+  "CF4": {
+    "value": "51n",
+    "mpn": "GCM31M5C1H513FA16L",
+    "note": "51 nF, 1%, 50 V, C0G. Murata 3216M.",
+    "fpid": "Capacitor_SMD:C_1206_3216Metric",
+    "nets": [
+      "VCOMMAND_SHELF_H",
+      "AGND"
+    ],
+    "uuid": "5d0f18b4-019b-598d-bc10-fd70891d9f8b"
+  }
+}

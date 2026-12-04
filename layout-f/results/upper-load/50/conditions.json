@@ -1,0 +1,60 @@
+{
+  "original_PCB": "c641c32b68671b1446e3316c70263a86347bd5ae49520cbb8919dafe9c309da5",
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "line": 50,
+  "corner": "upper_reference",
+  "RP1": 37999.5,
+  "fixed_room_CTR": 0.4,
+  "optical_T": 25,
+  "pole_Hz": 5000,
+  "opening_ms": 2.00125,
+  "restore_ms": 6.001250000000001,
+  "end_ms": 26.00125,
+  "parts": {
+    "RF4_ohm": 1000,
+    "RF5_ohm": 1000,
+    "RF7_ohm": 28700,
+    "CF1_F": 1.1e-08,
+    "CF2_F": 4.7e-10,
+    "CP2_F": 1e-07,
+    "VCOMMAND_series_to_AGND": [
+      {
+        "R_ohm": 715,
+        "C_F": 1.5e-05
+      },
+      {
+        "R_ohm": 475,
+        "C_F": 5.1e-08
+      }
+    ],
+    "secondary_OV_override": {
+      "limit_ohm": 47,
+      "propagation_s": 3e-06,
+      "MOS_on_ohm": 12,
+      "combined_rising_error_V": 0.08
+    },
+    "secondary_UV_override": {
+      "limit_ohm": 10,
+      "propagation_s": 3e-06,
+      "MOS_on_ohm": 17,
+      "combined_rising_error_V": -0.08,
+      "reference": "precision",
+      "reference_R_ohm": 100000,
+      "reference_C_F": 2.2e-06,
+      "insulation_ohm": 22700000.0,
+      "input_bias_A": 1.2e-09
+    }
+  },
+  "initial_DC": {
+    "command_V": 2.16882799623598,
+    "servo_V": 3.9319463569077,
+    "LED_A": 0.00192453532710135,
+    "fbref_V": 2.5423262568244,
+    "cathode_V": 4.64339747751126,
+    "J2_DC_V": 12.0196948842909,
+    "TL431_C18_V": -0.012786991523873,
+    "TL431_C19_V": -0.012786991523873,
+    "negative_integrator_input_V": 2.5036437339865563,
+    "source_target_V": 2.168828
+  }
+}

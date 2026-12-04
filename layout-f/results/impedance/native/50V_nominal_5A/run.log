@@ -1,0 +1,12 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: layout fw | middlebrook injection | 50 v | 50v_nominal_5a
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 991
+ngspice-47 done

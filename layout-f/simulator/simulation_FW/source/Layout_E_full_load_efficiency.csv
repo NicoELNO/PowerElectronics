@@ -1,0 +1,4 @@
+﻿input_V,rated_output_W,handoff_full_loss_W,reference_main_W,reference_aux_W,reference_load_W,routed_main_W,routed_aux_W,routed_load_W,stage_loss_change_W,updated_full_loss_estimate_W,estimated_total_input_W,efficiency_estimate_pct
+40,60.0,10.1296,67.0771,0.398039,59.912,66.9022,0.404067,59.9125,-0.1694,9.9602,69.9602,85.763
+50,60.0,10.4629,66.8319,0.397217,59.948,67.0329,0.395453,59.949,0.1982,10.6611,70.6611,84.912
+60,60.0,10.7884,66.6955,0.397378,59.9925,66.9289,0.394438,59.9925,0.2305,11.0189,71.0189,84.485

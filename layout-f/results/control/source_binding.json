@@ -1,0 +1,11 @@
+{
+  "sampled_power_stage": {
+    "board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+    "cases": 19926,
+    "routed_params_sha256": "6d93f194176a9443957c0295e6ee2aef5cf23191b3675a31ffb6b9b4da902215"
+  },
+  "selected_population": "21ed1cf33220c82b42b23ceb2261cf992e2feafe9904c45c8ba59a4c3a455e56",
+  "revision_label": "FW7 e0b913b8702a / 28.7k and 11 nF / delayed UV",
+  "measured_source_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "assessed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab"
+}

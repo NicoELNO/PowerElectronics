@@ -1,0 +1,30 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "native_tool": "KiCad 10.0.7",
+  "checked_gerber_functions": [
+    "Copper,L1,Top",
+    "Copper,L2,Inr",
+    "Copper,L3,Inr",
+    "Copper,L4,Bot",
+    "SolderPaste,Top",
+    "SolderPaste,Bot",
+    "Legend,Top",
+    "Legend,Bot",
+    "SolderMask,Top",
+    "SolderMask,Bot",
+    "Profile"
+  ],
+  "board_stack_mm": 1.6,
+  "outer_copper_mm": 0.07,
+  "inner_copper_mm": 0.035,
+  "outer_dielectric_mm": 0.16,
+  "core_mm": 1.05,
+  "finish": "ENIG",
+  "plated_through_hits": 739,
+  "non_plated_through_hits": 10,
+  "front_In1_blind_hits": 5,
+  "In2_bottom_blind_hits": 14,
+  "blind_finished_drill_mm": 0.2,
+  "blind_native_center_and_drill_parity": true,
+  "scope": "Artwork and drill export match KiCad; a supplier must quote the specified blind spans and copper stack."
+}

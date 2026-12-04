@@ -1,0 +1,28 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | 40 v, 5 a
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+doAnalyses: TRAN:  Timestep too small; time = 0.00361686, timestep = 2.875e-20: trouble with node "eupper#branch"
+
+
+run simulation(s) aborted
+
+No. of Data Rows : 2123214
+end_time = 3.616860942116e-03
+return_j2_min       =  1.16041e+01 at=  2.92962e-07
+return_j2_max       =  1.21649e+01 at=  2.77397e-03
+return_latch_max    =  0.00000e+00 at=  3.61686e-03
+return_choke_peak   =  6.14544e+00 at=  3.17991e-03
+return_guard_max    =  7.22433e-01 at=  3.38993e-03
+return_cmd_min      =  6.01038e-02 at=  2.08401e-03
+return_cmd_max      =  2.26973e+00 at=  3.42721e-03
+ngspice-47 done

@@ -1,0 +1,115 @@
+measure,operation,from_s,to_s,value,ngspice_measurement,ngspice_report
+mean_early,avg,0.03,0.031,12.0001,meas tran mean_early avg v(out) from=30m to=31m,from=  3.00000e-02 to=  3.10000e-02
+mean_late,avg,0.038,0.039,12.0001,meas tran mean_late avg v(out) from=38m to=39m,from=  3.80000e-02 to=  3.90000e-02
+mean_j2,avg,0.039,0.04,12.0001,meas tran mean_j2 avg v(out) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+ripple_j2,pp,0.0399,0.04,0.00114951,meas tran ripple_j2 pp v(out) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+mean_il,avg,0.039,0.04,5.02023,meas tran mean_il avg i(vprobe) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+peak_il,max,0.0399,0.04,5.22907,meas tran peak_il max i(vprobe) from=39.9m to=40m,at=  3.99398e-02
+fault,max,0.026000000000000002,0.04,0.0,meas tran fault max v(mem) from=26m to=40m,at=  4.00000e-02
+duty,avg,0.0399,0.04,0.93235,meas tran duty avg onduty from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+valley_il,min,0.0399,0.04,4.76185,meas tran valley_il min i(vprobe) from=39.9m to=40m,at=  3.99253e-02
+ripple_il,pp,0.0399,0.04,0.467224,meas tran ripple_il pp i(vprobe) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+guardhead,min,0.0399,0.04,0.261064,meas tran guardhead min v(margin) from=39.9m to=40m,at=  3.99398e-02
+highest_ilim,max,0.0399,0.04,0.714908,meas tran highest_ilim max v(ilim) from=39.9m to=40m,at=  3.99398e-02
+peak_shunt,max,0.0399,0.04,0.228406,meas tran peak_shunt max v(ret) from=39.9m to=40m,at=  3.99353e-02
+mean_j1,avg,0.039,0.04,40.0003,meas tran mean_j1 avg v(connector) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+mean_bus,avg,0.039,0.04,39.9134,meas tran mean_bus avg v(bus) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+isource,avg,0.039,0.04,-1.68693,meas tran isource avg i(vinput) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+ploss_bypass,avg,0.039,0.04,0.0196821,meas tran ploss_bypass avg by_ploss from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+iguard_rms,rms,0.039,0.04,1.68693,meas tran iguard_rms rms i(Lj1guard) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+ifilter_rms,rms,0.039,0.04,1.68693,meas tran ifilter_rms rms i(Lchoke) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+ifilm1_rms,rms,0.039,0.04,0.000817453,meas tran ifilm1_rms rms i(Lfoil0) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+ifilm2_rms,rms,0.039,0.04,0.000820833,meas tran ifilm2_rms rms i(Lfoil1) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+ifilm3_rms,rms,0.039,0.04,0.000813241,meas tran ifilm3_rms rms i(Lfoil2) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+fw_servo_mean,avg,0.039,0.04,2.6263,meas tran fw_servo_mean avg v(servo) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+fw_accp_mean,avg,0.039,0.04,2.50005,meas tran fw_accp_mean avg v(accp) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+eng_lcon_winding_vrms,rms,0.0399,0.04,0.00344105,meas tran eng_lcon_winding_vrms rms ep_lconvolts from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_imag_min,min,0.0399,0.04,-0.216864,meas tran eng_imag_min min i(lmag) from=39.9m to=40m,at=  3.99299e-02
+eng_imag_max,max,0.0399,0.04,0.216268,meas tran eng_imag_max max i(lmag) from=39.9m to=40m,at=  3.99449e-02
+eng_imag_rms,rms,0.0399,0.04,0.13279,meas tran eng_imag_rms rms i(lmag) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_imag_avg,avg,0.0399,0.04,-0.000153384,meas tran eng_imag_avg avg i(lmag) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_ipri_min,min,0.0399,0.04,-2.27528,meas tran eng_ipri_min min i(lleak) from=39.9m to=40m,at=  3.99353e-02
+eng_ipri_max,max,0.0399,0.04,2.27397,meas tran eng_ipri_max max i(lleak) from=39.9m to=40m,at=  3.99503e-02
+eng_ipri_rms,rms,0.0399,0.04,1.7557,meas tran eng_ipri_rms rms i(lleak) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_ipri_avg,avg,0.0399,0.04,-0.000113608,meas tran eng_ipri_avg avg i(lleak) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_isec1_min,min,0.0399,0.04,-0.251227,meas tran eng_isec1_min min i(vd1) from=39.9m to=40m,at=  3.99453e-02
+eng_isec1_max,max,0.0399,0.04,5.22551,meas tran eng_isec1_max max i(vd1) from=39.9m to=40m,at=  3.99848e-02
+eng_isec1_rms,rms,0.0399,0.04,3.50353,meas tran eng_isec1_rms rms i(vd1) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_isec1_avg,avg,0.0399,0.04,2.51022,meas tran eng_isec1_avg avg i(vd1) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_isec2_min,min,0.0399,0.04,-0.251255,meas tran eng_isec2_min min i(vd2) from=39.9m to=40m,at=  3.99603e-02
+eng_isec2_max,max,0.0399,0.04,5.226,meas tran eng_isec2_max max i(vd2) from=39.9m to=40m,at=  3.99398e-02
+eng_isec2_rms,rms,0.0399,0.04,3.50344,meas tran eng_isec2_rms rms i(vd2) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_isec2_avg,avg,0.0399,0.04,2.51011,meas tran eng_isec2_avg avg i(vd2) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_j1_source_w,avg,0.0399,0.04,67.5387,meas tran eng_j1_source_w avg ep_j1w from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_connector_w,avg,0.0399,0.04,67.4818,meas tran eng_connector_w avg ep_j1boardw from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_output_w,avg,0.0399,0.04,60.0006,meas tran eng_output_w avg ep_j2w from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_vp_vs,integ,0.0399,0.04,3.54721e-08,meas tran eng_vp_vs integ ep_vp from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_vpp_vs,integ,0.0399,0.04,0.0017937,meas tran eng_vpp_vs integ ep_vpp from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_vpn_vs,integ,0.0399,0.04,-0.00179367,meas tran eng_vpn_vs integ ep_vpn from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_d1_peak_reverse_v,max,0.0399,0.04,48.7236,meas tran eng_d1_peak_reverse_v max ep_d1rev from=39.9m to=40m,at=  3.99353e-02
+eng_d1_loss_w,avg,0.0399,0.04,1.8286,meas tran eng_d1_loss_w avg ep_d1loss from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_d2_peak_reverse_v,max,0.0399,0.04,48.7292,meas tran eng_d2_peak_reverse_v max ep_d2rev from=39.9m to=40m,at=  3.99303e-02
+eng_d2_loss_w,avg,0.0399,0.04,1.82852,meas tran eng_d2_loss_w avg ep_d2loss from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_choke_current_min,min,0.0399,0.04,4.76185,meas tran eng_choke_current_min min i(vprobe) from=39.9m to=40m,at=  3.99253e-02
+eng_choke_current_max,max,0.0399,0.04,5.22907,meas tran eng_choke_current_max max i(vprobe) from=39.9m to=40m,at=  3.99398e-02
+eng_flux_state_min,min,0.0399,0.04,4.66607,meas tran eng_flux_state_min min v(phi) from=39.9m to=40m,at=  3.99253e-02
+eng_flux_state_max,max,0.0399,0.04,5.10374,meas tran eng_flux_state_max max v(phi) from=39.9m to=40m,at=  3.99398e-02
+eng_shunt_v_min,min,0.0399,0.04,-0.0819639,meas tran eng_shunt_v_min min v(ret) from=39.9m to=40m,at=  3.99899e-02
+eng_shunt_v_max,max,0.0399,0.04,0.228406,meas tran eng_shunt_v_max max v(ret) from=39.9m to=40m,at=  3.99353e-02
+eng_sense_v_min,min,0.0399,0.04,0.00477488,meas tran eng_sense_v_min min v(amp) from=39.9m to=40m,at=  3.99252e-02
+eng_sense_v_max,max,0.0399,0.04,0.205597,meas tran eng_sense_v_max max v(amp) from=39.9m to=40m,at=  3.99398e-02
+eng_ramp_v_min,min,0.0399,0.04,0.0,meas tran eng_ramp_v_min min v(ramp) from=39.9m to=40m,at=  3.99950e-02
+eng_ramp_v_max,max,0.0399,0.04,0.1125,meas tran eng_ramp_v_max max v(ramp) from=39.9m to=40m,at=  4.00000e-02
+eng_cmd_v_min,min,0.0399,0.04,0.305862,meas tran eng_cmd_v_min min v(cmd) from=39.9m to=40m,at=  3.99255e-02
+eng_cmd_v_max,max,0.0399,0.04,0.305887,meas tran eng_cmd_v_max max v(cmd) from=39.9m to=40m,at=  3.99630e-02
+eng_triphead_v_min,min,0.0399,0.04,0.261064,meas tran eng_triphead_v_min min v(margin) from=39.9m to=40m,at=  3.99398e-02
+eng_triphead_v_max,max,0.0399,0.04,0.866863,meas tran eng_triphead_v_max max v(margin) from=39.9m to=40m,at=  3.99252e-02
+eng_ilim_v_min,min,0.0399,0.04,0.120925,meas tran eng_ilim_v_min min v(ilim) from=39.9m to=40m,at=  3.99252e-02
+eng_ilim_v_max,max,0.0399,0.04,0.714908,meas tran eng_ilim_v_max max v(ilim) from=39.9m to=40m,at=  3.99398e-02
+eng_choke_rms,rms,0.0399,0.04,5.02185,meas tran eng_choke_rms rms i(vprobe) from=39.9m to=40m,from=  3.99000e-02 to=  4.00000e-02
+eng_cycle0_vpp_vs,integ,0.0399,0.039909999999999994,0.000179383,meas tran eng_cycle0_vpp_vs integ ep_vpp from=39.90000m to=39.91000m,from=  3.99000e-02 to=  3.99100e-02
+eng_cycle0_vpn_vs,integ,0.0399,0.039909999999999994,-0.000179328,meas tran eng_cycle0_vpn_vs integ ep_vpn from=39.90000m to=39.91000m,from=  3.99000e-02 to=  3.99100e-02
+eng_cycle1_vpp_vs,integ,0.039909999999999994,0.039920000000000004,0.0001794,meas tran eng_cycle1_vpp_vs integ ep_vpp from=39.91000m to=39.92000m,from=  3.99100e-02 to=  3.99200e-02
+eng_cycle1_vpn_vs,integ,0.039909999999999994,0.039920000000000004,-0.000179395,meas tran eng_cycle1_vpn_vs integ ep_vpn from=39.91000m to=39.92000m,from=  3.99100e-02 to=  3.99200e-02
+eng_cycle2_vpp_vs,integ,0.039920000000000004,0.03993,0.000179137,meas tran eng_cycle2_vpp_vs integ ep_vpp from=39.92000m to=39.93000m,from=  3.99200e-02 to=  3.99300e-02
+eng_cycle2_vpn_vs,integ,0.039920000000000004,0.03993,-0.000179555,meas tran eng_cycle2_vpn_vs integ ep_vpn from=39.92000m to=39.93000m,from=  3.99200e-02 to=  3.99300e-02
+eng_cycle3_vpp_vs,integ,0.03993,0.039939999999999996,0.000179526,meas tran eng_cycle3_vpp_vs integ ep_vpp from=39.93000m to=39.94000m,from=  3.99300e-02 to=  3.99400e-02
+eng_cycle3_vpn_vs,integ,0.03993,0.039939999999999996,-0.00017907,meas tran eng_cycle3_vpn_vs integ ep_vpn from=39.93000m to=39.94000m,from=  3.99300e-02 to=  3.99400e-02
+eng_cycle4_vpp_vs,integ,0.039939999999999996,0.039950000000000006,0.000179535,meas tran eng_cycle4_vpp_vs integ ep_vpp from=39.94000m to=39.95000m,from=  3.99400e-02 to=  3.99500e-02
+eng_cycle4_vpn_vs,integ,0.039939999999999996,0.039950000000000006,-0.000179398,meas tran eng_cycle4_vpn_vs integ ep_vpn from=39.94000m to=39.95000m,from=  3.99400e-02 to=  3.99500e-02
+eng_cycle5_vpp_vs,integ,0.039950000000000006,0.03996,0.000179247,meas tran eng_cycle5_vpp_vs integ ep_vpp from=39.95000m to=39.96000m,from=  3.99500e-02 to=  3.99600e-02
+eng_cycle5_vpn_vs,integ,0.039950000000000006,0.03996,-0.000179484,meas tran eng_cycle5_vpn_vs integ ep_vpn from=39.95000m to=39.96000m,from=  3.99500e-02 to=  3.99600e-02
+eng_cycle6_vpp_vs,integ,0.03996,0.03997,0.000179369,meas tran eng_cycle6_vpp_vs integ ep_vpp from=39.96000m to=39.97000m,from=  3.99600e-02 to=  3.99700e-02
+eng_cycle6_vpn_vs,integ,0.03996,0.03997,-0.000179348,meas tran eng_cycle6_vpn_vs integ ep_vpn from=39.96000m to=39.97000m,from=  3.99600e-02 to=  3.99700e-02
+eng_cycle7_vpp_vs,integ,0.03997,0.039979999999999995,0.000179367,meas tran eng_cycle7_vpp_vs integ ep_vpp from=39.97000m to=39.98000m,from=  3.99700e-02 to=  3.99800e-02
+eng_cycle7_vpn_vs,integ,0.03997,0.039979999999999995,-0.000179377,meas tran eng_cycle7_vpn_vs integ ep_vpn from=39.97000m to=39.98000m,from=  3.99700e-02 to=  3.99800e-02
+eng_cycle8_vpp_vs,integ,0.039979999999999995,0.039990000000000005,0.000179363,meas tran eng_cycle8_vpp_vs integ ep_vpp from=39.98000m to=39.99000m,from=  3.99800e-02 to=  3.99900e-02
+eng_cycle8_vpn_vs,integ,0.039979999999999995,0.039990000000000005,-0.000179349,meas tran eng_cycle8_vpn_vs integ ep_vpn from=39.98000m to=39.99000m,from=  3.99800e-02 to=  3.99900e-02
+eng_cycle9_vpp_vs,integ,0.039990000000000005,0.04,0.000179377,meas tran eng_cycle9_vpp_vs integ ep_vpp from=39.99000m to=40.00000m,from=  3.99900e-02 to=  4.00000e-02
+eng_cycle9_vpn_vs,integ,0.039990000000000005,0.04,-0.000179365,meas tran eng_cycle9_vpn_vs integ ep_vpn from=39.99000m to=40.00000m,from=  3.99900e-02 to=  4.00000e-02
+primary_pullup_a,avg,0.039,0.04,0.00291887,meas tran primary_pullup_a avg pullup_i from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+primary_ref5_pullup_w,avg,0.039,0.04,0.0148862,meas tran primary_ref5_pullup_w avg pullup_w from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+secondary_rf3_a,avg,0.039,0.04,0.0164395,meas tran secondary_rf3_a avg feedback_i from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+secondary_rf3_branch_w,avg,0.039,0.04,0.197275,meas tran secondary_rf3_branch_w avg feedback_w from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+secondary_if_a,avg,0.039,0.04,0.000833002,meas tran secondary_if_a avg i(vledsense) from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+ov_standby_sink_a,avg,0.039,0.04,6.56481e-10,meas tran ov_standby_sink_a avg ov_sink from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+uv_standby_sink_a,avg,0.039,0.04,1.00836e-10,meas tran uv_standby_sink_a avg uv_sink from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+secondary_assist_draw_a,avg,0.039,0.04,0.000762821,meas tran secondary_assist_draw_a avg assist_i from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+secondary_assist_load_w,avg,0.039,0.04,0.00915394,meas tran secondary_assist_load_w avg assist_w from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+rc1_irms,rms,0.039,0.04,6.37768e-08,meas tran rc1_irms rms branch1_i from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+rc1_w,avg,0.039,0.04,2.90843e-12,meas tran rc1_w avg branch1_w from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+rc2_irms,rms,0.039,0.04,4.00138e-08,meas tran rc2_irms rms branch2_i from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+rc2_w,avg,0.039,0.04,7.60596e-13,meas tran rc2_w avg branch2_w from=39m to=40m,from=  3.90000e-02 to=  4.00000e-02
+eng_q1_peak_vds,max,0.0399,0.04,40.38,meas tran eng_q1_peak_vds max vdsq1 from=39.9m to=40m,at=  3.99849e-02
+eng_q2_peak_vds,max,0.0399,0.04,40.3864,meas tran eng_q2_peak_vds max vdsq2 from=39.9m to=40m,at=  3.99899e-02
+eng_q3_peak_vds,max,0.0399,0.04,40.3804,meas tran eng_q3_peak_vds max vdsq3 from=39.9m to=40m,at=  3.99899e-02
+eng_q4_peak_vds,max,0.0399,0.04,40.3859,meas tran eng_q4_peak_vds max vdsq4 from=39.9m to=40m,at=  3.99849e-02
+precondition_start,avg,0.039450000000000006,0.039549999999999995,12.0001,meas tran precondition_start avg v(out) from=39.45m to=39.55m,from=  3.94500e-02 to=  3.95500e-02
+precondition_end,avg,0.039850000000000003,0.039950000000000006,12.0001,meas tran precondition_end avg v(out) from=39.85m to=39.95m,from=  3.98500e-02 to=  3.99500e-02
+settled_j2_min,min,0.039,0.04,11.9996,meas tran settled_j2_min min v(out) from=0.039 to=0.04,at=  3.95753e-02
+settled_j2_max,max,0.039,0.04,12.0007,meas tran settled_j2_max max v(out) from=0.039 to=0.04,at=  3.91749e-02
+settled_cmd_min,min,0.039,0.04,2.18109,meas tran settled_cmd_min min v(vcommand) from=0.039 to=0.04,at=  3.97655e-02
+settled_cmd_max,max,0.039,0.04,2.18117,meas tran settled_cmd_max max v(vcommand) from=0.039 to=0.04,at=  3.90030e-02
+settled_choke_peak,max,0.039,0.04,5.22979,meas tran settled_choke_peak max i(vprobe) from=0.039 to=0.04,at=  3.90049e-02
+settled_latch_max,max,0.039,0.04,0.0,meas tran settled_latch_max max v(mem) from=0.039 to=0.04,at=  4.00000e-02
+settled_guard_max,max,0.039,0.04,0.623992,meas tran settled_guard_max max v(guarded) from=0.039 to=0.04,at=  3.94398e-02

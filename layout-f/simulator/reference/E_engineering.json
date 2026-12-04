@@ -1,0 +1,110 @@
+{
+  "worst_per_leg_V": {
+    "A": 74.8289491728839,
+    "B": 72.0044724230201
+  },
+  "forced_cases": 17,
+  "die_VDS_max": 74.8289491728839,
+  "block_V": 12.1583752552771,
+  "free_V": 73.2039693221631,
+  "die_VGS_range_V": [
+    -1.11841270428739,
+    12.7365799222247
+  ],
+  "max_lead_dvdt_V_ns": 24.55999238734424,
+  "max_half_cycle_us": 4.701960784313726,
+  "worst_required_us": 4.681383204694277,
+  "conservative_reserve_ns": 20.577579619448727,
+  "clamped_model_width_ns": 4637.295143119374,
+  "clamped_model_reserve_ns": 64.66564119435134,
+  "hot_die_gate_nonoverlap_at_2V_ns": [
+    97.14328407886404,
+    94.93543305784286
+  ],
+  "positive_event_energy_max_uJ": 14.0372,
+  "HS2_allowance_Tj_C": 117.48,
+  "HS1_allowance_Tj_C": 115.34,
+  "diode_paths_copper_nH": {
+    "sheet": {
+      "1": {
+        "blocker_copper_nH": 1.6598650433022368,
+        "freewheel_copper_nH": 4.571988798356281,
+        "driver_output_and_return_nH": 18.897377883133515,
+        "snubber_copper_nH": 20.913586063193826
+      },
+      "2": {
+        "blocker_copper_nH": 1.6576087437334734,
+        "freewheel_copper_nH": 4.488955936468051,
+        "driver_output_and_return_nH": 61.57005817870205,
+        "snubber_copper_nH": 23.22165570649254
+      },
+      "3": {
+        "blocker_copper_nH": 1.9712605689108889,
+        "freewheel_copper_nH": 4.675152184017967,
+        "driver_output_and_return_nH": 26.864900963278192,
+        "snubber_copper_nH": 19.65187151353496
+      },
+      "4": {
+        "blocker_copper_nH": 1.656227250609971,
+        "freewheel_copper_nH": 4.399186952277174,
+        "driver_output_and_return_nH": 49.43060233562671,
+        "snubber_copper_nH": 23.322228864494708
+      }
+    },
+    "redistributed": {
+      "1": {
+        "blocker_copper_nH": 1.2533677613563536,
+        "freewheel_copper_nH": 3.6129969604617553,
+        "driver_output_and_return_nH": 13.0252108881804,
+        "snubber_copper_nH": 16.313647659789112
+      },
+      "2": {
+        "blocker_copper_nH": 1.2384685682032508,
+        "freewheel_copper_nH": 3.3176375075705,
+        "driver_output_and_return_nH": 33.235025915293534,
+        "snubber_copper_nH": 16.78931838422845
+      },
+      "3": {
+        "blocker_copper_nH": 1.349378954822743,
+        "freewheel_copper_nH": 3.764703897734412,
+        "driver_output_and_return_nH": 21.26641426177163,
+        "snubber_copper_nH": 14.457242623591798
+      },
+      "4": {
+        "blocker_copper_nH": 1.2246228226122378,
+        "freewheel_copper_nH": 3.1235270946601035,
+        "driver_output_and_return_nH": 28.4101804915817,
+        "snubber_copper_nH": 17.708401371187392
+      }
+    }
+  },
+  "calibrated_upper_specimen": "Racc_top out accp 38000.1524339",
+  "CCM_tested_rows": 246,
+  "fixed_aperture_204k": [
+    [
+      4630.0,
+      -0.135918,
+      -0.13559
+    ],
+    [
+      4660.0,
+      0.423021,
+      0.423049
+    ],
+    [
+      4680.0,
+      1.22017,
+      1.2199
+    ],
+    [
+      4695.0,
+      2.00966,
+      2.00897
+    ],
+    [
+      4701.96,
+      2.36583,
+      2.36561
+    ]
+  ]
+}

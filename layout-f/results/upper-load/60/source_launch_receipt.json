@@ -1,0 +1,10 @@
+{
+  "source": "tests/upper-load/60",
+  "board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "files": {
+    "case.cir": "88d72eb2df4820966c807ab6bedee35590e7cc0022e2e0194cc4c18988196583",
+    "reference.lib": "e270936b11511d711afe2298b420ce2bba25c324a6643eebcd4c8b88f3b0ac07",
+    "conditions.json": "054de47b61c4c518f99d17ada2146a240604a9bc4e728bf7dab9be6ef43c16e3"
+  },
+  "simulation_sha256": "3e7aa0853cbac57a8c788066ccef23c190f7e50a31dc95afed7170debc0dafee"
+}

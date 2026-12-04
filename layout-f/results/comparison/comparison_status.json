@@ -1,0 +1,19 @@
+{
+  "board_SHA256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "completed_rows": 370,
+  "failed": [],
+  "unscored": [],
+  "open_checks": [
+    {
+      "Measurement": "Nominal 1% recovery after 5 A return",
+      "Layout E": "\u2014",
+      "First routed F": "\u2014",
+      "Revised F": "Sustained settling unconfirmed through 11.392 ms",
+      "Limit": "Enter 11.88\u201312.12 V and remain there",
+      "Remaining margin": "",
+      "Operating condition": "40 V, 5 A",
+      "Disposition": "Open",
+      "Evidence": "results/regulation/40/result.csv"
+    }
+  ]
+}

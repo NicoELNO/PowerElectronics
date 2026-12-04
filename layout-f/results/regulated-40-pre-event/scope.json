@@ -1,0 +1,14 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "input_V": 40,
+  "case_sha256": "87d73520febd7ebf214c1da383f9eb40729e33a13e303053ceb03658ad6400b1",
+  "reference_lib_sha256": "7da3b6108b986c6e8f4c5aab4ee89bbee27f82888ea7293c5e145d48073a3369",
+  "native_log_sha256": "293c93977361d29900605e332ddfc95305104aaec7a59298fdaf1b927bac2f3a",
+  "measured_simulation_end_s": 0.05105872094252,
+  "planned_simulation_end_s": 0.06400125000000001,
+  "last_qualified_s": 0.04,
+  "load_removal_s": 0.04000125,
+  "diagnostic": "doAnalyses: TRAN:  Timestep too small; time = 0.0510587, timestep = 6.875e-20: trouble with node \"vledsense#branch\"",
+  "validated_native_measurements": 114,
+  "scope": "Only complete intervals ending at or before 40 ms. The later restoration is outside this certificate."
+}

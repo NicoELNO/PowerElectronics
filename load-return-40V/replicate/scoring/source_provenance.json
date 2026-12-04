@@ -1,0 +1,131 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "record_date": "2026-12-04",
+  "line_V": 40,
+  "load_A": 5,
+  "restore_absolute_s": 0.04400125,
+  "stipulated_end_absolute_s": 0.06400125,
+  "selected_reference": "primary",
+  "reference_native_end_absolute_s": 0.05105872094252,
+  "previous_authentic_native_end_absolute_s": 0.055392790942039,
+  "new_run": {
+    "source": "native49",
+    "native_solver_end_absolute_s": 0.06400125000000001,
+    "difference_to_sealed_native_end_ms": 8.60845905796101,
+    "true_samples": 8899726,
+    "accepted_splice_absolute_s": 0.0492,
+    "native_card_duration_s": 0.01500125,
+    "requested_native_card_absolute_end_s": 0.06400125,
+    "requested_native_card_end_after_restore_ms": 19.999999999999996,
+    "requested_native_card_end_reached": true,
+    "termination": "target reached"
+  },
+  "fixed_values_as_written_in_native_decks": {
+    "Rf1": "38000",
+    "Rf2": "10000",
+    "Racc_top": "37999.50",
+    "Racc_bot": "10000",
+    "Rcomp": "28700",
+    "Cf1": "1.1e-08",
+    "Cf2": "4.7e-10",
+    "Rcmdadd1": "715",
+    "Ccmdadd1": "1.5e-05",
+    "Rcmdadd2": "475",
+    "Ccmdadd2": "5.1e-08",
+    "Cacc_int": "1e-07",
+    "Rovlimit": "47",
+    "Ruvlimit": "10",
+    "Cout": "150u",
+    "Cextra0": "560u",
+    "Cextra1": "560u",
+    "Cextra2": "560u",
+    "Cextra3": "560u",
+    "ngspice_temperature_C": 27.0
+  },
+  "thresholds": {
+    "J2_lower_V": 11.88,
+    "J2_upper_V": 12.12,
+    "OV_gate_V": 2.8,
+    "latch_V": 2.5,
+    "historical_minimum_dwell_s": 0.0001
+  },
+  "sources": [
+    {
+      "key": "primary",
+      "type": "plant",
+      "label": "Original switched case",
+      "native_end_absolute_s": 0.05105872094252,
+      "start_absolute_s": 0.04400125,
+      "sample_end_absolute_s": 0.0492,
+      "native_time_origin_s": 0,
+      "raw_samples": 128319,
+      "hashes": {
+        "case.cir": "87d73520febd7ebf214c1da383f9eb40729e33a13e303053ceb03658ad6400b1",
+        "reference.lib": "7da3b6108b986c6e8f4c5aab4ee89bbee27f82888ea7293c5e145d48073a3369",
+        "case.log": "293c93977361d29900605e332ddfc95305104aaec7a59298fdaf1b927bac2f3a",
+        "event_uniform.dat": "245fbc486f0eab85ab02acf98a24b405b02613626b9428071fa9d5d8720a6fe7"
+      },
+      "solver": "timestep stop"
+    },
+    {
+      "key": "early_gate",
+      "type": "gate",
+      "label": "J2-driven detector reconstruction",
+      "native_time_origin_s": 0.0398,
+      "start_absolute_s": 0.04400125,
+      "sample_end_absolute_s": 0.049,
+      "raw_samples": 45477,
+      "hashes": {
+        "case.cir": "20062c4ef60cd3879cc362a2322596ddb2df2348e0811fbaf8ec0496123168aa",
+        "case.log": "e7de5b9e90634e20ecac395b19722535ff33486614d5c75d1e804c229a82f837",
+        "reference.lib": "7da3b6108b986c6e8f4c5aab4ee89bbee27f82888ea7293c5e145d48073a3369",
+        "states.dat": "1f7c79f365dd0a13f82abc4f127f8b6ff833f463a0f1a48db3896e4bf89be544"
+      }
+    },
+    {
+      "key": "new_gate",
+      "type": "gate",
+      "label": "Direct switched VGS",
+      "matched_overlap_sha256": "d54970a87b4f8b1ad032483b5443e3e4709da43086e0e734337c061cdd02e353",
+      "sensor": "v(fwovgate)-v(s0), at every accepted adaptive step",
+      "start_absolute_s": 0.049000000005,
+      "sample_end_absolute_s": 0.06400125000000001,
+      "raw_samples": 8899726,
+      "native_time_origin_s": 0.049,
+      "native_end_absolute_s": 0.06400125000000001,
+      "solver": "target reached",
+      "hashes": {
+        "case.cir": "3ab156ace88c9ea09e759064d73ceada8111ea46845c142d667c26630a92edc7",
+        "reference.lib": "3afa1bd3909f3a9753a5f925a4a552f01576f38f30a4fffcb458d2ee99562aa9",
+        "case.log": "a57292212e7bc7fd6015a849b8af99aa115af2cf268b045ccfde328eb5741305",
+        "core_native.npz": "925f38ee56e5ac5740ec82c060d03290ca2cc9e10ebc44424c903fc02261d942",
+        "native.raw": "ab41beff3dc0fd13a34d63c8c81a68da8b69c62f1476ddbfe95063491caa336a",
+        "conditions.json": "011ca67eb10b9e387a5b4d051fe24e65eae8b62eb21dfbb6c44c0e2634201fa0",
+        "native_receipt.json": "5ae99978628fb1d580ab2aa2619e82b29272bebc45a255536678ad8f22576d70",
+        "primary_overlap.json": "d54970a87b4f8b1ad032483b5443e3e4709da43086e0e734337c061cdd02e353"
+      }
+    },
+    {
+      "key": "new_plant",
+      "type": "plant",
+      "label": "Fresh switched continuation",
+      "start_absolute_s": 0.0492,
+      "sample_end_absolute_s": 0.06400125000000001,
+      "raw_samples": 8756189,
+      "native_time_origin_s": 0.049,
+      "native_end_absolute_s": 0.06400125000000001,
+      "solver": "target reached",
+      "hashes": {
+        "case.cir": "3ab156ace88c9ea09e759064d73ceada8111ea46845c142d667c26630a92edc7",
+        "reference.lib": "3afa1bd3909f3a9753a5f925a4a552f01576f38f30a4fffcb458d2ee99562aa9",
+        "case.log": "a57292212e7bc7fd6015a849b8af99aa115af2cf268b045ccfde328eb5741305",
+        "core_native.npz": "925f38ee56e5ac5740ec82c060d03290ca2cc9e10ebc44424c903fc02261d942",
+        "native.raw": "ab41beff3dc0fd13a34d63c8c81a68da8b69c62f1476ddbfe95063491caa336a",
+        "conditions.json": "011ca67eb10b9e387a5b4d051fe24e65eae8b62eb21dfbb6c44c0e2634201fa0",
+        "native_receipt.json": "5ae99978628fb1d580ab2aa2619e82b29272bebc45a255536678ad8f22576d70",
+        "primary_overlap.json": "d54970a87b4f8b1ad032483b5443e3e4709da43086e0e734337c061cdd02e353"
+      }
+    }
+  ],
+  "scoring_samples_sha256": "6349db8af26c00a2cd4db6cb743e2ce0bc5e5c34e39973d1093d344e5094930e"
+}

@@ -1,0 +1,8 @@
+{
+  "run_log_sha256": "81e2f632ff520dd4ff7f7a5e444d74ba0330726ce10ff8a5ca2c7f81fa6b228f",
+  "waveform_sha256": "42326d6c56309af45e1902b20250a853cca09e5b9c291a572ee49e3adef66d7c",
+  "initialization_sha256": {
+    ".spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "spice.rc": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3"
+  }
+}

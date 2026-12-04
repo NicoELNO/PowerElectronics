@@ -1,0 +1,66 @@
+{
+  "original_board_sha256": "c641c32b68671b1446e3316c70263a86347bd5ae49520cbb8919dafe9c309da5",
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "nominal_components": {
+    "RF4_ohm": 1000,
+    "RF5_ohm": 1000,
+    "RF7_ohm": 28700,
+    "CF1_F": 1.1e-08,
+    "CF2_F": 4.7e-10,
+    "CP2_F": 1e-07,
+    "VCOMMAND_series_to_AGND": [
+      {
+        "R_ohm": 715,
+        "C_F": 1.5e-05
+      },
+      {
+        "R_ohm": 475,
+        "C_F": 5.1e-08
+      }
+    ],
+    "secondary_OV_override": {
+      "limit_ohm": 47,
+      "propagation_s": 4.65e-07,
+      "MOS_on_ohm": 6,
+      "combined_rising_error_V": 0
+    },
+    "secondary_UV_override": {
+      "limit_ohm": 10,
+      "propagation_s": 4.65e-07,
+      "MOS_on_ohm": 10,
+      "combined_rising_error_V": 0,
+      "reference": "precision",
+      "reference_R_ohm": 100000,
+      "reference_C_F": 2.2e-06,
+      "insulation_ohm": 227000000.0,
+      "input_bias_A": 0
+    }
+  },
+  "actual_RP1_ohm": 37999.5,
+  "RF1_ohm": 38000.0,
+  "held_secondary_precision_servo_V": 2.627019067289146,
+  "line_V": 50,
+  "load_A": 5,
+  "room_optical_CTR": 0.9,
+  "pole_Hz": 16000,
+  "hardware_temperature_C": 27,
+  "start_biases": {
+    "command_V": 2.1652199590928,
+    "servo_V": 2.627016157075,
+    "LED_A": 0.000855060034869836,
+    "fbref_V": 2.49464613610224,
+    "cathode_V": 6.48425988546421,
+    "J2_DC_V": 12.000001095462,
+    "TL431_C18_V": -0.0095519972205428,
+    "TL431_C19_V": -0.0095519972205428,
+    "negative_integrator_input_V": 2.5,
+    "source_target_V": 2.16522
+  },
+  "seed_sha256": "67dd438e89425087c9f70b279bb029cf43c0e4a8b11e132fa1cae0b32013aa12",
+  "signed_decks": {
+    "plus": "4e89aa38e226b7a71359ee57c4bd79f9db16d8efc6105341e4a36ea7f5459186",
+    "minus": "9038e8e1ef3145a7116cbd984bab3e207dfd9917d2ff3eedc937c49c9fdded0c"
+  },
+  "injection": "3 mVpk per tone; return=-V(vcommand)/V(fradrive) using complex signed half-difference",
+  "loop_scope": "precision servo replaced with independently solved DC voltage; Racc_trim and divider retained"
+}

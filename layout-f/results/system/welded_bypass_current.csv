@@ -1,0 +1,10 @@
+line_V,source_rise_ns,cable_nH,LFIL_small_signal_or_derated_uH,connector_peak_A,filter_peak_A,bus_peak_V,connector_peak_V,RAW_peak_V,connector_fault_scope
+40,10,100,6.8,156.174,119.844,58.4445,56.8055,44.3045,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.
+40,10,100,5.44,157.024,128.767,56.7853,56.8108,43.7985,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.
+40,10,100,3.4,159.637,147.549,53.1989,56.8142,43.4386,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.
+50,10,100,6.8,195.238,149.656,73.0282,69.2365,55.196,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.
+50,10,100,5.44,196.3,160.753,70.947,69.2367,54.5684,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.
+50,10,100,3.4,199.566,184.12,66.436,69.2385,54.1815,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.
+60,10,100,6.8,234.301,179.432,87.6146,81.6563,66.0859,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.
+60,10,100,5.44,235.576,192.708,85.1097,81.6535,65.3366,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.
+60,10,100,3.4,239.495,220.68,79.6721,81.6516,64.9234,Constant-inductance sensitivity; actual saturated choke/source/fuse response unverified.

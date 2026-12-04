@@ -1,0 +1,27 @@
+﻿Ref,Manufacturer / order code,Verified selection or pin function,Manufacturer document
+LCON1,Wuerth 74436410150,"1.5 uH, 250 V working rating, manufacturer STEP model",https://www.we-online.com/components/products/datasheet/74436410150.pdf
+UCL1,Texas Instruments TLV1812DGKR,"VSSOP-8 DGK0008A. 1 OUTA, 2 INA-, 3 INA+, 4 V-, 5 INB+, 6 INB-, 7 OUTB, 8 V+. TI lands 1.40 x 0.45 mm, 4.40 mm row centers, 0.65 mm pitch.",https://www.ti.com/lit/ds/symlink/tlv1812.pdf
+UCL2,Analog Devices LT1634AIS8-2.5#PBF,"SO-8. 4 anode to J2_KN, 6 cathode. DNC 1/2/3/7, TEST5 open, NC8 open.",https://www.analog.com/media/en/technical-documentation/data-sheets/1634ff.pdf
+QCL1,onsemi BSS123LT1G,"SOT-23. 1 G, 2 S to SGND, 3 D toward 47 ohm RCL8.",https://www.onsemi.com/pdf/datasheet/bss123lt1-d.pdf
+QCL2,onsemi BSS84,"SOT-23. 1 G, 2 S to LED_A, 3 D via 10 ohm RCL15 to FB_K. 10 ohm at 25 C, 17 ohm at 125 C, VGS=-5 V and ID=-100 mA.",https://www.onsemi.com/pdf/datasheet/bss84-d.pdf
+CP2,KEMET C1206C104F3GACTU,"100 nF +/-1%, 25 V C0G, 1206. Original centroid (119,100.5) mm. Rotated 90 degrees to clear the existing PREC_2V5 copper.",https://search.kemet.com/component-documentation/download/specsheet/C1206C104F3GACTU
+RCL16,Vishay CRCW0805100KFKEA,"100 kilohm +/-1%, 0805, series input from PREC_2V5.",https://www.vishay.com/docs/20035/dcrcwe3.pdf
+CCL2,TDK C3216X7R1H225K160AB,"2.2 uF +/-10%, 50 V X7R, 1206, UV_REF_DELAY to SGND, catalogue IR minimum 227 megohm.",https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R1H225K160AB
+CCL2,TDK C3216X7R1H225K160AB,Typical capacitance is approximately unchanged at 2.5 V bias; the 50 V data are not an operating bias for this node.,https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c3216x7r1h225k160ab.pdf
+"UG1, UG2",Texas Instruments UCC27211ADRMR,DRM0008A 4.1 x 4.1 x 1.0 mm maximum envelope. The exposed contact goes to VSS / PGND_S.,https://www.ti.com/lit/ds/symlink/ucc27211a.pdf
+CCL2 / Ruvins hot sensitivity,TDK C3216X7R1H225K160AB,"TDK lists 227 MΩ catalogue IR. No part-specific 125 °C IR limit was located. 22.7 MΩ is a model sensitivity (10:1 lower), paired with +1.2 nA input leakage in the main startup deck; the 227 MΩ delayed/charged corner uses -1.2 nA. At 2.5 V these IRs imply 110 nA and 11.0 nA respectively; the 100 kΩ delay resistor converts this into approximately 11.0 mV and 1.10 mV at the comparator input.",https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c3216x7r1h225k160ab.pdf
+CF1,Murata GCM2195C1K113JA16D,"11 nF, 80 V C0G, 0805, +/-5%; combined one-sided positive bound at 100 K: +5.315%.",https://pim.murata.com/en-global/pim/details/?partNum=GCM2195C1K113JA16D
+CF3,KYOCERA AVX TAJA156K010RNJ,"15 uF, 10 V case A; 12.15 to 18.48 uF with initial and temperature limits. 7 V at 125 C. 3.2 ohm max ESR at 100 kHz, 1.5 uA max at 25 C, 12.5x leakage hot multiplier. See Compensation_parts.md for bias and sensitivity.",https://datasheets.kyocera-avx.com/TAJ.pdf
+CF4,Murata GCM31M5C1H513FA16L,"51 nF, 50 V C0G, 1206, +/-1%; combined upper bound at 100 K: +1.303%.",https://pim.murata.com/en-global/pim/details/?partNum=GCM31M5C1H513FA16L
+RF1,Vishay P0805C3802LNT,38.0 kΩ fixed. Same nominal part as RP1. Request quote for exact 38.0 kΩ value; do not substitute 38.3 kΩ.,https://www.vishay.com/docs/53017/p.pdf
+RF2,Vishay TNPW080510K0BEEA,"10 kΩ, 0805, 0.1%, 25 ppm/K; stays within ±1% divider allowance over Δ100 K.",https://www.vishay.com/docs/28758/tnpw_e3.pdf
+RF4,Vishay TNPW08051K00BEEA,"1 kΩ, 0805, 0.1%, 25 ppm/K. Same order code as RC2.",https://www.vishay.com/docs/28758/tnpw_e3.pdf
+CF2,KEMET C0805C471F5GACTU,"470 pF, 0805, C0G, 50 V, ±1%, ±30 ppm/K; ≤1.303% tolerance plus TCR at Δ100 K.",https://search.kemet.com/component-documentation/download/specsheet/C0805C471F5GACTU
+RF7,Panasonic ERA6AEB2872V,"28.7 kΩ, 0805, 0.1%, 25 ppm/K.",https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA6AEB2872V
+RF5,Vishay TNPW08051K00BEEA,"1 kΩ, 0805, 0.1%, 25 ppm/K. Same order code as RC2.",https://www.vishay.com/docs/28758/tnpw_e3.pdf
+RP1,Vishay P0805C3802LNT,"38.0 kΩ nominal, 0.01%, ±5 ppm/K from −55 to +155 °C. Select once at 50 V and 5 A, then freeze for all input lines. Custom precision value; written quote required to establish availability.",https://www.vishay.com/docs/53017/p.pdf
+RP2,Vishay P0805C1002LNT,"10.0 kΩ, 0.01%, ±5 ppm/K from −55 to +155 °C; match RP1 grade. Confirm supplier order and packaging.",https://www.vishay.com/docs/53017/p.pdf
+RF8,Panasonic ERA3AEB7150V,"715 Ω, 0603, 0.1%, 25 ppm/K.",https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA3AEB7150V
+RF9,Panasonic ERA3AEB4750V,"475 Ω, 0603, 0.1%, 25 ppm/K.",https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA3AEB4750V
+CC14,WIMA MKS2B041501E00JSSD,"Primary soft start, 1.5 uF, +/-5%, 50 V. Body 7.2 x 4.5 x 9.5 mm, 5 mm pitch. Same two 0.75 mm plated holes as FW7.",https://www.wima.de/wp-content/uploads/media/WIMA_Main_Catalogue_2026.pdf
+CC14,WIMA MKS2B041501E00JSSD,"WIMA lists +/-5% PET temperature characteristic as a general guide, with negligible voltage coefficient and aging. Looser 1.2-1.8 uF envelope can be directly tested.",https://www.wima.de/en/service/knowledge-base/dielectric/

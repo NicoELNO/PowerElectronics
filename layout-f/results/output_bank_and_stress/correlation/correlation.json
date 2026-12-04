@@ -1,0 +1,16 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "reference_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "native_cases": 35,
+  "executable_and_model_matches": 35,
+  "observations": 166,
+  "maximum_absolute_difference_per_unit": {
+    "A": 0.0,
+    "V": 0.0,
+    "V/ns": 0.0,
+    "mohm": 0.0,
+    "nH": 0.0
+  },
+  "complete": true,
+  "scope": "Warm operating fixtures only. Startup qualification uses the separately changed CC14. Executable equivalence removes the SPICE title, empty and full comment lines only, and hashes every referenced model plus both local initialization files when present. New physical results are parsed from the revised board run."
+}

@@ -1,0 +1,11 @@
+{
+  "source_PCB": "be2a5f1cc2c45de0c1f10b4ce95a5a583060db8d5945c1b02184c35a0d61c433",
+  "source_deck_sha256": "a609676daa1855974fd62d53b7d5e1e0d78ae4eaafc5511e82d775c6f0ecd83b",
+  "original_log_sha256": "04c1c4dabb186341d115c08e2869d5ee27ecb38e0f3abbfb99030f6087b30ac0",
+  "measured_deck_sha256": "c1ac1e6e859954324395ca92e7939b8278b0a8a69c0be4c0709d2664a489dcd0",
+  "ngspice_sha256": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+  "includes": {
+    "TL431_compliance.lib": "d9031eb12ca21c96e4bfcf49361e33feb59ba15549b56b4647a9f732ff92feaf",
+    "UCC27211_combined.lib": "7fd092cafd04eebb4a3e6a8646f68cac63fc917698d9f76f4f93fb734c3547e7"
+  }
+}

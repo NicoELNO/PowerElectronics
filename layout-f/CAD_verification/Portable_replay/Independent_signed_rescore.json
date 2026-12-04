@@ -1,0 +1,17 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "measured_source_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "archive_SHA256": "832a7174d8ab6bffbd3618a5e1577573d96ff0925f2342640b09b49a6313a88b",
+  "native_waveforms_sha256": "ea373011282dc38b34f4139c403cff132f575f847370add8e44ed339cffd9656",
+  "archived_waveforms_match": true,
+  "fresh_replay_agrees_with_published": true,
+  "command": "python reproduce.py --groups score-injection",
+  "metrics": {
+    "crossover_Hz": 937.5659704678917,
+    "phase_margin_deg": 70.79879748842804,
+    "J2_DC_plus": 12.000008531880608,
+    "J2_DC_minus": 12.000005917390064,
+    "sampled_fast_crossover_Hz": 955.0898830067497,
+    "sampled_fast_PM_deg": 71.08944498180865
+  }
+}

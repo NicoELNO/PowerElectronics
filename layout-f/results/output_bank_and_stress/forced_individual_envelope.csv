@@ -1,0 +1,5 @@
+board_sha256,J1_V,reference,peak_die_V,die_max_fixture,peak_terminal_V,terminal_max_fixture,rating_V,margin_V
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,60,Q1,68.1694254,fitted_SS14/A_125_2_2_2_mirror,66.6997343,fitted_SS14/A_125_2_2_2_mirror,200,131.8305746
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,60,Q2,71.070693,recovery/A_25_4_2_2,69.6041663,recovery/A_25_4_2_2,200,128.929307
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,60,Q3,68.9401288,recovery/B_125_4_1_2_mirror,67.5473683,recovery/B_125_4_1_2_mirror,200,131.0598712
+ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,60,Q4,70.5187663,fitted_SS14/B_125_4_2_2_allhot,69.1959666,fitted_SS14/B_125_4_2_2_allhot,200,129.48123370000002

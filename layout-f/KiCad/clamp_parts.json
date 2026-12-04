@@ -1,0 +1,283 @@
+{
+  "sheetuuid": "f1236e43-b649-5849-ba9c-1c1a4747dbf6",
+  "parts": {
+    "RCL1": {
+      "value": "47k",
+      "mpn": "CRCW060347K0FKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "VOUT",
+        "CL_REF"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, shunt reference bias.",
+      "uuid": "7a73b50f-e3a2-5369-84d1-07857c2084b1"
+    },
+    "RCL2": {
+      "value": "38.3k",
+      "mpn": "RG1608N-3832-W-T1",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "J2_KP",
+        "CL_SER"
+      ],
+      "symbol": "Device:R",
+      "note": "0.05%, 10 ppm/K, upper Kelvin divider.",
+      "uuid": "9729deeb-b552-52ac-8b82-3fe05e08e0cd"
+    },
+    "RCL3": {
+      "value": "332",
+      "mpn": "RT0603BRD07332RL",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_SER",
+        "CL_SENSE"
+      ],
+      "symbol": "Device:R",
+      "note": "0.1%, 25 ppm/K, upper divider fine setting.",
+      "uuid": "6e163b55-42b9-554f-9221-9715647c7686"
+    },
+    "RCL4": {
+      "value": "10k",
+      "mpn": "RG1608N-103-W-T1",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_SENSE",
+        "J2_KN"
+      ],
+      "symbol": "Device:R",
+      "note": "0.05%, 10 ppm/K, lower Kelvin divider.",
+      "uuid": "3ff07855-57fb-5ee7-bc07-23bccd68f9a3"
+    },
+    "RCL5": {
+      "value": "9.09M",
+      "mpn": "CRCW06039M09FKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_OUT",
+        "CL_SENSE"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, positive comparator hysteresis.",
+      "uuid": "78f0d833-3da7-5279-ac75-5ac6c13d1ecd"
+    },
+    "RCL6": {
+      "value": "1k",
+      "mpn": "CRCW06031K00FKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_OUT",
+        "CL_GATE"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, local MOSFET gate resistor.",
+      "uuid": "9892c730-baca-5c25-a502-2797b5dd2f8a"
+    },
+    "RCL7": {
+      "value": "100k",
+      "mpn": "CRCW0603100KFKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_GATE",
+        "SGND"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, gate pulldown.",
+      "uuid": "00889bd4-6329-5768-90e9-50e4e89bf766"
+    },
+    "RCL8": {
+      "value": "47",
+      "mpn": "CRCW060347R0FKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "FB_K",
+        "CL_DRAIN"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, 0.1 W, auxiliary LED-current sink limiter.",
+      "uuid": "f387849b-1d34-5c36-b833-d98450deccf2"
+    },
+    "CCL1": {
+      "value": "100n",
+      "mpn": "GRM188R71H104KA93D",
+      "fpid": "Capacitor_SMD:C_0603_1608Metric",
+      "nets": [
+        "VOUT",
+        "SGND"
+      ],
+      "symbol": "Device:C",
+      "note": "100 nF, 50 V, X7R, comparator supply decoupling.",
+      "uuid": "171fc7bc-1780-5748-a96b-c3e6bbac0df8"
+    },
+    "UCL1": {
+      "value": "TLV1812",
+      "mpn": "TLV1812DGKR",
+      "fpid": "Group15_Layout:TI_DGK0008A",
+      "nets": [
+        "CL_OUT",
+        "CL_REF",
+        "CL_SENSE",
+        "SGND",
+        "CL_USENSE",
+        "UV_REF_DELAY",
+        "CL_UOUT",
+        "VOUT"
+      ],
+      "symbol": "Group15_Clamp:TLV1812",
+      "note": "Dual push-pull comparator TI DGK. A drives OV LED sink, B drives low-active UV LED shunt.",
+      "uuid": "7212f08c-7084-5902-8f16-7c109a5fa9a2"
+    },
+    "QCL2": {
+      "value": "BSS84",
+      "mpn": "BSS84",
+      "fpid": "Package_TO_SOT_SMD:SOT-23",
+      "nets": [
+        "CL_UGATE",
+        "LED_A",
+        "CL_UDRAIN"
+      ],
+      "symbol": "Group15_Clamp:BSS84",
+      "note": "onsemi BSS84/D PMOS. Source LED_A, drain via RCL15 to FB_K, 17 ohm maximum at -5 V and 125 C.",
+      "uuid": "c167dd18-b68f-52c9-8ea4-0dce9cc1635d"
+    },
+    "RCL9": {
+      "value": "37.4k",
+      "mpn": "RG1608N-3742-W-T1",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "J2_KP",
+        "CL_USER"
+      ],
+      "symbol": "Device:R",
+      "note": "0.05%, 10 ppm/K, upper UV Kelvin divider.",
+      "uuid": "88857247-5831-5939-a1a3-f81cb9e5774c"
+    },
+    "RCL10": {
+      "value": "226",
+      "mpn": "RT0603BRD07226RL",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_USER",
+        "CL_USENSE"
+      ],
+      "symbol": "Device:R",
+      "note": "0.1%, 25 ppm/K upper divider fine setting.",
+      "uuid": "f0567171-736f-5b0c-b68b-369a91ca223f"
+    },
+    "RCL11": {
+      "value": "10k",
+      "mpn": "RG1608N-103-W-T1",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_USENSE",
+        "J2_KN"
+      ],
+      "symbol": "Device:R",
+      "note": "0.05%, 10 ppm/K lower UV Kelvin divider.",
+      "uuid": "a3c5a935-753d-5c66-b5d4-fd56ac798b76"
+    },
+    "RCL12": {
+      "value": "7.50M",
+      "mpn": "CRCW06037M50FKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_UOUT",
+        "CL_USENSE"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, positive UV hysteresis.",
+      "uuid": "c6968562-7f4c-5593-a143-b34472829d64"
+    },
+    "RCL13": {
+      "value": "1k",
+      "mpn": "CRCW06031K00FKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_UOUT",
+        "CL_UGATE"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, local PMOS gate resistor.",
+      "uuid": "72dbf57d-edf4-545b-8cab-4bf8889a4ed3"
+    },
+    "RCL14": {
+      "value": "100k",
+      "mpn": "CRCW0603100KFKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "CL_UGATE",
+        "LED_A"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, gate-to-source pullup.",
+      "uuid": "bf93feff-be6a-5f35-ad8a-b961c7988961"
+    },
+    "RCL15": {
+      "value": "10",
+      "mpn": "CRCW060310R0FKEA",
+      "fpid": "Resistor_SMD:R_0603_1608Metric",
+      "nets": [
+        "FB_K",
+        "CL_UDRAIN"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, limit current diverted around UF2 during undervoltage.",
+      "uuid": "94ab2866-dc32-516a-b7e2-ec11dfb62bfc"
+    },
+    "UCL2": {
+      "value": "LT1634A-2.5",
+      "mpn": "LT1634AIS8-2.5#PBF",
+      "fpid": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "nets": [
+        null,
+        null,
+        null,
+        "J2_KN",
+        null,
+        "CL_REF",
+        null,
+        null
+      ],
+      "symbol": "Group15_Clamp:LT1634A25",
+      "note": "Independent 2.5 V shunt. Pins 4 anode, 6 cathode. TEST unconnected. DNC pads isolated.",
+      "uuid": "5f210435-a909-56bd-8f4e-1b9cd9c02495"
+    },
+    "QCL1": {
+      "value": "BSS123",
+      "mpn": "BSS123LT1G",
+      "fpid": "Package_TO_SOT_SMD:SOT-23",
+      "nets": [
+        "CL_GATE",
+        "SGND",
+        "CL_DRAIN"
+      ],
+      "symbol": "Group15_Clamp:BSS123",
+      "note": "100 V n-channel MOSFET, pin 1 gate, 2 source, 3 drain.",
+      "uuid": "967e712d-0613-5a3f-a01c-58e234cc708b"
+    },
+    "RCL16": {
+      "value": "100k",
+      "mpn": "CRCW0805100KFKEA",
+      "fpid": "Resistor_SMD:R_0805_2012Metric",
+      "nets": [
+        "PREC_2V5",
+        "UV_REF_DELAY"
+      ],
+      "symbol": "Device:R",
+      "note": "1%, 100 ppm/K. UV ramp filter series input.",
+      "uuid": "a578eabf-d54a-5795-a854-cb408a4cee74"
+    },
+    "CCL2": {
+      "value": "2.2u",
+      "mpn": "C3216X7R1H225K160AB",
+      "fpid": "Capacitor_SMD:C_1206_3216Metric",
+      "nets": [
+        "UV_REF_DELAY",
+        "SGND"
+      ],
+      "symbol": "Device:C",
+      "note": "TDK X7R 2.2 uF, 10%, 50 V. UV delay nominal 220 ms.",
+      "uuid": "6b6b1eb3-0cb5-5770-aed2-ad2c4ed9f207"
+    }
+  }
+}

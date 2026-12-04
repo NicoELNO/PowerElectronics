@@ -1,0 +1,8 @@
+{
+  "pcb_sha256": {
+    "Layout_E": "be2a5f1cc2c45de0c1f10b4ce95a5a583060db8d5945c1b02184c35a0d61c433",
+    "first_routed_F": "ef282e032aa6e14fbbd7aca6dd7944d1e06dfdd8c1582ab3d740d733029a33c5"
+  },
+  "first_F_original_archive_sha256": "42cd8c2c7e51c1acae9965c44f4c7011b512eb0597ff7af640167ed1d762b8fe",
+  "first_F_evidence": "Decision_and_comparison.csv in the unchanged first-F ZIP records 33.75 dBuV at 200 kHz, +3.89 dB near 1.836 MHz and 15.46 ns at 40 V. The separate Layout_E references reproduce the original 20.58 ns timing figure."
+}

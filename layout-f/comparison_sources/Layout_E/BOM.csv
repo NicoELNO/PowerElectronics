@@ -1,0 +1,253 @@
+﻿Reference,Quantity,Value or description,Manufacturer part number / drawing,Footprint / mounting,Population,Rating and notes
+J1,1,40-60 V INPUT,Phoenix Contact 1715721,Group15_Layout:Compact_J1,Fitted,Pin numbering retained from original board
+J2,1,12 V / 5 A OUTPUT,Phoenix Contact 1715721,Group15_Layout:Compact_J2,Fitted,
+C1,1,100u / 100V,EEUFR2A101,Group15_Layout:Compact_C1,Fitted,"Panasonic FR-A 100 uF/100 V, diameter10 x20 mm, pitch5 mm, ripple1.5 Arms/100 kHz. Preserves electrical value."
+C5,1,1u,C3216X7R2A105K160AA,Group15_Layout:C5_C_1206_3216Metric,Fitted,"TDK 1 uF, 100 V, X7R, 10%, 1206. Combined switching tests include 0.20 uF effective capacitance per part; confirm capacitance under DC bias and ripple heating on hardware."
+C6,1,1u,C3216X7R2A105K160AA,Group15_Layout:C6_C_1206_3216Metric,Fitted,"TDK 1 uF, 100 V, X7R, 10%, 1206. Combined switching tests include 0.20 uF effective capacitance per part; confirm capacitance under DC bias and ripple heating on hardware."
+Q1,1,STF40NF20,STF40NF20,Group15_Control:ST_TO220FP_3_P2.54_Drill1.4,Fitted,"Insulated TO-220FP. Pin 1 gate, 2 drain, 3 physical source. Mount to HS2."
+Q2,1,STF40NF20,STF40NF20,Group15_Control:ST_TO220FP_3_P2.54_Drill1.4,Fitted,"Insulated TO-220FP. Pin 1 gate, 2 drain, 3 physical source. Mount to HS2."
+Q3,1,STF40NF20,STF40NF20,Group15_Control:ST_TO220FP_3_P2.54_Drill1.4,Fitted,"Insulated TO-220FP. Pin 1 gate, 2 drain, 3 physical source. Mount to HS2."
+Q4,1,STF40NF20,STF40NF20,Group15_Control:ST_TO220FP_3_P2.54_Drill1.4,Fitted,"Insulated TO-220FP. Pin 1 gate, 2 drain, 3 physical source. Mount to HS2."
+T1,1,ETD34 / 14:5:5,G15-T1-ETD34-1455,Group15_Revision:ETD34_B66362B1014,Fitted,"519.4 uH nominal. TDK B66362B1014T001, two B66361G0000X197 and two B66362A2000X000. Primary centre lead is isolated."
+D1,1,STPS10M120SF,STPS10M120SF,Group15_Layout:D1_ST_PSMC_TO277A,Fitted,Both anode terminals connected; large cathode pad has stitched copper spreader
+D2,1,STPS10M120SF,STPS10M120SF,Group15_Layout:D2_ST_PSMC_TO277A,Fitted,Both anode terminals connected; large cathode pad has stitched copper spreader
+L1,1,12uH / ETD29,G15-L1-ETD29-6T,Group15_Magnetics:ETD29_Choke_B66359B,Fitted,"Custom N97 ETD29 output choke; six turns, two 1.00 mm wires in hand, two three-turn banks. Centre-post gap adjusted to AL=333nH/turn2. Nominal gap 0.25 mm is a machining start only."
+C3,1,150u / 25V,25SVPG150M,Group15_Control:Panasonic_OSCON_C10_6.3x9.9,Fitted,Panasonic SVPG C10; ESR 13 milliohm at 100 kHz; 4.2 Arms at 105 C/100 kHz
+C4,1,100n,Specification item,Group15_Layout:C4_C_1206_3216Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RC13,1,0.100,WSL2512R1000FEA,Group15_Layout:RC13_Vishay_WSL2512_0R1,Fitted,"0.100 ohm, 1%. High = PGND_S. Kelvin voltage through RK1 and RK2. 1%"
+UC1,1,UC3825ADW,UC3825ADW,Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm,Fitted,"A variant, DW SOIC-16; oscillator 200 kHz, bridge 100 kHz"
+UC2,1,OPA2365AID,OPA2365AID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Fitted,A: shunt amplifier gain 3; B: unity-gain oscillator buffer
+RC1,1,100,Specification item,Group15_Layout:RC1_R_0805_2012Metric,Fitted,
+RC2,1,1.00k,TNPW08051K00BEEA,Group15_Layout:RC2_R_0805_2012Metric,Fitted,0.1%
+RC3,1,2.00k,TNPW08052K00BEEA,Group15_Layout:RC3_R_0805_2012Metric,Fitted,0.1% gain / ramp summing resistor. 0.1%
+RC4,1,6.19k,CRCW08056K19FKEA,Group15_Layout:RC4_R_0805_2012Metric,Fitted,Series with RC5 5k trim. Start at 8.48k total.
+RC6,1,2.00k,Specification item,Group15_Layout:RC6_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RC7,1,100,TNPW0805100RBEEA,Group15_Layout:RC7_R_0805_2012Metric,Fitted,0.1% gain / ramp summing resistor. 0.1%
+RC8,1,510,TNPW0805510RBEEA,Group15_Layout:RC8_R_0805_2012Metric,Fitted,0.1% gain / ramp summing resistor. 0.1%
+RC9,1,100,Specification item,Group15_Layout:RC9_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RC10,1,4.99k,Specification item,Group15_Layout:RC10_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RC11,1,10,Specification item,Group15_Layout:RC11_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RC12,1,10k,Specification item,Group15_Layout:RC12_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RC5,1,5k TRIM,3224W-1-502E,Group15_Revision:RC5_Bourns_3224W,Fitted,Wiper tied to lower end; set total RT approximately 15k and measure 200 kHz
+CC1,1,820p,C0805C821J5GACTU,Group15_Layout:CC1_C_0805_2012Metric,Fitted,"C0G, 5%. Pairs with RC1 = 100 ohm."
+CC2,1,100n,Specification item,Group15_Layout:CC2_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC3,1,1u,Specification item,Group15_Layout:CC3_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC4,1,910p,C0805C911J5GACTU,Group15_Layout:CC4_C_0805_2012Metric,Fitted,Starting C0G timing population. Select total CT 820 to 1100 pF.
+CC5,1,DNP / CT select,,Group15_Layout:CC5_C_0805_2012Metric,DNP,"Parallel CT selection footprint, initially empty. Set the total capacitance with CC4."
+CC6,1,120p,Specification item,Group15_Layout:CC6_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC7,1,220p,Specification item,Group15_Layout:CC7_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC8,1,100n,Specification item,Group15_Layout:CC8_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC9,1,1u,Specification item,Group15_Layout:CC9_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC10,1,100n,Specification item,Group15_Layout:CC10_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC11,1,10u,Specification item,Group15_Layout:CC11_C_1206_3216Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC12,1,100n,Specification item,Group15_Layout:CC12_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC13,1,1u,Specification item,Group15_Layout:CC13_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CC14,1,2.2u / 50V,MKS2B042201F00KSSD,Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm,Fitted,"WIMA polyester film, +/-10%, 5 mm pitch. Measure effective capacitance over installed conditions."
+UG1,1,UCC27211ADRMR,UCC27211ADRMR,Group15_Layout:Compact_UG1,Fitted,DRM VSON8; EP9 tied to VSS/PGND_S. Internal bootstrap diode.
+CG1,1,470n,C3216X7R2A474K160AA,Group15_Layout:CG1_C_1206_3216Metric,Fitted,"TDK 470 nF, 100 V, X7R, 10%, 1206. Voltage rating raised for DC-bias margin; bootstrap tests use 330 nF effective capacitance."
+CG3,1,100n,Specification item,Group15_Layout:CG3_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CG4,1,4.7u,Specification item,Group15_Layout:CG4_C_1206_3216Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RG13,1,33,Specification item,Group15_Layout:RG13_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RG14,1,33,Specification item,Group15_Layout:RG14_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RG17,1,3.3k,CRCW25123K30FKEG,Group15_Layout:RG17_R_2512_6332Metric,Fitted,"Vishay 3.30 kohm, 1%, 2512, 1 W at 70 C, 500 V maximum operating voltage subject to power limit. Check mounted film temperature and derating."
+UG2,1,UCC27211ADRMR,UCC27211ADRMR,Group15_Layout:Compact_UG2,Fitted,DRM VSON8; EP9 tied to VSS/PGND_S. Internal bootstrap diode.
+CG2,1,470n,C3216X7R2A474K160AA,Group15_Layout:CG2_C_1206_3216Metric,Fitted,"TDK 470 nF, 100 V, X7R, 10%, 1206. Voltage rating raised for DC-bias margin; bootstrap tests use 330 nF effective capacitance."
+CG5,1,100n,Specification item,Group15_Layout:CG5_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CG6,1,4.7u,Specification item,Group15_Layout:CG6_C_1206_3216Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RG15,1,33,Specification item,Group15_Layout:RG15_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RG16,1,33,Specification item,Group15_Layout:RG16_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RG18,1,3.3k,CRCW25123K30FKEG,Group15_Layout:RG18_R_2512_6332Metric,Fitted,"Vishay 3.30 kohm, 1%, 2512, 1 W at 70 C, 500 V maximum operating voltage subject to power limit. Check mounted film temperature and derating."
+RG1,1,68,CRCW120668R0FKEA,Group15_Layout:RG1_R_1206_3216Metric,Fitted,Turn-on path. Retain 6.8 ohm diode-assisted pull-down path.
+RG2,1,6.8,CRCW12066R80FKEAHP,Group15_Layout:RG2_R_1206_3216Metric,Fitted,"1%, pulse proof, 1206 high power."
+RG3,1,10k,Specification item,Group15_Layout:RG3_R_0805_2012Metric,Fitted,
+DG1,1,SS14,SS14-E3/61T,Group15_Layout:DG1_D_SMA,Fitted,Cathode towards driver: fast turn-off path
+RG4,1,68,CRCW120668R0FKEA,Group15_Layout:RG4_R_1206_3216Metric,Fitted,Turn-on path. Retain 6.8 ohm diode-assisted pull-down path.
+RG5,1,6.8,CRCW12066R80FKEAHP,Group15_Layout:RG5_R_1206_3216Metric,Fitted,"1%, pulse proof, 1206 high power."
+RG6,1,10k,Specification item,Group15_Layout:RG6_R_0805_2012Metric,Fitted,
+DG2,1,SS14,SS14-E3/61T,Group15_Layout:Compact_DG2,Fitted,Cathode towards driver: fast turn-off path
+RG7,1,68,CRCW120668R0FKEA,Group15_Layout:RG7_R_1206_3216Metric,Fitted,Turn-on path. Retain 6.8 ohm diode-assisted pull-down path.
+RG8,1,6.8,CRCW12066R80FKEAHP,Group15_Layout:RG8_R_1206_3216Metric,Fitted,"1%, pulse proof, 1206 high power."
+RG9,1,10k,Specification item,Group15_Layout:RG9_R_0805_2012Metric,Fitted,
+DG3,1,SS14,SS14-E3/61T,Group15_Layout:DG3_D_SMA,Fitted,Cathode towards driver: fast turn-off path
+RG10,1,68,CRCW120668R0FKEA,Group15_Layout:RG10_R_1206_3216Metric,Fitted,Turn-on path. Retain 6.8 ohm diode-assisted pull-down path.
+RG11,1,6.8,CRCW12066R80FKEAHP,Group15_Layout:RG11_R_1206_3216Metric,Fitted,"1%, pulse proof, 1206 high power."
+RG12,1,10k,Specification item,Group15_Layout:RG12_R_0805_2012Metric,Fitted,
+DG4,1,SS14,SS14-E3/61T,Group15_Layout:DG4_D_SMA,Fitted,Cathode towards driver: fast turn-off path
+J7,1,13 V AUXILIARY,B2B-XH-A(LF)(SN),Group15_Layout:J7_JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,Fitted,"External 13 V +/-5%, >=0.2 A; return below shunt. Never connect to VIN."
+UA1,1,TLV76050DBZR,TLV76050DBZR,Group15_Layout:Compact_UA1,Fitted,
+UA2,1,TPS3808G01DBVR,TPS3808G01DBVR,Package_TO_SOT_SMD:SOT-23-6,Fitted,"CT pin4 intentionally open, default 12-28 ms reset delay"
+UA3,1,SN74LVC1G17DBVR,SN74LVC1G17DBVR,Package_TO_SOT_SMD:SOT-23-5,Fitted,
+QA1,1,MMBT3906LT1G,MMBT3906LT1G,Group15_Layout:Compact_QA1,Fitted,SMD 3906 implementation: B1 E2 C3; same function as handoff 2N3906
+QA2,1,MMBT3904LT1G,MMBT3904LT1G,Group15_Layout:Compact_QA2,Fitted,SMD 3904 implementation: B1 E2 C3; same function as handoff 2N3904
+RA1,1,10k,Specification item,Group15_Layout:RA1_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RA2,1,10k,Specification item,Group15_Layout:RA2_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RA3,1,100k,Specification item,Group15_Layout:RA3_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RA4,1,10k,Specification item,Group15_Layout:RA4_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RA5,1,10k,Specification item,Group15_Layout:RA5_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RA6,1,270k,Specification item,Group15_Layout:RA6_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RA7,1,10.0k,Specification item,Group15_Layout:RA7_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RA8,1,10k,Specification item,Group15_Layout:RA8_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RA9,1,680,CRCW1206680RFKEA,Resistor_SMD:R_1206_3216Metric,Fitted,"680 ohm, 0.25 W. PRE_LOW diode-OR pulldown."
+RA10,1,680,CRCW1206680RFKEA,Resistor_SMD:R_1206_3216Metric,Fitted,"680 ohm, 0.25 W. PRE_LOW diode-OR pulldown."
+CA1,1,1u,Specification item,Group15_Layout:CA1_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CA2,1,1u,Specification item,Group15_Layout:CA2_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CA3,1,100n,Specification item,Group15_Layout:CA3_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CA4,1,220p,Specification item,Group15_Layout:CA4_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CA5,1,100n,Specification item,Group15_Layout:CA5_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CA6,1,100n,Specification item,Group15_Layout:CA6_C_0805_2012Metric,Fitted,"Added local TPS3808 VDD bypass per datasheet Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+DA1,1,BAT54LT1G,BAT54LT1G,Group15_Layout:DA1_SOT-23,Fitted,"A1 K3, pin2 NC; diode OR must be retained"
+DA2,1,BAT54LT1G,BAT54LT1G,Package_TO_SOT_SMD:SOT-23,Fitted,"A1 K3, pin2 NC; diode OR must be retained"
+DA3,1,BAT54LT1G,BAT54LT1G,Group15_Layout:Compact_DA3,Fitted,"A1 K3, pin2 NC; diode OR must be retained"
+DA4,1,BAT54LT1G,BAT54LT1G,Group15_Layout:Compact_DA4,Fitted,"A1 K3, pin2 NC; diode OR must be retained"
+UF1,1,TL431BIDBZR,TL431BIDBZR,Package_TO_SOT_SMD:SOT-23,Fitted,"TI DBZ top view. 1 cathode, 2 reference, 3 anode."
+UF2,1,4N35-X006,4N35-X006,Group15_Control:4N35_X006_W10.16,Fitted,Vishay option6 wide through-hole leads. Pin6 base intentionally open; verify CTR at actual bias.
+RF1,1,38 kΩ nominal,"38 kΩ nominal, 1%, 0805 thin/thick film",Group15_Layout:RF1_R_0805_2012Metric,Fitted,Fixed nominal upper leg of the fast TL431 divider. Prototype selection moves to RP1.
+RF2,1,10k,Specification item,Group15_Layout:RF2_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RF3,1,270,ERJP06F2700V,Group15_Layout:RF3_R_0805_2012Metric,Fitted,"0.5 W, 1%"
+RF4,1,1k,Specification item,Group15_Layout:RF4_R_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+CF1,1,8.2n,C0805C822J5GACTU,Group15_Layout:CF1_C_0805_2012Metric,Fitted,"5%, 50 V, C0G"
+CF2,1,470p,Specification item,Group15_Layout:CF2_C_0805_2012Metric,Fitted,"Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+TP1,1,AUX13,PCB test land,Group15_Layout:TP1_TestPoint_Pad_D1.0mm,PCB land,
+TP2,1,+5V,PCB test land,Group15_Layout:TP2_TestPoint_Pad_D1.0mm,PCB land,
+TP3,1,REF5V1,PCB test land,Group15_Layout:TP3_TestPoint_Pad_D1.0mm,PCB land,
+TP4,1,AGND,PCB test land,Group15_Layout:TP4_TestPoint_Pad_D1.0mm,PCB land,
+TP5,1,SGND,PCB test land,Group15_Layout:TP5_TestPoint_Pad_D1.0mm,PCB land,
+TP6,1,PGND_S,PCB test land,Group15_Layout:TP6_TestPoint_Pad_D1.0mm,PCB land,PGND_S is SENSE_POS (shunt high terminal)
+TP7,1,VAMP,PCB test land,Group15_Layout:TP7_TestPoint_Pad_D1.0mm,PCB land,
+TP8,1,RAMP_SUM,PCB test land,Group15_Layout:TP8_TestPoint_Pad_D1.0mm,PCB land,
+TP9,1,V_COMMAND,PCB test land,Group15_Layout:TP9_TestPoint_Pad_D1.0mm,PCB land,
+TP10,1,SS,PCB test land,Group15_Layout:TP10_TestPoint_Pad_D1.0mm,PCB land,
+TP11,1,PWM_A,PCB test land,Group15_Layout:TP11_TestPoint_Pad_D1.0mm,PCB land,
+TP12,1,PWM_B,PCB test land,Group15_Layout:TP12_TestPoint_Pad_D1.0mm,PCB land,
+TP13,1,GATE_Q1,PCB test land,Group15_Layout:TP13_TestPoint_Pad_D1.0mm,PCB land,
+TP14,1,GATE_Q2,PCB test land,Group15_Layout:TP14_TestPoint_Pad_D1.0mm,PCB land,
+TP15,1,GATE_Q3,PCB test land,Group15_Layout:TP15_TestPoint_Pad_D1.0mm,PCB land,
+TP16,1,GATE_Q4,PCB test land,Group15_Layout:TP16_TestPoint_Pad_D1.0mm,PCB land,
+TP17,1,NODE_A,PCB test land,Group15_Layout:TP17_TestPoint_Pad_D1.0mm,PCB land,
+TP18,1,NODE_B,PCB test land,Group15_Layout:TP18_TestPoint_Pad_D1.0mm,PCB land,
+RF7,1,82k,RC0805FR-0782KL,Group15_Compact:Feedback_R0805,Fitted,"1%, series compensation"
+RF5,1,1k,Specification item,Group15_Compact:Feedback_R0805,Fitted,"Feedback bias/compensation revision, 18 November 2026 Retained baseline passive. Purchase to nominal value, package and listed design tolerance."
+RF6,1,68,RC0805FR-0768RL,Group15_Compact:Feedback_R0805,Fitted,"1%, LED shunt"
+C7,1,560u / 20V,20SVPF560M,Group15_Compact:Output_Cap_F12,Fitted,Output bulk bank for full-load-removal transient; four 560 uF parts plus retained 150 uF C3 = 2390 uF nominal.
+C8,1,560u / 20V,20SVPF560M,Group15_Compact:Output_Cap_F12,Fitted,Output bulk bank for full-load-removal transient; four 560 uF parts plus retained 150 uF C3 = 2390 uF nominal.
+C9,1,560u / 20V,20SVPF560M,Group15_Compact:Output_Cap_F12,Fitted,Output bulk bank for full-load-removal transient; four 560 uF parts plus retained 150 uF C3 = 2390 uF nominal.
+C10,1,560u / 20V,20SVPF560M,Group15_Compact:Output_Cap_F12,Fitted,Output bulk bank for full-load-removal transient; four 560 uF parts plus retained 150 uF C3 = 2390 uF nominal.
+RSN1,1,22 / 1W,CRCW251222R0FKEGHP,Resistor_SMD:R_2512_6332Metric,Fitted,"Pulse proof 2512, >=1 W."
+CSN1,1,680p / 100V,C0805C681J1GACTU,Capacitor_SMD:C_0805_2012Metric,Fitted,"5%, C0G, 100 V."
+UTRIP1,1,TLV3201,TLV3201AIDBVR,Package_TO_SOT_SMD:SOT-23-5,Fitted,
+JTR1,1,RUN link,M20-9990245 + M7566-05,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Fitted,Remove shunt to inject at pin 2. Fit for normal operation.
+RT1,1,100,RT0805BRD07100RL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+CT1,1,220p,C0805C221J5GACTU,Capacitor_SMD:C_0805_2012Metric,Fitted,"5%, C0G"
+CT2,1,100n,GRM21BR71H104KA01L,Capacitor_SMD:C_0805_2012Metric,Fitted,
+RT2,1,45.3k,RT0805BRD0745K3L,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RVTR1,1,5k / 25 turns,3296W-1-502LF,Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical,Fitted,Wiper strapped to pin 3.
+RT3,1,10.0k,RT0805BRD0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RT4,1,220,RC0805FR-07220RL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+DTR1,1,BAT54,BAT54LT1G,Package_TO_SOT_SMD:SOT-23,Fitted,"1 anode, 3 cathode."
+TPT1,1,TRIP_SENSE,PCB test land,TestPoint:TestPoint_Pad_D1.0mm,PCB land,
+TPT2,1,TRIP_REF,PCB test land,TestPoint:TestPoint_Pad_D1.0mm,PCB land,
+TPT3,1,ILIM,PCB test land,TestPoint:TestPoint_Pad_D1.0mm,PCB land,
+TPT4,1,AGND,PCB test land,TestPoint:TestPoint_Pad_D1.0mm,PCB land,
+JCAL1,1,INHIBIT / fit for trim,M20-9990245,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Fitted,Fit removable shunt for bench trip and oscillator calibration. RREADY limits output current.
+RPRE1,1,10 / 5W,AC05000001009JAC00,Group15_Revision:AC05_P25,Fitted,"5%, pulse-rated wirewound."
+KPRE1,1,AQZ197,AQZ197,Group15_Revision:AQZ197_SIL4,Fitted,"Panasonic DC Form A. 5 A / 200 V at 25 C, approx. 3.75 A at 50 C."
+UB1,1,LTC4359,LTC4359IMS8#PBF,Group15_Revision:UB1_MSOP8,Fitted,
+QB1,1,STD100N10F7,STD100N10F7,Package_TO_SOT_SMD:TO-252-3_TabPin2,Fitted,Reverse-current block after both charge paths.
+RB1,1,910 / 0.5W,ERJP06F9100V,Resistor_SMD:R_0805_2012Metric,Fitted,"AUX13 diode drive, 1%, 0.5 W."
+RB2,1,10k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RB3,1,10k / 1W,CRCW251210K0FKEG,Resistor_SMD:R_2512_6332Metric,Fitted,"Raw input discharge, 0.36 W at 60 V."
+RB4,1,510 / 2W,CRCW2512510RFKEGHP,Resistor_SMD:R_2512_6332Metric,Fitted,1%
+RB5,1,510 / 2W,CRCW2512510RFKEGHP,Resistor_SMD:R_2512_6332Metric,Fitted,1%
+QB2,1,BSS123,BSS123LT1G,Package_TO_SOT_SMD:SOT-23,Fitted,"1 gate, 2 source, 3 drain, 100 V."
+RB6,1,10k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+UB2,1,INA149,INA149AID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Fitted,Unity gain. REFA and REFB tied directly to buffered 2.5 V.
+CB1,1,100n,GRM21BR71H104KA01L,Capacitor_SMD:C_0805_2012Metric,Fitted,
+RB7,1,10k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+DB1,1,BAV199,"BAV199,215",Package_TO_SOT_SMD:SOT-23,Fitted,"Low-leakage series clamp. Upper diode returns to buffered HALF5, below the ADC supply."
+US1,1,ATtiny84A,ATTINY84A-SSU,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,Fitted,"8 MHz internal oscillator / 8, 1 MHz core. See firmware."
+US2,1,TLV9001,TLV9001IDBVR,Package_TO_SOT_SMD:SOT-23-5,Fitted,
+US3,1,TLV1701,TLV1701AIDBVR,Package_TO_SOT_SMD:SOT-23-5,Fitted,Open collector holds MCU in reset below raw input threshold.
+RS1,1,10k,RT0805BRD0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RS2,1,10k,RT0805BRD0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RS3,1,137k,RT0805BRD07137KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RS4,1,10k,RT0805BRD0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RS5,1,39k,RC0805FR-0739KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RS6,1,10k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RS7,1,10k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RS8,1,1k,RC0805FR-071KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+RS9,1,10k,RC0805FR-0710KL,Resistor_SMD:R_0805_2012Metric,Fitted,1%
+CS1,1,100n,GRM21BR71H104KA01L,Capacitor_SMD:C_0805_2012Metric,Fitted,
+CS2,1,100n,GRM21BR71H104KA01L,Capacitor_SMD:C_0805_2012Metric,Fitted,
+CS3,1,100n,GRM21BR71H104KA01L,Capacitor_SMD:C_0805_2012Metric,Fitted,
+CS4,1,100n,GRM21BR71H104KA01L,Capacitor_SMD:C_0805_2012Metric,Fitted,
+US4,1,SN74LVC1G08,SN74LVC1G08DBVR,Package_TO_SOT_SMD:SOT-23-5,Fitted,Qualifies both low-side bootstrap commands with bus readiness.
+JISP1,1,AVR_ISP,M20-9980345,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,Fitted,
+TPB1,1,VIN_RAW,PCB test land,TestPoint:TestPoint_Pad_D1.0mm,PCB land,
+TPB2,1,VIN,PCB test land,TestPoint:TestPoint_Pad_D1.0mm,PCB land,
+TPB3,1,BUS_READY,PCB test land,TestPoint:TestPoint_Pad_D1.0mm,PCB land,
+TPB4,1,AGND,PCB test land,TestPoint:TestPoint_Pad_D1.0mm,PCB land,
+QK1,1,2N7002,2N7002LT1G,Package_TO_SOT_SMD:SOT-23,Fitted,"Low-side PhotoMOS LED switch. Gate 1, source 2, drain 3."
+DBLK1,1,STPS30L30CG,STPS30L30CG-TR,Package_TO_SOT_SMD:TO-263-2,Fitted,Outer leads 1 and 3 are anodes. Tab 2 is the common cathode.
+DFW1,1,STPS10M120SF,STPS10M120SF,Group15_Layout:D1_ST_PSMC_TO277A,Fitted,Two anodes on the original source net. Cathode on drain.
+RZ1,1,4.7,CRCW12064R70FKEAHP,Resistor_SMD:R_1206_3216Metric,Fitted,"Pulse-rated thick film, 0.75 W. Check repetitive pulse at full load."
+CZ1,1,470p,C1206C471J2GACTU,Capacitor_SMD:C_1206_3216Metric,Fitted,"470 pF, C0G, 200 V, 5%."
+DBLK2,1,STPS30L30CG,STPS30L30CG-TR,Package_TO_SOT_SMD:TO-263-2,Fitted,Outer leads 1 and 3 are anodes. Tab 2 is the common cathode.
+DFW2,1,STPS10M120SF,STPS10M120SF,Group15_Layout:D1_ST_PSMC_TO277A,Fitted,Two anodes on the original source net. Cathode on drain.
+RZ2,1,4.7,CRCW12064R70FKEAHP,Resistor_SMD:R_1206_3216Metric,Fitted,"Pulse-rated thick film, 0.75 W. Check repetitive pulse at full load."
+CZ2,1,470p,C1206C471J2GACTU,Capacitor_SMD:C_1206_3216Metric,Fitted,"470 pF, C0G, 200 V, 5%."
+DBLK3,1,STPS30L30CG,STPS30L30CG-TR,Package_TO_SOT_SMD:TO-263-2,Fitted,Outer leads 1 and 3 are anodes. Tab 2 is the common cathode.
+DFW3,1,STPS10M120SF,STPS10M120SF,Group15_Layout:D1_ST_PSMC_TO277A,Fitted,Two anodes on the original source net. Cathode on drain.
+RZ3,1,4.7,CRCW12064R70FKEAHP,Resistor_SMD:R_1206_3216Metric,Fitted,"Pulse-rated thick film, 0.75 W. Check repetitive pulse at full load."
+CZ3,1,470p,C1206C471J2GACTU,Capacitor_SMD:C_1206_3216Metric,Fitted,"470 pF, C0G, 200 V, 5%."
+DBLK4,1,STPS30L30CG,STPS30L30CG-TR,Package_TO_SOT_SMD:TO-263-2,Fitted,Outer leads 1 and 3 are anodes. Tab 2 is the common cathode.
+DFW4,1,STPS10M120SF,STPS10M120SF,Group15_Layout:D1_ST_PSMC_TO277A,Fitted,Two anodes on the original source net. Cathode on drain.
+RZ4,1,4.7,CRCW12064R70FKEAHP,Resistor_SMD:R_1206_3216Metric,Fitted,"Pulse-rated thick film, 0.75 W. Check repetitive pulse at full load."
+CZ4,1,470p,C1206C471J2GACTU,Capacitor_SMD:C_1206_3216Metric,Fitted,"470 pF, C0G, 200 V, 5%."
+CGH1,1,680p,C0603C681J5GACTU,Capacitor_SMD:C_0603_1608Metric,Fitted,"C0G, 50 V, 5%. Local driver output damping."
+CGL1,1,680p,C0603C681J5GACTU,Capacitor_SMD:C_0603_1608Metric,Fitted,"C0G, 50 V, 5%. Local driver output damping."
+DCLB1,1,SS2H10,SS2H10-E3/52T,Diode_SMD:D_SMB,Fitted,"SMB. Pin 1 cathode, pin 2 anode."
+DCLS1,1,SS2H10,SS2H10-E3/52T,Diode_SMD:D_SMB,Fitted,"SMB. Pin 1 cathode, pin 2 anode."
+CGH2,1,680p,C0603C681J5GACTU,Capacitor_SMD:C_0603_1608Metric,Fitted,"C0G, 50 V, 5%. Local driver output damping."
+CGL2,1,680p,C0603C681J5GACTU,Capacitor_SMD:C_0603_1608Metric,Fitted,"C0G, 50 V, 5%. Local driver output damping."
+DCLB2,1,SS2H10,SS2H10-E3/52T,Diode_SMD:D_SMB,Fitted,"SMB. Pin 1 cathode, pin 2 anode."
+DCLS2,1,SS2H10,SS2H10-E3/52T,Diode_SMD:D_SMB,Fitted,"SMB. Pin 1 cathode, pin 2 anode."
+RK1,1,0,CRCW06030000Z0EA,Resistor_SMD:R_0603_1608Metric,Fitted,Single Kelvin takeoff at RC13 pad 1.
+RK2,1,0,CRCW06030000Z0EA,Resistor_SMD:R_0603_1608Metric,Fitted,Single Kelvin takeoff at RC13 pad 2.
+TPCT1,1,CT,PCB test land,Group15_Layout:TP8_TestPoint_Pad_D1.0mm,PCB land,Oscillator timing and ramp qualification.
+RKP1,1,0,CRCW06030000Z0EA,Resistor_SMD:R_0603_1608Metric,Fitted,
+RKP2,1,0,CRCW06030000Z0EA,Resistor_SMD:R_0603_1608Metric,Fitted,
+RP1,1,38k / select,Vishay P0805Z3802LNT (nominal order code; select value),Resistor_SMD:R_0805_2012Metric,Fitted,"Precision upper leg, 0.01%, ≤5 ppm/K. Select once at 50 V / 5 A / room for 12.000 V ±2 mV at J2."
+RP2,1,10k,Vishay P0805Z1002LNT,Resistor_SMD:R_0805_2012Metric,Fitted,"0.01%, ≤5 ppm/K. Match RP1 technology and placement."
+CP1,1,100n,C0805C104J5RACTU,Capacitor_SMD:C_0805_2012Metric,Fitted,
+RP3,1,33k,CRCW080533K0FKEA,Resistor_SMD:R_0805_2012Metric,Fitted,
+CP2,1,10n,C0805C103J5GACTU,Capacitor_SMD:C_0805_2012Metric,Fitted,Integrator feedback capacitor. C0G.
+RP4,1,100k,CRCW0805100KFKEA,Resistor_SMD:R_0805_2012Metric,Fitted,
+UP1,1,REF5025ID,REF5025ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Fitted,"TI high grade, SOIC-8 D. Pin 5 TRIM/NR. Pins 1 and 8 DNC."
+UP2,1,OPA192ID,OPA192ID,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Fitted,SOIC-8 D. Powered from secondary output.
+CP3,1,22u,GRM32ER71C226KE18L,Capacitor_SMD:C_1210_3225Metric,Fitted,"X7R, 16 V, 1210. Require at least 12 uF effective at the pin bias and temperature."
+CP4,1,1u,GRM21BR71E105KA99L,Capacitor_SMD:C_0805_2012Metric,Fitted,
+RP5,1,1,CRCW08051R00FKEA,Resistor_SMD:R_0805_2012Metric,Fitted,
+CP5,1,100n,C0603C104K5RACTU,Capacitor_SMD:C_0603_1608Metric,Fitted,
+CP6,1,100n,C0603C104K5RACTU,Capacitor_SMD:C_0603_1608Metric,Fitted,
+HS1,1,35 × 35 × 30 mm pin-fin cooler,"Alpha N35-30B, machined to G15-HS1",Group15_Revision:N35_30B_Insulated_Mount,Mechanical,"Black anodised stock. Four blind M2.5 threads, see drawing."
+HS1-CU,1,"C110 spreader, 31 × 31 × 1.50 mm",G15-HS1-CU-01,Assembly drawing,Mechanical,C11000 half-hard. Pre-tin solder face only. Four Ø7.4 clearances. Target face flatness 0.04 mm.
+HS1-TIM,1,0.125 mm insulating transfer tape,"3M 8805, die-cut G15-HS1-TIM-01","35 × 35 mm, four Ø4.40 holes",Mechanical,One continuous piece. 2 mm nominal overhang beyond spreader.
+HS1-S1…S4,4,M2.5 × 6 socket head screw,ISO 4762 M2.5×6 A2-70,G15-HS1 mount,Mechanical,Steel is bonded to sink only. Gauge thread depth and engagement.
+HS1-B1…B4,4,PEEK insulating shoulder bush,G15-HS1-BUSH-01,G15-HS1 mount,Mechanical,"Virgin PEEK, ID 2.72, OD 4.08, sleeve L3.10, flange Ø6.00 × 0.70 mm."
+HS1-P1,1,SAC305 selective solder preform,G15-HS1-SAC305-01,B.Mask opening,Process material,"Target 0.05 mm solder bond. Match the three connected B.Mask windows. Inspect wetting, voids and flatness."
+T1-F,1,Horizontal ETD34 former,TDK B66362B1014T001,Inside T1 assembly,Subcomponent,"14 physical pins, 25.4 mm rows."
+T1-C,2,ETD34/17/11 N97 ungapped core half,TDK B66361G0000X197,Inside T1 assembly,Subcomponent,Measure assembled AL and leakage.
+T1-Y,2,ETD34 spring yoke,TDK B66362A2000X000,Inside T1 assembly,Subcomponent,Insulate metal from terminations. See T1 winding drawing.
+L1-F,1,Horizontal ETD29 former,TDK B66359B1013T001,Inside L1 assembly,Subcomponent,Seven RECT and six VOUT pins.
+L1-C,2,"ETD29 N97 core half, gap to AL",TDK B66358G0000X197 + controlled machining,Inside L1 assembly,Subcomponent,Accept by measured AL ≈333 nH/turn² and hot incremental L.
+L1-Y,2,ETD29 yoke,TDK B66359S2000X000,Inside L1 assembly,Subcomponent,Refer to the retained choke construction.
+HS2,1,G15-HS2-D / 60 × 32 × 20 mm primary rail,"Alpha N60-20B, cut and machined to G15-HS2-D",Group15_Revision:HS2_Low_Profile_Rail,Mechanical,Keep 46 complete pins. Four M3 thread-milled front holes and two lower M2 taps. Ducted local airflow ≥1 m/s along the MOSFET row. Installed sink-to-air target ≤5 K/W.
+HS2-Q1…Q4,4,M3 × 6 pan-head screw,"ISO 7045, M3 × 6, A2",Q1–Q4 to HS2,Mechanical,Screen under-head length 5.90–6.00 mm. Washer 0.50 ±0.05 and TIM 0.010–0.025. Gauge ≥3.20 mm usable thread. Nominal engagement 2.94 mm.
+HS2-W1…W4,4,"M3 flat washer, Ø6 × 0.50","ISO 7089, M3, A2; screen thickness",MOSFET tabs,Mechanical,Thickness acceptance 0.45–0.55 mm. The flat face bears on the moulded tab.
+HS2-TIM,1 lot,Nonconductive thermal compound,GC Electronics Type 44 or qualified equivalent,MOSFET case back,Process material,"0.010–0.025 mm target compressed bond, nominal model 0.020 mm. Installed case-to-sink ≤1 K/W."
+HS2-F1/F2,2,Inboard threaded mounting foot,"G15-HS2-D-F, machined 6061-T6",HS2 mounting drawing sheet 2,Mechanical,8.40 × 12.00 × 1.80 mm flange. Integral Ø5.20 boss extends to z=6.00 mm. M3 through thread. Countersink for the separate M2 foot fastener.
+HS2-P1/P2,2,"Insulating sheet under foot, 0.20 mm","G15-HS2-D-P, die-cut polyimide","8.40 × 12.00, one Ø3.30 hole",Mechanical,One full-area pad per foot. Apply after the M2 countersunk head is seated flush.
+HS2-S1/S2,2,M2 × 6 countersunk screw,"DIN 965, M2 × 6, A2, 90° head",Foot to lower edge of HS2,Mechanical,Head Ø3.8 max. Nominal 4.20 mm insertion; require ≥4.5 mm usable M2 thread. Gauge head flush before fitting pad.
+HS2-M1/M2,2,M3 × 8 pan-head screw,"ISO 7045, M3 × 8, A2",PCB underside to through-tapped foot,Mechanical,Fit steel washer over insulating washer below the PCB. Nominal 5.45 mm thread engagement. Measure underside protrusion and screw seating.
+HS2-U1/U2,2,"M3 flat washer, Ø6 × 0.50","ISO 7089, M3, A2",Under M3 board screw heads,Mechanical,Seats against Ø7.2 insulating washer.
+HS2-I1/I2,2,Insulating washer Ø7.20 / Ø3.30 × 0.25,"G15-HS2-D-I, polyimide",PCB underside,Mechanical,Centred on unplated Ø3.20 holes. Maintain copper-free shelf.

@@ -1,0 +1,15 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "tab_xy_mm": [
+    -28.15,
+    41.0
+  ],
+  "power_W_worst_input_low_5V_assumption": 0.35200000000000004,
+  "J7_budget_mA": 200,
+  "revision_allowance_mA": 154,
+  "margin_mA": 46,
+  "reference_board_theta_JA_K_W": 64.2,
+  "delta_T_on_TI_reference_board_K": 22.5984,
+  "maximum_theta_for_Tj125C_at_Ta50_K_W": 213.06818181818178,
+  "status": "Copper-area and power budget check. Installed junction temperature and J7 rail startup require a prototype. Reference-board thermal resistance is not a prediction for this artwork."
+}

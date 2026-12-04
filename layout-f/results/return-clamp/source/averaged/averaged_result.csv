@@ -1,0 +1,2 @@
+line_V,corner,kind,UV_limiter_ohm,OV_limiter_ohm,return_observed_ms,numerical_options,final_t,before,peak,rmin,rmax,off_current_a,ov_peak_a,led_peak_a,command_min,command_max,rise_mV,recovery_ms,within_360mV,within_12p360V,latch,calibrated_plant_points
+40,nominal,averaged plant screen,,47,40.0,reltol=0.0007 abstol=1n vntol=1u method=gear maxord=2,0.04600125,12.0,12.1686,11.3766,5.9895,7.51385e-12,0.0346804,0.0160623,0.0349474,2.27476,168.59999999999962,10.402367044432877,True,True,not represented,"[[1.86449, 1.52069], [1.95606, 2.52011], [2.18108, 5.01933]]"

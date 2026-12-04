@@ -1,0 +1,2373 @@
+Plecs {
+Name "Group15_Layout_F_Power_Stage"
+Version "4.7"
+CircuitModel "ContStateSpace"
+StartTime "0"
+TimeSpan "0.012"
+Solver "radau"
+MaxStep "4e-7"
+InitStep "-1"
+FixedStep "1e-8"
+Refine "2"
+ZCStepSize "1e-12"
+RelTol "1e-6"
+AbsTol "-1"
+InitializationCommands "% Group 15, Layout F FW8. Warm power-stage study.\nVin = 50;\nRload = 2.4;\nFosc = 200e3;\nGap = 200e-9;\n% Released FW8 closed-loop command fractions, averaged from 39.9 through 40 ms.\nslot_fractions = [0.932350 0.735461 0.610341];\n"
+Terminal {
+Type Output
+Index "1"
+}
+Terminal {
+Type Output
+Index "2"
+}
+Schematic {
+Location [35, 65; 1545, 685]
+ZoomFactor 0.94
+SliderPosition [0, 0]
+ShowBrowser off
+BrowserWidth 120
+Component {
+Type DCVoltageSource
+Name "J1"
+Show on
+Position [55, 220]
+Direction down
+Flipped on
+LabelPosition west
+Parameter {
+Variable "V"
+Value "Vin"
+Show on
+}
+
+}
+Component {
+Type Subsystem
+Name "Input filter"
+Show on
+Position [150, 105]
+Direction up
+Flipped off
+LabelPosition south
+Frame [-45, -25; 45, 25]
+SampleTime "-1"
+MaskIconFrame on
+MaskIconOpaque off
+MaskIconRotates on
+Terminal {
+Type Port
+Position [-50, 0]
+Direction left
+}
+Terminal {
+Type Port
+Position [50, 0]
+Direction right
+}
+Terminal {
+Type Port
+Position [0, 30]
+Direction down
+}
+Schematic {
+Location [35, 65; 935, 500]
+ZoomFactor 1
+SliderPosition [0, 0]
+ShowBrowser off
+BrowserWidth 120
+Component {
+Type Port
+Name "IN"
+Show on
+Position [35, 125]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Port
+Name "BUS"
+Show on
+Position [825, 125]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "2"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Port
+Name "AGND"
+Show on
+Position [35, 330]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "3"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Inductor
+Name "LCON1"
+Show on
+Position [115, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "L"
+Value "1.5e-6"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "60/Vin"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "Winding and copper"
+Show on
+Position [205, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "2.988161e-3"
+Show off
+}
+
+}
+Component {
+Type Diode
+Name "DCON1"
+Show on
+Position [150, 65]
+Direction right
+Flipped off
+LabelPosition north
+Parameter {
+Variable "Vf"
+Value "0.7"
+Show off
+}
+Parameter {
+Variable "Ron"
+Value "0.028"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RPRE1"
+Show on
+Position [335, 65]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "10"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "QBP1 on"
+Show on
+Position [300, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "2.30e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "QBP2 on"
+Show on
+Position [365, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "2.30e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "Rroute"
+Show on
+Position [430, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "2.325955e-3"
+Show off
+}
+
+}
+Component {
+Type DCVoltageSource
+Name "QB1 forward drop"
+Show on
+Position [495, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "V"
+Value "0.045"
+Show off
+}
+
+}
+Component {
+Type Inductor
+Name "LFIL1"
+Show on
+Position [700, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "L"
+Value "6.804234e-6"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "60/Vin"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "LFIL1 path"
+Show on
+Position [765, 125]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.0149207"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RFD1"
+Show on
+Position [555, 165]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "15e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR1"
+Show on
+Position [555, 215]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.02447235"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "CFD1"
+Show on
+Position [555, 275]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "10e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "Vin"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RFD2"
+Show on
+Position [610, 165]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "15e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR2"
+Show on
+Position [610, 215]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.02452749"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "CFD2"
+Show on
+Position [610, 275]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "10e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "Vin"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RFD3"
+Show on
+Position [665, 165]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "15e-3"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR3"
+Show on
+Position [665, 215]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.02545291"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "CFD3"
+Show on
+Position [665, 275]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "10e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "Vin"
+Show off
+}
+
+}
+Connection {
+Type Wire
+SrcComponent "IN"
+SrcTerminal 1
+Points [65, 125]
+Branch {
+DstComponent "LCON1"
+DstTerminal 1
+}
+Branch {
+Points [65, 65]
+DstComponent "DCON1"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "LCON1"
+SrcTerminal 2
+DstComponent "Winding and copper"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "Winding and copper"
+SrcTerminal 2
+Points [250, 125]
+Branch {
+DstComponent "QBP1 on"
+DstTerminal 1
+}
+Branch {
+Points [250, 65]
+Branch {
+DstComponent "RPRE1"
+DstTerminal 1
+}
+Branch {
+DstComponent "DCON1"
+DstTerminal 1
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "QBP1 on"
+SrcTerminal 2
+DstComponent "QBP2 on"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "QBP2 on"
+SrcTerminal 2
+DstComponent "Rroute"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "Rroute"
+SrcTerminal 2
+Points [465, 125]
+Branch {
+DstComponent "QB1 forward drop"
+DstTerminal 1
+}
+Branch {
+Points [465, 65]
+DstComponent "RPRE1"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "LFIL1"
+SrcTerminal 2
+DstComponent "LFIL1 path"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "LFIL1 path"
+SrcTerminal 2
+DstComponent "BUS"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "RFD1"
+SrcTerminal 2
+DstComponent "ESR1"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR1"
+SrcTerminal 2
+DstComponent "CFD1"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "RFD2"
+SrcTerminal 2
+DstComponent "ESR2"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR2"
+SrcTerminal 2
+DstComponent "CFD2"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "RFD3"
+SrcTerminal 2
+DstComponent "ESR3"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR3"
+SrcTerminal 2
+DstComponent "CFD3"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "QB1 forward drop"
+SrcTerminal 2
+Points [530, 125; 555, 125]
+Branch {
+DstComponent "RFD1"
+DstTerminal 1
+}
+Branch {
+Points [610, 125]
+Branch {
+DstComponent "RFD2"
+DstTerminal 1
+}
+Branch {
+Points [665, 125]
+Branch {
+DstComponent "RFD3"
+DstTerminal 1
+}
+Branch {
+Points [680, 125]
+DstComponent "LFIL1"
+DstTerminal 1
+}
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "AGND"
+SrcTerminal 1
+Points [60, 330; 555, 330]
+Branch {
+DstComponent "CFD1"
+DstTerminal 2
+}
+Branch {
+Points [610, 330]
+Branch {
+DstComponent "CFD2"
+DstTerminal 2
+}
+Branch {
+Points [665, 330]
+DstComponent "CFD3"
+DstTerminal 2
+}
+}
+}
+Annotation {
+Name "<html><body><p><b>Input filter and conducting precharge path</b></p></body></html>"
+Position [375, 25]
+}
+Annotation {
+Name "<html><body><p>QBP1 and QBP2 use their hot on-resistance. Each RFD is 15 mOhm. ESR1-3 include branch copper.</p></body></html>"
+Position [423, 370]
+}
+}
+}
+Component {
+Type Subsystem
+Name "DC link"
+Show on
+Position [245, 190]
+Direction up
+Flipped off
+LabelPosition south
+Frame [-27, -22; 27, 22]
+SampleTime "-1"
+MaskIconFrame on
+MaskIconOpaque off
+MaskIconRotates on
+Terminal {
+Type Port
+Position [0, -27]
+Direction up
+}
+Terminal {
+Type Port
+Position [0, 27]
+Direction down
+}
+Schematic {
+Location [35, 65; 435, 355]
+ZoomFactor 1
+SliderPosition [0, 0]
+ShowBrowser off
+BrowserWidth 120
+Component {
+Type Port
+Name "+"
+Show on
+Position [35, 70]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Port
+Name "-"
+Show on
+Position [35, 225]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "2"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C1"
+Show on
+Position [120, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.084"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C1"
+Show on
+Position [120, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "100e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "Vin"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C5"
+Show on
+Position [210, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.010"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C5"
+Show on
+Position [210, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "430e-9"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "Vin"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C6"
+Show on
+Position [300, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.010"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C6"
+Show on
+Position [300, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "430e-9"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "Vin"
+Show off
+}
+
+}
+Connection {
+Type Wire
+SrcComponent "ESR C1"
+SrcTerminal 2
+DstComponent "C1"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C5"
+SrcTerminal 2
+DstComponent "C5"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C6"
+SrcTerminal 2
+DstComponent "C6"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "+"
+SrcTerminal 1
+Points [60, 70; 120, 70]
+Branch {
+DstComponent "ESR C1"
+DstTerminal 1
+}
+Branch {
+Points [210, 70]
+Branch {
+DstComponent "ESR C5"
+DstTerminal 1
+}
+Branch {
+Points [300, 70]
+DstComponent "ESR C6"
+DstTerminal 1
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "-"
+SrcTerminal 1
+Points [60, 225; 120, 225]
+Branch {
+DstComponent "C1"
+DstTerminal 2
+}
+Branch {
+Points [210, 225]
+Branch {
+DstComponent "C5"
+DstTerminal 2
+}
+Branch {
+Points [300, 225]
+DstComponent "C6"
+DstTerminal 2
+}
+}
+}
+}
+}
+Component {
+Type Resistor
+Name "RC13"
+Show on
+Position [365, 335]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.100"
+Show off
+}
+
+}
+Component {
+Type MosfetWithDiode
+Name "Q1"
+Show on
+Position [350, 155]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "Ron"
+Value "0.09"
+Show off
+}
+Parameter {
+Variable "s_init"
+Value "0"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Gate Q1"
+Show off
+Position [290, 155]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G14"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type MosfetWithDiode
+Name "Q2"
+Show on
+Position [350, 265]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "Ron"
+Value "0.09"
+Show off
+}
+Parameter {
+Variable "s_init"
+Value "0"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Gate Q2"
+Show off
+Position [290, 265]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G23"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type MosfetWithDiode
+Name "Q3"
+Show on
+Position [515, 155]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "Ron"
+Value "0.09"
+Show off
+}
+Parameter {
+Variable "s_init"
+Value "0"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Gate Q3"
+Show off
+Position [455, 155]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G23"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type MosfetWithDiode
+Name "Q4"
+Show on
+Position [515, 265]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "Ron"
+Value "0.09"
+Show off
+}
+Parameter {
+Variable "s_init"
+Value "0"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Gate Q4"
+Show off
+Position [455, 265]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G14"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "T1 primary R"
+Show on
+Position [585, 180]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.073786"
+Show off
+}
+
+}
+Component {
+Type Inductor
+Name "T1 leakage"
+Show on
+Position [665, 180]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "L"
+Value "1.618555e-6"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Transformer
+Name "T1 ETD34"
+Show on
+Position [760, 220]
+Direction right
+Flipped on
+LabelPosition south
+Parameter {
+Variable "Windings"
+Value "[1 2]"
+Show off
+}
+Parameter {
+Variable "n"
+Value "[14 5 5]"
+Show on
+}
+Parameter {
+Variable "Polarity"
+Value "+"
+Show off
+}
+Parameter {
+Variable "Lm"
+Value "415.52e-6"
+Show off
+}
+Parameter {
+Variable "im0"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "S1 winding"
+Show on
+Position [855, 155]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.010234"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "S2 winding"
+Show on
+Position [855, 280]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.010966"
+Show off
+}
+
+}
+Component {
+Type Diode
+Name "D1"
+Show on
+Position [975, 155]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "Vf"
+Value "0.66"
+Show off
+}
+Parameter {
+Variable "Ron"
+Value "0.014"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Diode
+Name "D2"
+Show on
+Position [975, 280]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "Vf"
+Value "0.66"
+Show off
+}
+Parameter {
+Variable "Ron"
+Value "0.014"
+Show off
+}
+Parameter {
+Variable "thermal"
+Value ""
+Show off
+}
+Parameter {
+Variable "Rth"
+Value "0"
+Show off
+}
+Parameter {
+Variable "T_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "RSN1"
+Show on
+Position [905, 190]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "22"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "CSN1"
+Show on
+Position [905, 240]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "680e-12"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Inductor
+Name "L1 ETD29"
+Show on
+Position [1070, 190]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "L"
+Value "12e-6"
+Show off
+}
+Parameter {
+Variable "i_init"
+Value "5"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "L1 winding"
+Show on
+Position [1150, 190]
+Direction left
+Flipped off
+LabelPosition north
+Parameter {
+Variable "R"
+Value "0.0062"
+Show off
+}
+
+}
+Component {
+Type Ammeter
+Name "L1 current"
+Show on
+Position [1210, 190]
+Direction left
+Flipped off
+LabelPosition south
+
+}
+Component {
+Type Subsystem
+Name "Output bank"
+Show on
+Position [1275, 260]
+Direction up
+Flipped off
+LabelPosition south
+Frame [-37, -24; 37, 24]
+SampleTime "-1"
+MaskIconFrame on
+MaskIconOpaque off
+MaskIconRotates on
+Terminal {
+Type Port
+Position [0, -29]
+Direction up
+}
+Terminal {
+Type Port
+Position [0, 29]
+Direction down
+}
+Schematic {
+Location [35, 65; 615, 355]
+ZoomFactor 1
+SliderPosition [0, 0]
+ShowBrowser off
+BrowserWidth 120
+Component {
+Type Port
+Name "+"
+Show on
+Position [35, 70]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Port
+Name "-"
+Show on
+Position [35, 225]
+Direction left
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "2"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "-1"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C3"
+Show on
+Position [120, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.013"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C3"
+Show on
+Position [120, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "150e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C7"
+Show on
+Position [210, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.012"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C7"
+Show on
+Position [210, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "560e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C8"
+Show on
+Position [300, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.012"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C8"
+Show on
+Position [300, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "560e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C9"
+Show on
+Position [390, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.012"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C9"
+Show on
+Position [390, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "560e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12"
+Show off
+}
+
+}
+Component {
+Type Resistor
+Name "ESR C10"
+Show on
+Position [480, 110]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "0.012"
+Show off
+}
+
+}
+Component {
+Type Capacitor
+Name "C10"
+Show on
+Position [480, 170]
+Direction down
+Flipped on
+LabelPosition east
+Parameter {
+Variable "C"
+Value "560e-6"
+Show off
+}
+Parameter {
+Variable "v_init"
+Value "12"
+Show off
+}
+
+}
+Connection {
+Type Wire
+SrcComponent "ESR C3"
+SrcTerminal 2
+DstComponent "C3"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C7"
+SrcTerminal 2
+DstComponent "C7"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C8"
+SrcTerminal 2
+DstComponent "C8"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C9"
+SrcTerminal 2
+DstComponent "C9"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "ESR C10"
+SrcTerminal 2
+DstComponent "C10"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "+"
+SrcTerminal 1
+Points [60, 70; 120, 70]
+Branch {
+DstComponent "ESR C3"
+DstTerminal 1
+}
+Branch {
+Points [210, 70]
+Branch {
+DstComponent "ESR C7"
+DstTerminal 1
+}
+Branch {
+Points [300, 70]
+Branch {
+DstComponent "ESR C8"
+DstTerminal 1
+}
+Branch {
+Points [390, 70]
+Branch {
+DstComponent "ESR C9"
+DstTerminal 1
+}
+Branch {
+Points [480, 70]
+DstComponent "ESR C10"
+DstTerminal 1
+}
+}
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "-"
+SrcTerminal 1
+Points [60, 225; 120, 225]
+Branch {
+DstComponent "C3"
+DstTerminal 2
+}
+Branch {
+Points [210, 225]
+Branch {
+DstComponent "C7"
+DstTerminal 2
+}
+Branch {
+Points [300, 225]
+Branch {
+DstComponent "C8"
+DstTerminal 2
+}
+Branch {
+Points [390, 225]
+Branch {
+DstComponent "C9"
+DstTerminal 2
+}
+Branch {
+Points [480, 225]
+DstComponent "C10"
+DstTerminal 2
+}
+}
+}
+}
+}
+}
+}
+Component {
+Type Resistor
+Name "J2 load"
+Show on
+Position [1380, 260]
+Direction up
+Flipped off
+LabelPosition east
+Parameter {
+Variable "R"
+Value "Rload"
+Show off
+}
+
+}
+Component {
+Type Voltmeter
+Name "J2 voltage"
+Show off
+Position [1450, 260]
+Direction up
+Flipped off
+LabelPosition west
+
+}
+Component {
+Type Goto
+Name "Send L1 current"
+Show off
+Position [1240, 140]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "IL"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Goto
+Name "Send J2 voltage"
+Show off
+Position [1510, 260]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "VOUT"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type PulseGenerator
+Name "Drive G14"
+Show on
+Position [115, 450]
+Direction right
+Flipped off
+LabelPosition north
+Parameter {
+Variable "Hi"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Lo"
+Value "0"
+Show off
+}
+Parameter {
+Variable "f"
+Value "Fosc/2"
+Show off
+}
+Parameter {
+Variable "DutyCycle"
+Value "round(1e9*min(1/Fosc-Gap,interp1([40 50 60],slot_fractions,Vin)/Fosc))*1e-9*Fosc/2"
+Show off
+}
+Parameter {
+Variable "Delay"
+Value "0"
+Show off
+}
+
+}
+Component {
+Type Goto
+Name "Send G14"
+Show off
+Position [220, 450]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G14"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type PulseGenerator
+Name "Drive G23"
+Show on
+Position [115, 500]
+Direction right
+Flipped off
+LabelPosition north
+Parameter {
+Variable "Hi"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Lo"
+Value "0"
+Show off
+}
+Parameter {
+Variable "f"
+Value "Fosc/2"
+Show off
+}
+Parameter {
+Variable "DutyCycle"
+Value "round(1e9*min(1/Fosc-Gap,interp1([40 50 60],slot_fractions,Vin)/Fosc))*1e-9*Fosc/2"
+Show off
+}
+Parameter {
+Variable "Delay"
+Value "1/Fosc"
+Show off
+}
+
+}
+Component {
+Type Goto
+Name "Send G23"
+Show off
+Position [220, 500]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "G23"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Scope
+Name "J2 and L1"
+Show on
+Position [1370, 465]
+Direction up
+Flipped off
+LabelPosition south
+Frame [-20, -20; 20, 20]
+Location [80, 90; 850, 580]
+Axes "2"
+TimeRange "0.0"
+SingleTimeAxis "1"
+Open "0"
+SampleLimit "0"
+Axis {
+Name "J2 voltage / V"
+AutoScale 1
+MinValue 0
+MaxValue 1
+Signals {}
+SignalTypes [ ]
+}
+Axis {
+Name "L1 current / A"
+AutoScale 1
+MinValue 0
+MaxValue 1
+Signals {}
+SignalTypes [ ]
+}
+
+}
+Component {
+Type From
+Name "Observe VOUT"
+Show off
+Position [1040, 445]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "VOUT"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "VOUT data"
+Show on
+Position [1170, 465]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "1"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type From
+Name "Observe IL"
+Show off
+Position [1040, 495]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Tag"
+Value "IL"
+Show off
+}
+Parameter {
+Variable "Visibility"
+Value "1"
+Show off
+}
+
+}
+Component {
+Type Output
+Name "IL data"
+Show on
+Position [1170, 515]
+Direction right
+Flipped off
+LabelPosition south
+Parameter {
+Variable "Index"
+Value "2"
+Show off
+}
+Parameter {
+Variable "Width"
+Value "1"
+Show off
+}
+
+}
+Connection {
+Type Signal
+SrcComponent "Gate Q1"
+SrcTerminal 1
+DstComponent "Q1"
+DstTerminal 3
+}
+Connection {
+Type Signal
+SrcComponent "Gate Q2"
+SrcTerminal 1
+DstComponent "Q2"
+DstTerminal 3
+}
+Connection {
+Type Signal
+SrcComponent "Gate Q3"
+SrcTerminal 1
+DstComponent "Q3"
+DstTerminal 3
+}
+Connection {
+Type Signal
+SrcComponent "Gate Q4"
+SrcTerminal 1
+DstComponent "Q4"
+DstTerminal 3
+}
+Connection {
+Type Wire
+SrcComponent "J1"
+SrcTerminal 1
+Points [55, 105]
+DstComponent "Input filter"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "Input filter"
+SrcTerminal 2
+Points [245, 105]
+Branch {
+DstComponent "DC link"
+DstTerminal 1
+}
+Branch {
+Points [350, 105]
+Branch {
+DstComponent "Q1"
+DstTerminal 1
+}
+Branch {
+Points [515, 105]
+DstComponent "Q3"
+DstTerminal 1
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "Q2"
+SrcTerminal 2
+Points [350, 305; 365, 305]
+Branch {
+DstComponent "RC13"
+DstTerminal 1
+}
+Branch {
+Points [515, 305]
+DstComponent "Q4"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "J1"
+SrcTerminal 2
+Points [55, 380; 150, 380]
+Branch {
+DstComponent "Input filter"
+DstTerminal 3
+}
+Branch {
+Points [245, 380]
+Branch {
+DstComponent "DC link"
+DstTerminal 2
+}
+Branch {
+Points [365, 380]
+DstComponent "RC13"
+DstTerminal 2
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "Q1"
+SrcTerminal 2
+Points [350, 180]
+Branch {
+DstComponent "Q2"
+DstTerminal 1
+}
+Branch {
+DstComponent "T1 primary R"
+DstTerminal 1
+}
+}
+Connection {
+Type Wire
+SrcComponent "Q3"
+SrcTerminal 2
+Points [515, 235]
+Branch {
+DstComponent "Q4"
+DstTerminal 1
+}
+Branch {
+Points [705, 235; 705, 230]
+DstComponent "T1 ETD34"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "T1 primary R"
+SrcTerminal 2
+DstComponent "T1 leakage"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "T1 leakage"
+SrcTerminal 2
+Points [705, 180; 705, 200]
+DstComponent "T1 ETD34"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "T1 ETD34"
+SrcTerminal 3
+Points [810, 185; 810, 155]
+DstComponent "S1 winding"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "T1 ETD34"
+SrcTerminal 6
+Points [810, 255; 810, 280]
+DstComponent "S2 winding"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "S1 winding"
+SrcTerminal 2
+Points [905, 155]
+Branch {
+DstComponent "D1"
+DstTerminal 1
+}
+Branch {
+DstComponent "RSN1"
+DstTerminal 1
+}
+}
+Connection {
+Type Wire
+SrcComponent "RSN1"
+SrcTerminal 2
+DstComponent "CSN1"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "S2 winding"
+SrcTerminal 2
+Points [905, 280]
+Branch {
+DstComponent "CSN1"
+DstTerminal 2
+}
+Branch {
+DstComponent "D2"
+DstTerminal 1
+}
+}
+Connection {
+Type Wire
+SrcComponent "D1"
+SrcTerminal 2
+Points [1015, 155; 1015, 190]
+Branch {
+DstComponent "L1 ETD29"
+DstTerminal 1
+}
+Branch {
+Points [1015, 280]
+DstComponent "D2"
+DstTerminal 2
+}
+}
+Connection {
+Type Wire
+SrcComponent "L1 ETD29"
+SrcTerminal 2
+DstComponent "L1 winding"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "L1 winding"
+SrcTerminal 2
+DstComponent "L1 current"
+DstTerminal 1
+}
+Connection {
+Type Wire
+SrcComponent "L1 current"
+SrcTerminal 2
+Points [1275, 190]
+Branch {
+DstComponent "Output bank"
+DstTerminal 1
+}
+Branch {
+Points [1380, 190]
+Branch {
+DstComponent "J2 load"
+DstTerminal 1
+}
+Branch {
+Points [1450, 190]
+DstComponent "J2 voltage"
+DstTerminal 1
+}
+}
+}
+Connection {
+Type Wire
+SrcComponent "T1 ETD34"
+SrcTerminal 4
+Points [835, 205; 835, 220]
+Branch {
+DstComponent "T1 ETD34"
+DstTerminal 5
+}
+Branch {
+Points [1180, 220; 1180, 360; 1275, 360]
+Branch {
+DstComponent "Output bank"
+DstTerminal 2
+}
+Branch {
+Points [1380, 360]
+Branch {
+DstComponent "J2 load"
+DstTerminal 2
+}
+Branch {
+Points [1450, 360]
+DstComponent "J2 voltage"
+DstTerminal 2
+}
+}
+}
+}
+Connection {
+Type Signal
+SrcComponent "L1 current"
+SrcTerminal 3
+Points [1210, 140]
+DstComponent "Send L1 current"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "J2 voltage"
+SrcTerminal 3
+DstComponent "Send J2 voltage"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "Drive G14"
+SrcTerminal 1
+DstComponent "Send G14"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "Drive G23"
+SrcTerminal 1
+DstComponent "Send G23"
+DstTerminal 1
+}
+Connection {
+Type Signal
+SrcComponent "Observe VOUT"
+SrcTerminal 1
+Points [1115, 445]
+Branch {
+Points [1115, 465]
+DstComponent "VOUT data"
+DstTerminal 1
+}
+Branch {
+Points [1300, 445; 1300, 460]
+DstComponent "J2 and L1"
+DstTerminal 1
+}
+}
+Connection {
+Type Signal
+SrcComponent "Observe IL"
+SrcTerminal 1
+Points [1115, 495]
+Branch {
+Points [1115, 515]
+DstComponent "IL data"
+DstTerminal 1
+}
+Branch {
+Points [1300, 495; 1300, 470]
+DstComponent "J2 and L1"
+DstTerminal 2
+}
+}
+Annotation {
+Name "<html><body><p><b>Group 15 &nbsp;|&nbsp; Layout F power stage</b></p></body></html>"
+Position [760, 25]
+}
+Annotation {
+Name "<html><body><p>Warm switched model &nbsp;&middot;&nbsp; 40&ndash;60 V input &nbsp;&middot;&nbsp; 12 V / 5 A design point</p></body></html>"
+Position [760, 48]
+}
+Annotation {
+Name "<html><body><p>FW8 full-load gate-command playback &nbsp;&middot;&nbsp; alternating diagonals &nbsp;&middot;&nbsp; 200 ns minimum gap</p></body></html>"
+Position [370, 552]
+}
+Annotation {
+Name "<html><body><p>Primary AGND is below RC13. The transformer centre tap returns to secondary SGND.</p></body></html>"
+Position [1035, 406]
+}
+}
+}

@@ -1,0 +1,21 @@
+{
+  "measured_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "assessed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "executed_deck_sha256": "fb60adbcabf2c504c7e1b01d92c65b23da4e58dad7150f8f19fe086e52bc8662",
+  "assessed_deck_sha256": "a9609049649a71fe5c9beace3c7b1221b684886e8e95226a22fd27ad9ef9ffc5",
+  "matching_active_lines_sha256": "64e8f26b6ea9fbd66d0bb0e2e7a617a820a14261274123766f14e288c3f7279e",
+  "matching_dependencies": {
+    "reference.lib": "7da3b6108b986c6e8f4c5aab4ee89bbee27f82888ea7293c5e145d48073a3369",
+    "spice.rc": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    ".spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3"
+  },
+  "simulator_sha256": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+  "measurements_transferred": true,
+  "output_hashes": {
+    "source_measured_line.cir": "fb60adbcabf2c504c7e1b01d92c65b23da4e58dad7150f8f19fe086e52bc8662",
+    "source_measured_conditions.json": "3d179207af562f80181e4c70f5158d118b9490a5edf53296a26c80be051104a0",
+    "source_measured_metrics.json": "23bd24e6862270627e5c1e1f68d0d99897b17d268ebe0d4b209446934df21d9b",
+    "line.log": "5eae037110d7df93813b50bbd782a07fe4c579f0128ec686d3709a8c3b57e5c7",
+    "line_uniform.dat": "0a52bd35dbb56f26cad362c54637c742923773b8653138e05471a760724ba141"
+  }
+}

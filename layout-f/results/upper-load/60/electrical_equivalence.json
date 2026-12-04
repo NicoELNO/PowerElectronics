@@ -1,0 +1,24 @@
+{
+  "measured_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "assessed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "source_deck_sha256": "88d72eb2df4820966c807ab6bedee35590e7cc0022e2e0194cc4c18988196583",
+  "assessed_deck_sha256": "baeb5d42fb61cb28f5d33c0ef030a17754481ee2f1bb1a3899b3639d67947015",
+  "identical_executable_lines_sha256": "9320a5f0918537aac09b39d3a7a41eb3864aae4ea11883a0bcca5ecba9c8a929",
+  "source_reference_lib_sha256": "e270936b11511d711afe2298b420ce2bba25c324a6643eebcd4c8b88f3b0ac07",
+  "assessed_reference_lib_sha256": "e270936b11511d711afe2298b420ce2bba25c324a6643eebcd4c8b88f3b0ac07",
+  "identical_included_files_sha256": {
+    "reference.lib": "e270936b11511d711afe2298b420ce2bba25c324a6643eebcd4c8b88f3b0ac07",
+    "spice.rc": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    ".spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3"
+  },
+  "ngspice_binary_sha256": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+  "source_launch_receipt_sha256": "7a5044fba74a67f2cf9ab1b81e7fcf262ddbe033a443deea5785af49cb0b9bbb",
+  "measurements_transferred": true,
+  "measurement_end_s": 0.04400125,
+  "source_simulation_sha256": "3e7aa0853cbac57a8c788066ccef23c190f7e50a31dc95afed7170debc0dafee",
+  "source_measurements_sha256": "f65311c323a3bd2ca34887c6396e06e5b75cfbff34909e60c1103fe02eda87c8",
+  "transferred_native_outputs_sha256": {
+    "case.log": "0f2ad2e7013f11639081bbb1193e46c8e8a3eeabe4a3d5964b3e7fd115d17c80",
+    "pilot.dat": "d0a2dd6df99b4efae0ecb8cafb9de893751d4ebc61a6fe21a4bdedf9d970f747"
+  }
+}

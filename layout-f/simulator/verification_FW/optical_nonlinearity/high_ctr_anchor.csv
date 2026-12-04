@@ -1,0 +1,2 @@
+input_V,load_A,DC_CTR_assumption,optical_pole_Hz,LED_mA,collector_mA,VCE_V,LED_forward_V,TL431_K_to_A_V,J2_bias_balance_mA,prior_to_final_LED_drift_uA,choke_average_A,board_sha256,deck_sha256
+50,5,1.6,16000,0.481064,0.769714,2.16514,1.03512,6.72496,-0.311249,-0.05099999999998986,5.01839,c641c32b68671b1446e3316c70263a86347bd5ae49520cbb8919dafe9c309da5,d674ce7cd3a8893da1e27352df6c5eaf38863355a1541eb1474f7e8046478bd7

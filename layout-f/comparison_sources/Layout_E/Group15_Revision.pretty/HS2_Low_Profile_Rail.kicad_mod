@@ -1,0 +1,279 @@
+(footprint "HS2_Low_Profile_Rail"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "G15-HS2-D. Custom 60 x 32 x 20 mm primary rail cut from Alpha N60-20B. Two tapped support feet, three-dimensional assembly supplied.")
+	(property "Reference" "HS**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "69de75c5-2cd9-4d62-bbd3-113bcfcf7eba")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "G15-HS2-D / N60-20B machined"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e0579202-e071-4beb-ae31-4be35c90526e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "18713095-9fe4-4d50-8902-bfb3d899fa98")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91f9b752-2b95-4b6d-96d7-d5eaa18cc2e8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -27.2 -12.85)
+		(end -18.3 -12.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9f93004e-855d-4356-84fa-f129a06cc9a6")
+	)
+	(fp_line
+		(start -27.2 -0.35)
+		(end -27.2 -12.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c29c57e3-8f6d-4481-8ea0-2bacd0080fd6")
+	)
+	(fp_line
+		(start -18.3 -12.85)
+		(end -18.3 -0.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "899c0e3e-f0f1-483c-8849-39a97244ebf0")
+	)
+	(fp_line
+		(start -18.3 -0.35)
+		(end -27.2 -0.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "09de1e25-7ffd-4995-83fa-67c12653ed69")
+	)
+	(fp_line
+		(start 18.3 -12.85)
+		(end 27.2 -12.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "37eaba56-f8d7-4212-b87c-9ea10ffdf587")
+	)
+	(fp_line
+		(start 18.3 -0.35)
+		(end 18.3 -12.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "5180fda7-86f1-462f-92b7-5e44fe06dfd9")
+	)
+	(fp_line
+		(start 27.2 -12.85)
+		(end 27.2 -0.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "69b601c0-9def-430b-a4e6-ade1f229feec")
+	)
+	(fp_line
+		(start 27.2 -0.35)
+		(end 18.3 -0.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f43478a9-f652-4e5b-adbf-48b045aadaaa")
+	)
+	(fp_line
+		(start -30 -20.255)
+		(end -30 -0.255)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "29a141b6-6191-431c-b31d-263714d42bdd")
+	)
+	(fp_line
+		(start -30 -0.255)
+		(end 30 -0.255)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "71f4441c-82c8-40ef-8fe8-d9030bb371c0")
+	)
+	(fp_line
+		(start -26.95 -12.6)
+		(end -18.55 -12.6)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "7e762a9c-00fc-419d-aadd-c81a0a792a15")
+	)
+	(fp_line
+		(start -26.95 -0.6)
+		(end -26.95 -12.6)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "f43dde4d-07bd-4478-a9a2-a3f46ec14fa4")
+	)
+	(fp_line
+		(start -18.55 -12.6)
+		(end -18.55 -0.6)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "feb687b7-6974-4c4b-87f4-ecd6add9273e")
+	)
+	(fp_line
+		(start -18.55 -0.6)
+		(end -26.95 -0.6)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ee54e28e-50df-488d-a6b0-cc7871cbcb91")
+	)
+	(fp_line
+		(start 18.55 -12.6)
+		(end 26.95 -12.6)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "5fc2ac43-8f4e-46e0-ba49-689005a62f5f")
+	)
+	(fp_line
+		(start 18.55 -0.6)
+		(end 18.55 -12.6)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "27f5c810-c97f-4d9a-98e0-035804e2299b")
+	)
+	(fp_line
+		(start 26.95 -12.6)
+		(end 26.95 -0.6)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "8a7c8928-89c4-40f5-b754-ae2b68ea6861")
+	)
+	(fp_line
+		(start 26.95 -0.6)
+		(end 18.55 -0.6)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "b64a2441-15f9-4c89-a6ba-18f0dacbb254")
+	)
+	(fp_line
+		(start 30 -20.255)
+		(end -30 -20.255)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "1687ef9c-61f2-430e-a868-ed43e42724bb")
+	)
+	(fp_line
+		(start 30 -0.255)
+		(end 30 -20.255)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "7f9f1d4f-8c2d-4a50-be6e-ad6b3435b839")
+	)
+	(pad "" np_thru_hole circle
+		(at -22.75 -8.95)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1095174d-ed71-4f10-98bf-3d408fec8048")
+	)
+	(pad "" np_thru_hole circle
+		(at 22.75 -8.95)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "70f77730-6856-40d1-9b5b-5146cca80118")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/HS2_rail_D.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

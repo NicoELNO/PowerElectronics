@@ -1,0 +1,25 @@
+{
+  "scope": "Independent extraction of a simulation-source checkpoint with completed warm power evidence. The final global results and published ZIP are assembled separately.",
+  "archive_SHA256": "7f3646cdfe3517a3359a1ad0b923cb7a44ca2d945fb88eb5e0c4283df1d1889f",
+  "immutable_input_manifest_SHA256": "08231a19130bad702e2d00c6bb3bbc7ecac3934e20be75678b40d2176928a192",
+  "signed_project_files": 283,
+  "signed_source_files": 510,
+  "physical_replay": {
+    "PCB": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+    "RP1_ohm": 37999.5,
+    "plug_60V": {
+      "J1_peak_A": 8.29494,
+      "winding_max_V": 71.6345,
+      "winding_min_V": -0.929099
+    },
+    "regulated_50V": {
+      "end_time": 0.0004,
+      "smoke_j2_mean": 11.9941,
+      "smoke_bus_mean": 49.938,
+      "smoke_latch": 0.0
+    },
+    "scope": "Portable regression only; full qualification uses the 40 ms settled window."
+  },
+  "signed_injection_original_waveform_SHA256": "ea373011282dc38b34f4139c403cff132f575f847370add8e44ed339cffd9656",
+  "archive_bytes": 129299566
+}

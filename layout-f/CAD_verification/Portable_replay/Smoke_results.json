@@ -1,0 +1,16 @@
+{
+  "PCB": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "RP1_ohm": 37999.5,
+  "plug_60V": {
+    "J1_peak_A": 8.29494,
+    "winding_max_V": 71.6345,
+    "winding_min_V": -0.929099
+  },
+  "regulated_50V": {
+    "end_time": 0.0004,
+    "smoke_j2_mean": 11.9941,
+    "smoke_bus_mean": 49.938,
+    "smoke_latch": 0.0
+  },
+  "scope": "Portable regression only; full qualification uses the 40 ms settled window."
+}

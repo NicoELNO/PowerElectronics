@@ -1,0 +1,65 @@
+{
+  "original_board_sha256": "c641c32b68671b1446e3316c70263a86347bd5ae49520cbb8919dafe9c309da5",
+  "selection_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "source_seed_sha256": "d38801062b83e606637037ffead5dc42fba364b071feac67026d16a167c34cc0",
+  "nominal_components": {
+    "RF4_ohm": 1000,
+    "RF5_ohm": 1000,
+    "RF7_ohm": 28700,
+    "CF1_F": 1.1e-08,
+    "CF2_F": 4.7e-10,
+    "CP2_F": 1e-07,
+    "VCOMMAND_series_to_AGND": [
+      {
+        "R_ohm": 715,
+        "C_F": 1.5e-05
+      },
+      {
+        "R_ohm": 475,
+        "C_F": 5.1e-08
+      }
+    ],
+    "secondary_OV_override": {
+      "limit_ohm": 47,
+      "propagation_s": 4.65e-07,
+      "MOS_on_ohm": 6,
+      "combined_rising_error_V": 0
+    },
+    "secondary_UV_override": {
+      "limit_ohm": 10,
+      "propagation_s": 4.65e-07,
+      "MOS_on_ohm": 10,
+      "combined_rising_error_V": 0,
+      "reference": "precision",
+      "reference_R_ohm": 100000,
+      "reference_C_F": 2.2e-06,
+      "insulation_ohm": 227000000.0,
+      "input_bias_A": 0
+    }
+  },
+  "RF1_ohm": 38000.0,
+  "RP2_ohm": 10000.0,
+  "precision_reference_V": 2.5,
+  "temperature_C": 27,
+  "room_curve_C": 25,
+  "room_TL431_Vref": 2.495,
+  "room_TL431_Iref_A": 2e-06,
+  "room_TL431_Vref_per_Vka": -0.0014,
+  "room_reference_sha256": "65a0b765da4b7aae231b7a1950ea122796067bcc21522f0d796ec2384109a31a",
+  "DC_sample_anchor": 0.9,
+  "IF_anchor_A": 0.000855049,
+  "line_V": 50,
+  "load_A": 5,
+  "J2_target_V": 12.0,
+  "bridge_target_command_V": 2.168828,
+  "solved_command_V": 2.16882768313482,
+  "solved_servo_V": 2.626922508015405,
+  "solved_LED_mA": 0.8500738969755179,
+  "solved_cathode_V": 6.4871515075033,
+  "solved_TL431_REF_V": 2.49463905461482,
+  "precision_opamp_gain": 100000.0,
+  "calculated_RP1_ohm": 37999.49563617816,
+  "selected_RP1_ohm": 37999.5,
+  "steady_equation": "RP1=RP2*(12/(2.500 + Vservo/100000) - 1). The precision integrator has no parallel leak.",
+  "scope": "DC selection at 50 V and 5 A; confirm with a 40 ms switched check. The same physical value is used at every line."
+}

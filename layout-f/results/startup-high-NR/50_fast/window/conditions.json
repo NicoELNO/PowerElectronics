@@ -1,0 +1,42 @@
+{
+  "parent_or_routed_board": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "initialization": {
+    "envelope_time_s": 0.0474,
+    "mode": "worst",
+    "estimated_primary_peak_A": 2.4112079296734823,
+    "target_time_s": 0.0474,
+    "history_s": 0.0,
+    "observation_end_s": 0.0008,
+    "initial_output_V": 10.89828853332,
+    "initial_valley_A": 4.1011559754599825,
+    "initials": {
+      "Cflux": 4.039036006342121,
+      "Lmag": -0.2024713682213331,
+      "Cout": 10.89805349804,
+      "Cf1": -1.8445981350870002,
+      "Cf2": 2.238692716999,
+      "Copto": 0.0008697663236575,
+      "Css": 2.199992798966,
+      "Cacc_pole": 10.85743565647,
+      "Cacc_int": -8.817911079714001,
+      "Cacc_sense": 2.220524052225,
+      "Cextra0": 10.8974785659,
+      "Cextra1": 10.8974785659,
+      "Cextra2": 10.8974785659,
+      "Cextra3": 10.8974785659,
+      "Ccmdadd1": 2.359950108808,
+      "Ccmdadd2": 2.272195400515,
+      "Cuvref": 0.06538749276188,
+      "Covref": 2.500085342585,
+      "Covgs": 1.465354442236e-07,
+      "Covgd": -3.3381760017535558,
+      "Covds": 3.338176148289,
+      "Cuvgs": 6.121972001144999,
+      "Cuvgd": 7.493576848217,
+      "Cuvds": -1.3716048470720006
+    }
+  },
+  "circuit_sha256": "3f0d80410deada51f7c06d8c0b3c51ed5e83627267adc5ba1b52de57665ec139",
+  "CP3_effective_uF": 33.0,
+  "CSS_effective_uF": 1.2
+}

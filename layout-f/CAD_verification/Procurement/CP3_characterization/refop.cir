@@ -1,0 +1,15 @@
+REF5025 pin-5 DC bias and leakage at 12 V input
+.include REF5025.LIB
+Vs in 0 12
+Xref in temp 0 nr vout REF5025
+Rn nr 0 1T
+Rout vout 0 100k
+Ileak nr 0 0
+.control
+set wr_singlescale
+set numdgt=12
+dc Ileak 0 1u .1u
+wrdata nr.csv v(nr) v(vout)
+quit
+.endc
+.end

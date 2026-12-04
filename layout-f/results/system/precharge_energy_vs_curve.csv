@@ -1,0 +1,4 @@
+﻿input_V,RPRE1,tol_percent,source_corner,normal_cases,native_cold_charge_J,native_total_prestart_J,minimum_curve_J,limiting_resistance_ohm,screen_remaining_J,energy_utilization_percent,capacity_applicability
+40,AC05000001009JAC00,5,edge,2,0.12286040474062201,0.12299169690705514,13.085098097736012,10.5,12.962106400828956,0.9399371406190313,"Single short pulse, typically <=10 ms, manufacturer p. 6. Repetitive case uses separate pulse and cooling curves."
+50,AC05000001009JAC00,5,edge,2,0.19205340360549533,0.1922583354911437,13.085098097736012,10.5,12.892839762244868,1.4692922747320352,"Single short pulse, typically <=10 ms, manufacturer p. 6. Repetitive case uses separate pulse and cooling curves."
+60,AC05000001009JAC00,5,edge,2,0.2766375890465633,0.27693248765866935,13.085098097736012,10.5,12.808165610077342,2.1163959611933234,"Single short pulse, typically <=10 ms, manufacturer p. 6. Repetitive case uses separate pulse and cooling curves."

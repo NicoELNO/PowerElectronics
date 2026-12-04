@@ -1,0 +1,68 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | settled_floor release_40
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+doAnalyses: TRAN:  Timestep too small; initial timepoint: trouble with node "fbref"
+
+
+run simulation(s) aborted
+Warning from checkvalid: vector time is not available or has zero length.
+Error: RHS "time[length(time)-1]" invalid
+Warning from checkvalid: vector last is not available or has zero length.
+Error: scale vector time has no data.
+
+Error: measure  event_margin  min(TRIG) : out of interval
+ meas tran event_margin min v(margin) from=100u to=800u failed!
+
+Error: scale vector time has no data.
+
+Error: measure  event_current  max(TRIG) : out of interval
+ meas tran event_current max i(vprobe) from=100u to=800u failed!
+
+Error: scale vector time has no data.
+
+Error: measure  event_primary  max(TRIG) : out of interval
+ meas tran event_primary max v(shuntamps) from=100u to=800u failed!
+
+Error: scale vector time has no data.
+
+Error: measure  event_fault  max(TRIG) : out of interval
+ meas tran event_fault max v(mem) from=0 to=800u failed!
+
+Error: scale vector time has no data.
+
+Error: measure  entire_trip_margin  min(TRIG) : out of interval
+ meas tran entire_trip_margin min v(margin) from=0 to=800u failed!
+
+Error: scale vector time has no data.
+
+Error: measure  entire_choke_peak  max(TRIG) : out of interval
+ meas tran entire_choke_peak max i(vprobe) from=0 to=800u failed!
+
+Error: scale vector time has no data.
+
+Error: measure  j1mean  avg(TRIG) : out of interval
+ meas tran j1mean avg v(connector) from=100u to=800u failed!
+
+Error: scale vector time has no data.
+
+Error: measure  bridge_mean  avg(TRIG) : out of interval
+ meas tran bridge_mean avg v(bus) from=100u to=800u failed!
+
+Error: scale vector time has no data.
+
+Error: measure  event_voltage  max(TRIG) : out of interval
+ meas tran event_voltage max v(out) from=100u to=800u failed!
+
+
+No. of Data Rows : 0
+ngspice-47 done

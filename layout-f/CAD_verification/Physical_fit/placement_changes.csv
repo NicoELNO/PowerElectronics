@@ -1,0 +1,32 @@
+﻿ref,change,F_x,F_y,F_angle,F_layer,FW_x,FW_y,FW_angle,FW_layer
+CC14,new footprint,40.55,106.6,0.0,B.Cu,40.55,106.6,0.0,B.Cu
+CCL1,added,,,,,140.6,72.25,90.0,B.Cu
+CCL2,added,,,,,137.0,64.0,90.0,B.Cu
+CF3,added,,,,,59.32,110.15,180.0,B.Cu
+CF4,added,,,,,59.32,113.05,180.0,B.Cu
+CP2,new footprint,119.0,100.5,0.0,F.Cu,119.0,100.5,90.0,F.Cu
+DCON1,moved,-24.5,17.1,0.0,B.Cu,-16.5,13.55,180.0,F.Cu
+LCON1,new footprint,-24.5,17.1,0.0,F.Cu,-16.5,2.4,180.0,B.Cu
+QCL1,added,,,,,92.7,91.6,0.0,B.Cu
+QCL2,added,,,,,94.25,106.5,0.0,B.Cu
+RCL1,added,,,,,128.6,69.9,0.0,B.Cu
+RCL10,added,,,,,131.0,58.0,0.0,B.Cu
+RCL11,added,,,,,134.9,58.0,0.0,B.Cu
+RCL12,added,,,,,138.7,60.1,90.0,B.Cu
+RCL13,added,,,,,88.9,105.5,90.0,B.Cu
+RCL14,added,,,,,89.0,109.0,0.0,B.Cu
+RCL15,added,,,,,93.0,110.3,0.0,B.Cu
+RCL16,added,,,,,133.9,62.0,0.0,B.Cu
+RCL2,added,,,,,130.199999,75.2,0.0,B.Cu
+RCL3,added,,,,,133.9,75.2,0.0,B.Cu
+RCL4,added,,,,,137.7,75.2,0.0,B.Cu
+RCL5,added,,,,,137.6,72.0,0.0,B.Cu
+RCL6,added,,,,,92.7,88.4,0.0,B.Cu
+RCL7,added,,,,,89.0,91.8,90.0,B.Cu
+RCL8,added,,,,,92.7,95.3,0.0,B.Cu
+RCL9,added,,,,,127.2,58.0,0.0,B.Cu
+RF8,added,,,,,63.4,110.15,180.0,B.Cu
+RF9,added,,,,,63.4,113.05,180.0,B.Cu
+RPRE1,moved,-24.6,6.6,0.0,F.Cu,-0.5,15.55,-90.0,B.Cu
+UCL1,added,,,,,135.4,68.5,0.0,B.Cu
+UCL2,added,,,,,127.1,64.5,0.0,B.Cu

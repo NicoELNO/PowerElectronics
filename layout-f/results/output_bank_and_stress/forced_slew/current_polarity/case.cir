@@ -1,0 +1,15 @@
+Intrinsic diode DC sign verification | ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab
+.model NF200 VDMOS(Vto=4 Kp=22 Rd=18m Rs=18m Rg=0 Rds=1e9
++ Cgs=2422p Cgdmin=78p Cgdmax=2.7n A=2 Cjo=2.20n M=.5 Vj=1
++ Is=1u N=1.5 Rb=.01 Tt=150n Bv=200)
+Vds d 0 0
+M1 d 0 0 NF200 temp=25
+.dc Vds -1 1 1
+.save v(d) i(Vds) @m1[idio]
+.control
+set wr_singlescale
+run
+wrdata dc_samples.dat v(d) i(Vds) @m1[idio]
+quit
+.endc
+.end

@@ -1,0 +1,13 @@
+radius_from_UBL1_tab_mm,layer,AGND_foil_within_disk_mm2,AGND_vias_and_plated_barrels_in_disk
+5,F.Cu,73.302,6
+5,In1.Cu,78.52,6
+5,In2.Cu,78.52,6
+5,B.Cu,64.21,6
+10,F.Cu,287.196,8
+10,In1.Cu,314.079,8
+10,In2.Cu,314.079,8
+10,B.Cu,273.023,8
+15,F.Cu,599.487,13
+15,In1.Cu,683.002,13
+15,In2.Cu,683.002,13
+15,B.Cu,607.788,13

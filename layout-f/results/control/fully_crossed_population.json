@@ -1,0 +1,14 @@
+{
+  "plant_component_rows": 19926,
+  "RF7_CF1_combinations": 4,
+  "independent_branch_hardware": 17,
+  "optical_returns": 15,
+  "evaluated_return_ratios": 20324520,
+  "tested_rows": 79704,
+  "passed_rows": 79704,
+  "out_of_band_rows": 0,
+  "min_fast_deg": 47.25841557086621,
+  "max_fast_deg": 74.54553444633036,
+  "measured_source_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "assessed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab"
+}

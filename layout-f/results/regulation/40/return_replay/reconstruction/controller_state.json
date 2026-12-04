@@ -1,0 +1,58 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "native_log_sha256": "293c93977361d29900605e332ddfc95305104aaec7a59298fdaf1b927bac2f3a",
+  "state_convention": "capacitor voltage is its first native node minus its second; Copto is volts at opto, numerically collector A",
+  "time_absolute_s": 0.049,
+  "driven_from_s": 0.0398,
+  "j2_stride_native_samples": 1,
+  "states": {
+    "Cf1": -6.846304076231604,
+    "Cf2": 2.220374072461546,
+    "Ccmdadd1": 1.7496750902492268,
+    "Ccmdadd2": 2.219935599150864,
+    "Copto": 1.7980132706192399e-13,
+    "Cacc_sense": 2.3960165021494726,
+    "Cacc_pole": 2.4133450677538812,
+    "Cacc_int": -0.01735263382862179,
+    "Cuvref": 2.4988991531748463,
+    "Covref": 2.500092859568729,
+    "Covgs": 1.119489617160145e-05,
+    "Covgd": -9.66271212150493,
+    "Covds": 9.662723316401078,
+    "Cuvgs": -9.639299953968573,
+    "Cuvgd": -9.617086970907677,
+    "Cuvds": -0.022212983060887335,
+    "TL431_C18": -0.003921590429776859,
+    "TL431_C19": -0.003927105376731663,
+    "fbref": 2.48691807008727,
+    "fbk": 9.662722938804938,
+    "leda": 9.74141761414529,
+    "servo": 2.4133450677538812,
+    "led_current": -4.728799849371044e-09
+  },
+  "original_observation_comparison": [
+    {
+      "signal": "Cf2",
+      "mean_error_V": -0.0004670074965994141,
+      "rms_error_V": 0.00046704877851226406,
+      "max_error_V": 0.0004778601942883043,
+      "error_at_cut_V": -0.0004585700225097078
+    },
+    {
+      "signal": "servo",
+      "mean_error_V": -2.3606948400513187e-08,
+      "rms_error_V": 2.543797474770407e-08,
+      "max_error_V": 2.45384986552466e-07,
+      "error_at_cut_V": -6.840396293839035e-08
+    }
+  ],
+  "primary_reconstruction": {
+    "Cf2": 2.220832642484056,
+    "Ccmdadd1": 1.7507683907315454,
+    "Ccmdadd2": 2.220394801188896,
+    "Copto": -2.80613424315893e-08,
+    "Cacc_sense": 2.3960165244821465,
+    "Cacc_pole": 2.413345136157844,
+    "Cacc_int": -0.017352677252523208
+  }
+}

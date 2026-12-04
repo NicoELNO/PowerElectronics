@@ -1,0 +1,10 @@
+{
+  "source": "tests/regulation/50",
+  "board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "files": {
+    "case.cir": "67d3e188c04848c53f97e9f6d193e3cbe89616f0546e110bc34b822d0d0c73f3",
+    "reference.lib": "88d6d22631e10ff911ea7e84ffced61c09308067a487f62d1e9ad5bc514209ba",
+    "conditions.json": "7ed9de4ed9ac6f121f4fff9820f788f548730b75608d4bcea99bba024892fd26"
+  },
+  "simulation_sha256": "903fe26673c0cdc5a333b3e11d22c2cff976c2d6ee9c737dc914f9cf664b91ca"
+}

@@ -1,0 +1,24 @@
+﻿Measurement,Released E,Pre-routing F,Routed F,Routed evidence and definition
+Board dimensions (mm),141.5 × 124.5,—,185.5 × 124.5,verification_F/assembly_results/mechanical.json
+Hot bypass path (mΩ),50 max at 25 °C,7.60,7.03 operating; 9.77 at lands,extraction_F/results/Extracted_values.csv | H/layout_e_bypass_selection/RESULTS.md | H/layout_e_bypass_selection/RESULTS.md
+"40 V guarded margin, 5 A out (ns)",20.58,14.46,15.46,LayoutF_simulation/results/timing_summary.csv | E/engineering/Numerical_summary.json | H/layout_e_bypass_selection/power/timing.csv
+40 V guard at 2.5 A input (ns),—,11.98,13.11,LayoutF_simulation/results/timing_summary.csv | E/engineering/Numerical_summary.json | H/layout_e_bypass_selection/power/timing.csv
+40 V guard without 39 mV credit (ns),—,9.74,10.75,LayoutF_simulation/results/timing_summary.csv | E/engineering/Numerical_summary.json | H/layout_e_bypass_selection/power/timing.csv
+40 V direct switched reserve (ns),64.67,47.15,48.50,LayoutF_simulation/results/timing_summary.csv | E/engineering/Numerical_summary.json | H/layout_e_bypass_selection/power/timing.csv
+"Cold plug, 100 ns source edge (A)",—,6.36 / 7.63 / 8.86,6.32 / 7.59 / 8.81,LayoutF_simulation/results/final_edge_with_catch.csv | E/engineering/Numerical_summary.json | H/layout_e_bypass_selection/edge/final_edge_with_catch.csv
+"60 V cold plug, 10 ns edge (A)",—,9.07,9.01,LayoutF_simulation/results/final_edge_with_catch.csv
+"60 V plug, peak LCON1 winding (V)",—,—,104.71,verification_F/connector_winding_voltage/timestep_sensitivity.csv | no published repetitive surge rating for requested part
+200 kHz receiver tone (dBµV),78.58 / 87.85 / 90.00,26.71 / 35.85 / 37.97,22.48 / 31.61 / 33.75,LayoutF_simulation/results/receiver.csv | H/layout_e_bypass_selection/system/final_attenuation.csv | H/layout_e_bypass_selection/system/final_attenuation.csv
+Nominal full-band receiver margin (dB),−32.95 / −37.16 / −36.39,26.90 / 17.76 / 15.64,17.39 / 15.04 / 15.73,LayoutF_simulation/results/receiver.csv | H/layout_e_input_filter_study/emi/results/damped_receiver.csv | H/layout_e_bypass_selection/system/final_receiver.csv
+Worst passive receiver margin (dB),—,10.16 / 9.63 / 7.52,5.73 / 6.52 / 3.89,LayoutF_simulation/results/passive_emissions_limits.csv | H/layout_e_input_filter_study/emi/results/damped_receiver.csv | H/layout_e_bypass_selection/system/final_passive_emi_catch.json
+Switched replay at passive limiter (dB),—,—,5.55 / 6.54 / 3.89,LayoutF_simulation/results/headline.json
+Minimum Type II phase margin (°),47.27 / 47.84 / 48.20,47.16 / 47.78 / 48.16,47.16 / 47.77 / 48.16,LayoutF_simulation/results/control_limits.csv | E/engineering/Line_results.csv | H/layout_e_bypass_selection/RESULTS.md
+"5 A output, J2 ripple (mV p–p)",1.19 / 4.10 / 6.09,1.14 / 4.07 / 6.03,1.15 / 4.10 / 6.02,LayoutF_simulation/results/regulated.csv | H/layout_e_bypass_selection/power/regulated_comparison.csv
+"5 A output, J2 mean (V)",12.0002 / 12.0002 / 12.0002,12.0002 / 12.0002 / 12.0002,12.0002 / 12.0002 / 12.0002,LayoutF_simulation/results/regulated.csv | H/layout_e_bypass_selection/power/regulated_comparison.csv
+"60 V load removal, J2 before (V)",12.0197,12.0198,12.0198,LayoutF_simulation/results/load.csv | E/engineering/Line_results.csv | H/layout_e_bypass_selection/power/load_return.csv
+"60 V load removal, J2 rise (mV)",306.9,306.7,306.6,LayoutF_simulation/results/load.csv | E/engineering/Line_results.csv | H/layout_e_bypass_selection/power/load_return.csv
+"60 V load removal, absolute peak (V)",12.3266,12.3265,12.3264,LayoutF_simulation/results/load.csv | E/engineering/Line_results.csv | H/layout_e_bypass_selection/power/load_return.csv
+Load-return minimum at J2 (V),—,11.241 / 11.242 / 11.248,11.241 / 11.242 / 11.248,LayoutF_simulation/results/load.csv | E/engineering/Line_results.csv | H/layout_e_bypass_selection/power/load_return.csv
+Overload choke peak (A),7.882 / 8.213 / 8.278,7.911 / 8.201 / 8.276,7.913 / 8.201 / 8.272,LayoutF_simulation/results/overload.csv | E/engineering/Line_results.csv | H/layout_e_bypass_selection/system/final_overload.csv
+Precharge to PWM enable (ms),—,78 / 78 / 79,78 / 78 / 79,LayoutF_simulation/results/sequence_ngspice.csv | E/engineering/Numerical_summary.json | H/layout_e_bypass_selection/precharge/sequence_ngspice.csv
+Estimated 60 W efficiency (%),85.76 / 84.91 / 84.49,—,85.54 / 84.69 / 84.26,LayoutF_simulation/results/efficiency_estimate.csv | E/simulation/efficiency/Full_load_efficiency.csv | H/layout_e_bypass_selection/RESULTS.md

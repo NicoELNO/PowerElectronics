@@ -1,0 +1,28 @@
+{
+  "board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "routed_parameter_sha256": "6d93f194176a9443957c0295e6ee2aef5cf23191b3675a31ffb6b9b4da902215",
+  "sampled_power_filter_pairs": 19926,
+  "compensation_combinations": 4,
+  "independent_branch_RC_combinations": 17,
+  "optical_return_ratios": 15,
+  "CF3_leakage_values_uA": [
+    0,
+    18.75
+  ],
+  "CF3_tolerance": 0.25,
+  "CF3_ESR_max_sensitivity_ohm": 15,
+  "collector_population": "Same-land 0.1%, 25 ppm/K purchasing choice. More adverse of the individually checked divider polarities.",
+  "RF4_and_RF5_ratios": [
+    0.99649,
+    1.00351
+  ],
+  "RF7_RF8_RF9_tolerance": 0.00351,
+  "CF1_tolerance": 0.05315,
+  "CF4_tolerance": 0.05,
+  "return_ratios": 40649040,
+  "rows_outside_45_to_75": 0,
+  "min_deg": 47.086177993631125,
+  "max_deg": 74.60423423239334,
+  "measured_source_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "assessed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab"
+}

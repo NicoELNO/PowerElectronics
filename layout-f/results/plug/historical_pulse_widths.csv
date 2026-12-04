@@ -1,0 +1,5 @@
+﻿case,peak_V,negative_peak_V,current_peak_A,positive_pulse_FWHM_ns,aggregate_above_60V_ns,aggregate_above_250V_ns,headroom_to_250_V
+original_winding_60V_historical_values,99.3119,-0.757717,7.00194,11.956261997641862,47.33090000000001,0.0,150.68810000000002
+original_winding_60V_WE_tolerance,99.1447,-0.766008,7.07254,10.426506295496933,38.655,0.0,150.8553
+original_current_60V_historical_values,90.509,-0.908321,8.65367,8.812163659504781,37.9897,0.0,159.49099999999999
+original_current_60V_WE_tolerance,89.6306,-0.868209,8.11111,8.003553719003976,35.1185,0.0,160.36939999999998

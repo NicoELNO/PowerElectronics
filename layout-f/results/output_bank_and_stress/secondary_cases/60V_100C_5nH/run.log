@@ -1,0 +1,31 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | stage 60v
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 119849
+winding_vrms        =  2.17910e-03 from=  7.00000e-04 to=  8.00000e-04
+d1_pk               =  6.51995e+01 at=  7.55182e-04
+d1_loss             =  1.41633e+00 from=  7.00000e-04 to=  8.00000e-04
+d2_pk               =  6.51800e+01 at=  7.10180e-04
+d2_loss             =  1.41644e+00 from=  7.00000e-04 to=  8.00000e-04
+q1die_max           =  5.97494e+01 at=  7.58065e-04
+q1lead_max          =  5.96175e+01 at=  7.58065e-04
+q2die_max           =  6.03403e+01 at=  7.53073e-04
+q2lead_max          =  6.01307e+01 at=  7.53073e-04
+q3die_max           =  5.97462e+01 at=  7.13066e-04
+q3lead_max          =  5.96145e+01 at=  7.63063e-04
+q4die_max           =  6.03318e+01 at=  7.58078e-04
+q4lead_max          =  6.01291e+01 at=  7.58077e-04
+ilavg               =  4.86160e+00 from=  7.00000e-04 to=  8.00000e-04
+voutavg             =  1.20387e+01 from=  7.00000e-04 to=  8.00000e-04
+tstop = 8.000000000000e-04
+ngspice-47 done

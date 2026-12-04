@@ -1,0 +1,23 @@
+{
+  "board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "manufacturer": "Vishay",
+  "order_code": "4N35-X006",
+  "datasheet": "83717",
+  "guaranteed_min_CTR_at_10mA_IF_and_10V_VCE": {
+    "25_degC": 1.0,
+    "minus55_to_100_degC": 0.4
+  },
+  "collector_network": "1 k\u03a9 to the 5.1 V reference and 1 k\u03a9 to AGND, loaded by CF2 and both compensation branches.",
+  "fig9": "Typical normalized DC CTR at 5 V VCE. Absolute scaling is fixed at the room sample bias.",
+  "fig12": "Typical CTR frequency vs collector current with a 5 V supply.",
+  "specified_pole_at_installed_bias": null,
+  "specified_minimum_incremental_CTR_at_installed_bias": null,
+  "room_sensitivity": "16 kHz matched nominal. Tolerance sweep includes 5\u201330 kHz.",
+  "tested_optical_LED_mA": [
+    0.5624923838593,
+    4.300701595293
+  ],
+  "section": "Vishay 83717, electrical characteristics p. 3 and figures 9 and 12 on p. 5",
+  "measured_source_board_sha256": "e0b913b8702aaf28708b46cafd2b1cc957a9cafc72af69432cf089e0306b8400",
+  "assessed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab"
+}

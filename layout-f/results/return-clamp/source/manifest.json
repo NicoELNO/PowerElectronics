@@ -1,0 +1,20 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "raw_native_dat_sha256": "dcca2c9fbe84e25b805deaa855ffa4e9dff9614e5130531f94e3148c42eaa652",
+  "raw_averaged_dat_sha256": "28582acd8758b6aacee3765e5088aef259a9e4933386ec4d3822b828eaa5efc9",
+  "files": {
+    "averaged/averaged.cir": "8a57df9fe99e349b41d1b0df3b8fa8ce57c3bd92c7a6cc850fd08405dd011a85",
+    "averaged/averaged.log": "b1c72db209df8340e59e6624e0808e216b7396da4ac87335a82dd6c3220244bb",
+    "averaged/averaged_result.csv": "aefbc7c26fe572d95f1aba931ae674d24d6f46951b3c1045aac023eacf4820af",
+    "averaged/conditions.json": "28356d7e0c55be5f2d03e04dff87e4da6abdbeb096fa0b259fd30f92a0e5e992",
+    "averaged/reference.lib": "7da3b6108b986c6e8f4c5aab4ee89bbee27f82888ea7293c5e145d48073a3369",
+    "native/.spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "native/case.cir": "29a6ba2c0a99b798862eff1d749b13bc7aed11f61da9ab4a78a4df5fdff59158",
+    "native/case.log": "9738a62eb9de5117aaf2281878774168b80646287c7a39213e7953e99fd378b9",
+    "native/conditions.json": "50557fb15ed361e8549aaa7b3412127ebdd2052ac6774c846480b103a03d15ac",
+    "native/overlap_result.json": "0c4763a1cb866a0c8327197649f7637099310f0a8eb549725e4e92883a06b3c4",
+    "native/reference.lib": "3afa1bd3909f3a9753a5f925a4a552f01576f38f30a4fffcb458d2ee99562aa9",
+    "native/spice.rc": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "waveforms.npz": "dc2ad7fa1ca9183c184df3f5401ab87f60ad6f390c77ef4d5902c0f2850db69e"
+  }
+}

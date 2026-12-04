@@ -1,0 +1,27 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "end_s": 5.65e-06,
+  "source_solver_attempts": "original",
+  "input_sha256": {
+    "case.cir": "f239a25d5cb31aaf1f4d3492d9201f83831b3166f0c9b4276c23e7f65d864774",
+    "SS14.lib": "3288afb62761edfc9e9095127e92e5f9d0e52cd79c1ec948db82bec9ed1f8ae2",
+    "UCC27211_combined.lib": "7fd092cafd04eebb4a3e6a8646f68cac63fc917698d9f76f4f93fb734c3547e7",
+    ".spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3"
+  },
+  "tool_sha256": {
+    "ngspice_con.exe": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+    "libomp140.x86_64.dll": "644c49149f8a5d9275a83e9331a0adbd14620f930190e985d30b842107123597",
+    "samplerate.dll": "2e24802f94b584173de7358a5f26d3147226f417dcebeb69bee98994022483ce",
+    "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+    "stress.py": "1dcdda64293214070225a4048dfb9128c517b9c115ff01a4b3feb3728e0fe812",
+    "stress_cache.py": "079c45f523e58b76018c33fb00e8e0e36e5a7dc9e39fd34d83446e2d08f62a1a",
+    "recovery_edges.py": "5c41b3a3b39f9eaeaa690da76201d3cde1d61a1ec41f6aceeb941ade08292f66"
+  },
+  "output_sha256": {
+    "case.cir": "f239a25d5cb31aaf1f4d3492d9201f83831b3166f0c9b4276c23e7f65d864774",
+    "original.log": "90dc63c2fcfc6e8bd7c3f131e69ef426527dd473f90bff84a802378bb5c02297",
+    "stress_result.json": "0371b2ac170f118839060c16557ea34e1f047cd31eadcf805551f46a0a74b21c",
+    "waveform.csv": "7ada388528f485665bce3e46c49895127e98b2b5c21beec489737f00a0f42ee9",
+    "recovery_edges.csv": "33bfe32a4e5e86c9abc6c3712e9d38f3abd73fc88a497b348bf131c916a3dd71"
+  }
+}

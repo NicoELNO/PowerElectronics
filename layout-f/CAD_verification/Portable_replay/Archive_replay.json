@@ -1,0 +1,42 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "engine": "ngspice 47",
+  "fresh_ZIP_CRC_test_passed": true,
+  "fresh_ZIP_sha256": "1cf76d9253bae160166dbc87708e540e1d43dbce93a6b66b8b86cf2c0179f228",
+  "fresh_ZIP_bytes": 85225708,
+  "input_hash_count": 473,
+  "incoming_input_manifest_sha256": "ee02f9901cbe49f645d862f12940b8c8f251e6abe22f09f158836f60f41a57f7",
+  "test_commands": [
+    "python reproduce.py --verify-only",
+    "python reproduce.py --smoke",
+    "python reproduce.py --groups seeds calibration"
+  ],
+  "executed_from": "New TEMP directory after extracting the candidate release archive. KiCad project paths and installed ngspice were supplied independently. Software wrote only to a separate initially empty scratch directory.",
+  "checked_source_hashes": {
+    "simulator/examples/plug_60V/case.cir": "18f16a7aff5f23123b31c8538daea63303a10ebeb605b6f8fb904909e705d849",
+    "simulator/examples/plug_60V/result.json": "8974c60699ffc86533e2285ce670f786106b3111014364c755aaf96ff7e050f9",
+    "simulator/examples/regulated_50V/.spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "simulator/examples/regulated_50V/case.cir": "20a62b388e11da26444de03d507aa4885dc7cbf34bbcbc2b213c25a8852f1195",
+    "simulator/examples/regulated_50V/conditions.json": "87a732d8be6e4c39816f64863a3fe5e79615545751054f1211c08b47a602330b",
+    "simulator/examples/regulated_50V/reference.lib": "88d6d22631e10ff911ea7e84ffced61c09308067a487f62d1e9ad5bc514209ba",
+    "simulator/examples/regulated_50V/spice.rc": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "simulator/startup_population.json": "b77a5b0900dc578e16b0d52af4cd9f51c65ee1941443a3b1b3a1a1444d3a208f",
+    "simulator/verification_FW/optical_nonlinearity/select_RP1.py": "c38c08dba9d3b04a970e2c2a380e3501351ad709a89c154363e8fec51c70ae46",
+    "simulator/verification_FW/revised_cases/native_seeds.py": "744e08f789016a58d4c4d2e437c8df7610fd966f5a7f533f9691028a80d5d7c8",
+    "extraction/qualified_params.json": "55703646b4f5c9552abae05fd16bd114271e9ec620c22d30a5e3d13b2740aa2f"
+  },
+  "physical_original_60V_case": "18f16a7aff5f23123b31c8538daea63303a10ebeb605b6f8fb904909e705d849",
+  "regulated_short_native_case": "dc8e554f28414f7cca49bcd1eaa9b1937c0597308862d434d38f36823dc3df51",
+  "reference_library": "88d6d22631e10ff911ea7e84ffced61c09308067a487f62d1e9ad5bc514209ba",
+  "independently_generated_50V_seed": "d38801062b83e606637037ffead5dc42fba364b071feac67026d16a167c34cc0",
+  "full_local_room_selection_and_clean_ZIP_bytes_identical": true,
+  "selected_RP1_ohm": 37999.5,
+  "result_sha256": {
+    "Independent_room_trim.json": "4958202119d4c72a7b2b589bb3117fa83d84d4a0e9bfc78be6e3c73370389e5e",
+    "Plug_ngspice.log": "91ff7872c2615068f5e8ac6b8062ccf010b84d1b21280a38b246798677e654bc",
+    "Qualification_binding.json": "52ebc707500fc0620ab9779960bf7eadc0c125036bed19f5adda0a118b462b47",
+    "Regulated_400us_ngspice.log": "167b79cfd317a5d83c7c3a9da926786b12ae1b2841de585a42a2234f6c0e1a08",
+    "Smoke_results.json": "d0f37c36f1263f0f097f222c9cb83c0eff44904e7d790af2297b027b64d33389"
+  },
+  "scope": "Packaging portability regression and calibration. The 400 us run exercises the actual switched network and the control loops but does not replace the 40 ms settled measurements."
+}

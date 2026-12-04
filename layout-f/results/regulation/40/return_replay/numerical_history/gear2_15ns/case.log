@@ -1,0 +1,34 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | 40 v, 5 a
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+doAnalyses: TRAN:  Timestep too small; time = 0.00210033, timestep = 1.875e-20: trouble with node "ret"
+
+
+run simulation(s) aborted
+
+Error: measure  return_guard_max  max(TRIG) : no such vector as 'v(guarded)'
+ meas tran return_guard_max max v(guarded) from=0.00600125 to=0.01900125 failed!
+
+
+No. of Data Rows : 475285
+end_time = 2.100334181798e-03
+before              =  1.19992e+01 from=  1.97125e-03 to=  2.00125e-03
+open_j2_max         =  1.21653e+01 at=  2.09973e-03
+return_j2_min       =  0.00000e+00 at=  0.00000e+00
+return_j2_max       =  0.00000e+00 at=  0.00000e+00
+open_latch_max      =  0.00000e+00 at=  2.10033e-03
+return_latch_max    =  0.00000e+00 at=  0.00000e+00
+return_choke_peak   =  0.00000e+00 at=  0.00000e+00
+return_cmd_min      =  0.00000e+00 at=  0.00000e+00
+return_cmd_max      =  0.00000e+00 at=  0.00000e+00
+ngspice-47 done

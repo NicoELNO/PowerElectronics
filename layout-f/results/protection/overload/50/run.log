@@ -1,0 +1,48 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | screened_floor overload_50
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+22: condition met: stop  when v(evt) > 4.32
+doAnalyses: pause requested
+
+run simulation interrupted
+last = 5.216009569330e-03
+comparator_at       =  5.21378e-03
+latch_at            =  5.21401e-03
+block_at            =  5.21409e-03
+peak_before_latch   =  8.19200e+00 at=  5.21388e-03
+peak_before_block   =  8.19200e+00 at=  5.21388e-03
+base_margin         =  2.44735e-01 at=  4.84884e-03
+base_fault          =  0.00000e+00 at=  4.99000e-03
+base_current        =  5.83239e+00 at=  4.53389e-03
+base_primary        =  2.36262e+00 at=  4.84523e-03
+base_voltage        =  1.20110e+01 from=  4.50000e-03 to=  4.99000e-03
+event_margin        =  -3.80854e-03 at=  5.21384e-03
+event_current       =  8.19200e+00 at=  5.21388e-03
+event_fault         =  5.00000e+00 at=  5.21601e-03
+event_voltage       =  1.20098e+01 at=  5.00000e-03
+event_primary       =  3.14591e+00 at=  5.21026e-03
+catch_vpk           =  -1.28881e-04 at=  5.01015e-03
+catch_ipk           =  6.73116e-04 at=  5.21390e-03
+catch_imin          =  -8.25365e-04 at=  5.21389e-03
+eng_peak_output_current=  8.19200e+00 at=  5.21388e-03
+eng_peak_flux_state =  7.75270e+00 at=  5.21388e-03
+eng_peak_shunt_a    =  3.14591e+00 at=  5.21026e-03
+eng_peak_shunt_v    =  3.11445e-01 at=  5.21026e-03
+eng_peak_ilim       =  1.39240e+00 at=  5.21405e-03
+eng_guard_min       =  -3.80854e-03 at=  5.21384e-03
+eng_max_ramp        =  1.12500e-01 at=  5.13500e-03
+primary_at_comparator=  3.04809e+00
+choke_at_comparator =  8.14953e+00
+primary_at_latch    =  -3.31397e-02
+choke_at_latch      =  8.03188e+00
+ngspice-47 done

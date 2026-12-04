@@ -1,0 +1,27 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 bridge layout fw | recovery a_125_2_2_2_allhot_trap
+
+Option cshunt: 270 capacitors added with 5e-14 F each
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+doAnalyses: TRAN:  Timestep too small; time = 5.74717e-07, timestep = 1.25e-22: trouble with node "vddsrc#branch"
+
+
+run simulation(s) aborted
+Warning from checkvalid: vector time is not available or has zero length.
+Error: RHS "time[length(time)-1]" invalid
+Warning from checkvalid: vector end_time is not available or has zero length.
+Error: no such vector ddh
+Error: no such vector dsh
+  in term: v(ddh,dsh)
+
+
+No. of Data Rows : 0
+ngspice-47 done

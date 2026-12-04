@@ -1,0 +1,62 @@
+{
+  "original_board_sha256": "c641c32b68671b1446e3316c70263a86347bd5ae49520cbb8919dafe9c309da5",
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "line_V": 60,
+  "group": "overload",
+  "RF1_ohm": 38000.0,
+  "RP1_ohm": 37999.5,
+  "CTR_anchor": 0.4,
+  "pole_Hz": 5000,
+  "temperature_curve_C": 25,
+  "seed_sha256": "702a422cc6ad8bc9b69fe756885fc1caef0a3176e6c4d0590ec2ecf645df6130",
+  "deck_sha256": "2f30a0085f0b5449e0df5b40cfbedfbe22b78837500cc21876b27dff6addb8fc",
+  "parts": {
+    "RF4_ohm": 1000,
+    "RF5_ohm": 1000,
+    "RF7_ohm": 28700,
+    "CF1_F": 1.1e-08,
+    "CF2_F": 4.7e-10,
+    "CP2_F": 1e-07,
+    "VCOMMAND_series_to_AGND": [
+      {
+        "R_ohm": 715,
+        "C_F": 1.5e-05
+      },
+      {
+        "R_ohm": 475,
+        "C_F": 5.1e-08
+      }
+    ],
+    "secondary_OV_override": {
+      "limit_ohm": 47,
+      "propagation_s": 3e-06,
+      "MOS_on_ohm": 12,
+      "combined_rising_error_V": 0.08
+    },
+    "secondary_UV_override": {
+      "limit_ohm": 10,
+      "propagation_s": 3e-06,
+      "MOS_on_ohm": 17,
+      "combined_rising_error_V": -0.08,
+      "reference": "precision",
+      "reference_R_ohm": 100000,
+      "reference_C_F": 2.2e-06,
+      "insulation_ohm": 22700000.0,
+      "input_bias_A": 1.2e-09
+    }
+  },
+  "initial": {
+    "command_V": 2.15178999641308,
+    "servo_V": 3.9565254417432,
+    "LED_A": 0.00198417531433592,
+    "fbref_V": 2.54244358617185,
+    "cathode_V": 4.60989181909088,
+    "J2_DC_V": 12.0109671013911,
+    "TL431_C18_V": -0.0128360452902561,
+    "TL431_C19_V": -0.0128360452902561,
+    "negative_integrator_input_V": 2.5018255050979095,
+    "source_target_V": 2.15179
+  },
+  "CC14_effective_uF": 1.5,
+  "simulation_sha256": "5581320b827326629f4f6a6e58d5d6c12a980c76461742ee7069ac7e8cc9ae84"
+}

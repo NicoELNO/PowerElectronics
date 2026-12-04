@@ -1,0 +1,85 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | 40 v, 5 a
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using KLU as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+doAnalyses: TRAN:  Timestep too small; time = 1.14697e-05, timestep = 1.875e-20: trouble with node "ret"
+
+
+run simulation(s) aborted
+Warning from checkvalid: vector time is not available or has zero length.
+Error: RHS "time[length(time)-1]" invalid
+Warning from checkvalid: vector end_time is not available or has zero length.
+Error: scale vector time has no data.
+
+Error: measure  before  avg(TRIG) : out of interval
+ meas tran before avg v(out) from=0.00197125 to=0.00200125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  open_j2_max  max(TRIG) : out of interval
+ meas tran open_j2_max max v(out) from=0.00200125 to=0.00600125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  return_j2_min  min(TRIG) : out of interval
+ meas tran return_j2_min min v(out) from=0.00600125 to=0.01900125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  return_j2_max  max(TRIG) : out of interval
+ meas tran return_j2_max max v(out) from=0.00600125 to=0.01900125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  open_latch_max  max(TRIG) : out of interval
+ meas tran open_latch_max max v(mem) from=0.00200125 to=0.00600125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  return_latch_max  max(TRIG) : out of interval
+ meas tran return_latch_max max v(mem) from=0.00600125 to=0.01900125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  return_choke_peak  max(TRIG) : out of interval
+ meas tran return_choke_peak max i(vprobe) from=0.00600125 to=0.01900125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  return_guard_max  max(TRIG) : out of interval
+ meas tran return_guard_max max v(guarded) from=0.00600125 to=0.01900125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  return_cmd_min  min(TRIG) : out of interval
+ meas tran return_cmd_min min v(vcommand) from=0.00600125 to=0.01900125 failed!
+
+Error: scale vector time has no data.
+
+Error: measure  return_cmd_max  max(TRIG) : out of interval
+ meas tran return_cmd_max max v(vcommand) from=0.00600125 to=0.01900125 failed!
+
+Error: lengths too small to interpolate.
+Error: can't interpolate out
+Error: lengths too small to interpolate.
+Error: can't interpolate mem
+Error: lengths too small to interpolate.
+Error: can't interpolate vcommand
+Error: lengths too small to interpolate.
+Error: can't interpolate vprobe#branch
+Error: lengths too small to interpolate.
+Error: can't interpolate bus
+Error: lengths too small to interpolate.
+Error: can't interpolate servo
+Error: no such vector out
+  in term: v(out)
+

@@ -1,0 +1,16 @@
+input_V,PCB,reference,full_load_rms_A,rating_A_at_100kHz_105C,headroom_A,manufacturer_source
+40,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C3,0.0200209,4.2,4.179979100000001,https://industrial.panasonic.com/ww/products/pt/os-con/models/25SVPG150M
+40,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C7,0.0291971,5.4,5.3708029,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+40,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C8,0.0291971,5.4,5.3708029,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+40,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C9,0.0291971,5.4,5.3708029,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+40,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C10,0.0291971,5.4,5.3708029,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+50,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C3,0.0717539,4.2,4.1282461,https://industrial.panasonic.com/ww/products/pt/os-con/models/25SVPG150M
+50,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C7,0.0872197,5.4,5.3127803,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+50,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C8,0.0872197,5.4,5.3127803,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+50,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C9,0.0872197,5.4,5.3127803,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+50,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C10,0.0872197,5.4,5.3127803,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+60,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C3,0.105985,4.2,4.094015000000001,https://industrial.panasonic.com/ww/products/pt/os-con/models/25SVPG150M
+60,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C7,0.12778,5.4,5.272220000000001,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+60,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C8,0.12778,5.4,5.272220000000001,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+60,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C9,0.12778,5.4,5.272220000000001,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M
+60,ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab,C10,0.12778,5.4,5.272220000000001,https://industrial.panasonic.com/ww/products/pt/os-con/models/20SVPF560M

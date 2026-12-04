@@ -1,0 +1,36 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: group 15 layout fw | precharge cold connection, first 150 us; layout e + candidate filter and source-to-source mosfets
+
+Option cshunt: 30 capacitors added with 1e-14 F each
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 167740
+peak                =  8.11111e+00 at=  2.82352e-07
+lpeak               =  3.69776e+00 at=  2.00000e-05
+lmin                =  -2.01051e-04 at=  1.50832e-08
+vgs1                =  4.54312e-01 at=  3.31114e-07
+vgs2                =  2.35580e-01 at=  2.00000e-05
+vds1                =  6.49948e+01 at=  3.46954e-07
+vds2                =  1.32529e-01 at=  2.00000e-05
+max_conn            =  8.26645e+01 at=  1.19861e-08
+max_raw             =  6.48451e+01 at=  3.46714e-07
+lcon_max            =  8.96306e+01 at=  1.18318e-08
+lcon_min            =  -8.68209e-01 at=  3.76954e-07
+lfil_max            =  5.97403e+00 at=  1.93922e-08
+lfil_min            =  -5.27092e+00 at=  1.14137e-08
+above60_s           =  3.51185e-08 from=  1.20000e-11 to=  2.00000e-05
+above250_s          =  0.00000e+00 from=  1.20000e-11 to=  2.00000e-05
+diode_max           =  2.48090e+00 at=  4.03474e-07
+diode_min           =  -4.49555e-01 at=  6.70535e-09
+bus_max             =  5.25794e-01 at=  2.00000e-05
+bus_min             =  -1.25675e-02 at=  1.58530e-08
+min_conn            =  2.67032e-03 at=  1.20000e-11
+min_jcurr           =  -6.87730e-02 at=  1.49024e-08
+ngspice-47 done

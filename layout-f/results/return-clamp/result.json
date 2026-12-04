@@ -1,0 +1,78 @@
+{
+  "assessed_board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "source_case_sha256": "29a6ba2c0a99b798862eff1d749b13bc7aed11f61da9ab4a78a4df5fdff59158",
+  "observed_log_sha256": "9738a62eb9de5117aaf2281878774168b80646287c7a39213e7953e99fd378b9",
+  "observed_wave_sha256": "dcca2c9fbe84e25b805deaa855ffa4e9dff9614e5130531f94e3148c42eaa652",
+  "source_real_end_s": 0.006392790942039,
+  "origin_abs_s": 0.049,
+  "checked_after_first_s": 0.0001,
+  "command_rms_difference_V": 0.003580897659166142,
+  "command_peak_difference_V": 0.06198292597675792,
+  "servo_rms_difference_V": 2.779885405529557e-07,
+  "UV_min_Vgs_after_return_min_V": 1.554370304399999,
+  "OV_gate_events": [
+    {
+      "assertion_ms": 7.063743932312002,
+      "release_ms": 7.081281789898003,
+      "J2_at_assert_V": 12.164648658417565,
+      "J2_at_release_V": 12.119692556526415,
+      "gate_peak_V": 12.03775098663,
+      "peak_pull_down_A": 0.03529204994445532,
+      "peak_LED_A": 0.01649980942486
+    },
+    {
+      "assertion_ms": 7.778470470671003,
+      "release_ms": 7.796108510898003,
+      "J2_at_assert_V": 12.164732033295424,
+      "J2_at_release_V": 12.119753074594978,
+      "gate_peak_V": 12.04662869562,
+      "peak_pull_down_A": 0.0351060157514766,
+      "peak_LED_A": 0.01635242607322
+    },
+    {
+      "assertion_ms": 8.452336998198003,
+      "release_ms": 8.469719632424002,
+      "J2_at_assert_V": 12.164706154581388,
+      "J2_at_release_V": 12.119620106729279,
+      "gate_peak_V": 12.05522921487,
+      "peak_pull_down_A": 0.03529946363365957,
+      "peak_LED_A": 0.01653215525146
+    },
+    {
+      "assertion_ms": 9.084181947241003,
+      "release_ms": 9.101721506036004,
+      "J2_at_assert_V": 12.164033250517313,
+      "J2_at_release_V": 12.119682956205907,
+      "gate_peak_V": 12.03678630334,
+      "peak_pull_down_A": 0.0344913025996851,
+      "peak_LED_A": 0.0158631098037
+    },
+    {
+      "assertion_ms": 9.697999206292003,
+      "release_ms": 9.715579186020003,
+      "J2_at_assert_V": 12.164823236318213,
+      "J2_at_release_V": 12.119651069090608,
+      "gate_peak_V": 12.04879707611,
+      "peak_pull_down_A": 0.03468231827952553,
+      "peak_LED_A": 0.01604434723353
+    },
+    {
+      "assertion_ms": 10.325101274436003,
+      "release_ms": 10.342457097534004,
+      "J2_at_assert_V": 12.164117594459464,
+      "J2_at_release_V": 12.11972566711083,
+      "gate_peak_V": 12.03688899726,
+      "peak_pull_down_A": 0.034344230524442555,
+      "peak_LED_A": 0.01582293797538
+    },
+    {
+      "assertion_ms": 10.943961017378005,
+      "release_ms": 10.961563850096002,
+      "J2_at_assert_V": 12.1642185629121,
+      "J2_at_release_V": 12.119734540752336,
+      "gate_peak_V": 12.04092175674,
+      "peak_pull_down_A": 0.03449130779598723,
+      "peak_LED_A": 0.0159137449247
+    }
+  ]
+}

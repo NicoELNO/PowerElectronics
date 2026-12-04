@@ -1,0 +1,12 @@
+{
+  "last": 0.0008,
+  "event_margin": 0.305536,
+  "event_current": 4.86051,
+  "event_primary": 1.97711,
+  "event_fault": 0.0,
+  "entire_trip_margin": 0.111457,
+  "entire_choke_peak": 6.7571,
+  "j1mean": 50.017,
+  "bridge_mean": 49.9652,
+  "event_voltage": 11.4183
+}

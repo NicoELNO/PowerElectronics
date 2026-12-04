@@ -1,0 +1,96 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | stage 50v
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 119259
+end_time = 8.000000000000e-04
+d1pk                =  5.44508e+01 at=  7.65191e-04
+d2pk                =  5.44507e+01 at=  7.50191e-04
+q1pk                =  4.97616e+01 at=  7.18723e-04
+q2pk                =  5.03735e+01 at=  7.23732e-04
+q3pk                =  4.97613e+01 at=  7.63718e-04
+q4pk                =  5.03726e+01 at=  7.88730e-04
+mean_duty           =  7.18903e-01 from=  7.00000e-04 to=  8.00000e-04
+mean_j2             =  1.20315e+01 from=  7.00000e-04 to=  8.00000e-04
+mid_j2              =  1.20366e+01 from=  6.00000e-04 to=  7.00000e-04
+ripple_j2           =  8.06313e-03 from=  7.00000e-04 to=  8.00000e-04
+mean_j1             =  5.00009e+01 from=  7.00000e-04 to=  8.00000e-04
+mean_bus            =  4.99238e+01 from=  7.00000e-04 to=  8.00000e-04
+mean_il             =  4.89863e+00 from=  7.00000e-04 to=  8.00000e-04
+ripple_il           =  1.40212e+00 from=  7.00000e-04 to=  8.00000e-04
+isource             =  -1.32346e+00 from=  7.00000e-04 to=  8.00000e-04
+ploss_bypass        =  1.21145e-02 from=  7.00000e-04 to=  8.00000e-04
+catch_vpk           =  4.30038e-03 at=  5.63816e-04
+catch_ipk           =  2.92534e-04 at=  5.63811e-04
+catch_imin          =  -2.89734e-04 at=  5.63820e-04
+eng_lcon_winding_vrms=  2.62124e-03 from=  7.00000e-04 to=  8.00000e-04
+eng_imag_min        =  -1.73637e-01 at=  7.28842e-04
+eng_imag_max        =  1.73705e-01 at=  7.53842e-04
+eng_imag_rms        =  1.23249e-01 from=  7.00000e-04 to=  8.00000e-04
+eng_imag_avg        =  -7.30956e-05 from=  7.00000e-04 to=  8.00000e-04
+eng_ipri_min        =  -2.18512e+00 at=  7.95152e-04
+eng_ipri_max        =  2.18321e+00 at=  7.80152e-04
+eng_ipri_rms        =  1.56401e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_ipri_avg        =  -3.59541e-05 from=  7.00000e-04 to=  8.00000e-04
+eng_isec1_min       =  -3.87451e-01 at=  7.65144e-04
+eng_isec1_max       =  5.56698e+00 at=  7.83772e-04
+eng_isec1_rms       =  3.28389e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_isec1_avg       =  2.44936e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_isec2_min       =  -3.87099e-01 at=  7.50144e-04
+eng_isec2_max       =  5.57109e+00 at=  7.98771e-04
+eng_isec2_rms       =  3.28406e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_isec2_avg       =  2.44926e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_j1_source_w     =  6.62093e+01 from=  7.00000e-04 to=  8.00000e-04
+eng_connector_w     =  6.61743e+01 from=  7.00000e-04 to=  8.00000e-04
+eng_output_w        =  6.01574e+01 from=  7.00000e-04 to=  8.00000e-04
+eng_vp_vs           =  1.97888e-07 from=  7.00000e-04 to=  8.00000e-04
+eng_vpp_vs          =  1.80408e-03 from=  7.00000e-04 to=  8.00000e-04
+eng_vpn_vs          =  -1.80388e-03 from=  7.00000e-04 to=  8.00000e-04
+eng_d1_peak_reverse_v=  5.44508e+01 at=  7.65191e-04
+eng_d1_loss_w       =  1.76766e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_d2_peak_reverse_v=  5.44507e+01 at=  7.50191e-04
+eng_d2_loss_w       =  1.76762e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_bridge_gate_driver_j7_w=  3.96751e-01 from=  7.00000e-04 to=  8.00000e-04
+eng_q1_physical_lead_v=  4.96278e+01 at=  7.68723e-04
+eng_q1_die_v        =  4.97616e+01 at=  7.18723e-04
+eng_q1_die_w        =  2.13673e-01 from=  7.00000e-04 to=  8.00000e-04
+eng_q1_rms_a        =  1.09527e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_q2_physical_lead_v=  5.01558e+01 at=  7.23732e-04
+eng_q2_die_v        =  5.03735e+01 at=  7.23732e-04
+eng_q2_die_w        =  1.67053e-01 from=  7.00000e-04 to=  8.00000e-04
+eng_q2_rms_a        =  1.09408e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_q3_physical_lead_v=  4.96275e+01 at=  7.63718e-04
+eng_q3_die_v        =  4.97613e+01 at=  7.63718e-04
+eng_q3_die_w        =  2.12708e-01 from=  7.00000e-04 to=  8.00000e-04
+eng_q3_rms_a        =  1.09543e+00 from=  7.00000e-04 to=  8.00000e-04
+eng_q4_physical_lead_v=  5.01553e+01 at=  7.88730e-04
+eng_q4_die_v        =  5.03726e+01 at=  7.88730e-04
+eng_q4_die_w        =  1.67876e-01 from=  7.00000e-04 to=  8.00000e-04
+eng_q4_rms_a        =  1.09394e+00 from=  7.00000e-04 to=  8.00000e-04
+controller_ref5_w   =  1.55033e-02 from=  7.00000e-04 to=  8.00000e-04
+secondary_rf3_w     =  2.03320e-01 from=  7.00000e-04 to=  8.00000e-04
+servo_v_mean        =  2.63096e+00 from=  7.00000e-04 to=  8.00000e-04
+cap_c3_rms_a        =  7.17539e-02 from=  7.00000e-04 to=  8.00000e-04
+cap_bulk1_rms_a     =  8.72197e-02 from=  7.00000e-04 to=  8.00000e-04
+cap_bulk2_rms_a     =  8.72197e-02 from=  7.00000e-04 to=  8.00000e-04
+cap_bulk3_rms_a     =  8.72197e-02 from=  7.00000e-04 to=  8.00000e-04
+cap_bulk4_rms_a     =  8.72197e-02 from=  7.00000e-04 to=  8.00000e-04
+logic_pulldowns_a   =  1.31667e-02 from=  7.00000e-04 to=  8.00000e-04
+raw_rms_v           =  4.99971e+01 from=  7.00000e-04 to=  8.00000e-04
+pa_rms_v            =  4.99430e+01 from=  7.00000e-04 to=  8.00000e-04
+output_bank_start   =  1.73072e-01
+output_bank_end     =  1.72925e-01
+output_bank_watts = -1.4690000000003e+00
+other_storage_start =  1.64143e-01
+other_storage_end   =  1.64152e-01
+other_storage_watts = 9.39999999999275e-02
+ngspice-47 done

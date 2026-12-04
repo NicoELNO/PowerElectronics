@@ -1,0 +1,563 @@
+Layout E field-current sensitivity, fitted SS14; A_125_2_2_2_mirror
+* Layout E board SHA256 be2a5f1cc2c45de0c1f10b4ce95a5a583060db8d5945c1b02184c35a0d61c433
+.model NF200 VDMOS(Vto=2 Kp=22 Rd=18m Rs=18m Rg=0 Rds=1e9
++ Cgs=2422p Cgdmin=78p Cgdmax=2.7n A=2 Cjo=2.20n M=.5 Vj=1
++ Is=1u N=1.5 Rb=.01 Tt=220n Bv=200)
+.model BAT D(Is=150n N=1.1 Rs=2.5 Cjo=10p Vj=.5 M=.35 Tt=1n Eg=.69)
+
+* The input source/ceramics use the same values as the archived bridge replay.
+Vinput term c1n 60
+Rline term term2 20m
+Lline term2 bus 100n
+Rcin bus ci 84m
+Cbulk ci c1n 100u ic=60
+Rc5 c5p ce5 10m
+Lc5 ce5 ci5 1n
+Cc5 ci5 c5n 200n ic=60
+Rc6 c6p ce6 10m
+Lc6 ce6 ci6 1n
+Cc6 ci6 c6n 200n ic=60
+Rsh rsh 0 0.1
+* Layout E extracted copper. Series groups are projected as Q L Q^T and Q R Q^T.
+LpcV5 bus inV5 26.26455004n
+RlkV5 bus inV5 1meg
+VcsV5 inV5 rV5 0
+HrV5_V5 rV5 rV5x0 VcsV5 0.00791010588
+HrV5_V6 rV5x0 rV5x1 VcsV6 0.00644910762
+HrV5_V1 rV5x1 rV5x5 VcsV1 0.00715861777
+HrV5_F1 rV5x5 rV5x10 VcsF1 0.000217447102
+HrV5_Z1 rV5x10 rV5x11 VcsZ1 -0.000363370973
+RlinkV5 rV5x11 c5p 1u
+LpcV6 bus inV6 27.15202729n
+RlkV6 bus inV6 1meg
+VcsV6 inV6 rV6 0
+HrV6_V5 rV6 rV6x0 VcsV5 0.00644910762
+HrV6_V6 rV6x0 rV6x1 VcsV6 0.00825610333
+HrV6_V1 rV6x1 rV6x5 VcsV1 0.0062807838
+HrV6_F1 rV6x5 rV6x10 VcsF1 0.00019421569
+HrV6_Z1 rV6x10 rV6x11 VcsZ1 -0.000320944645
+RlinkV6 rV6x11 c6p 1u
+KcV6_V5 LpcV6 LpcV5 0.77865489
+LpcG5 0 inG5 22.74787544n
+RlkG5 0 inG5 1meg
+VcsG5 inG5 rG5 0
+HrG5_G5 rG5 rG5x2 VcsG5 0.0053597198
+HrG5_G6 rG5x2 rG5x3 VcsG6 0.00301516654
+HrG5_G1 rG5x3 rG5x4 VcsG1 0.00166449154
+RlinkG5 rG5x4 c5n 1u
+KcG5_V5 LpcG5 LpcV5 0.41136605
+KcG5_V6 LpcG5 LpcV6 0.13481973
+LpcG6 0 inG6 15.55492623n
+RlkG6 0 inG6 1meg
+VcsG6 inG6 rG6 0
+HrG6_G5 rG6 rG6x2 VcsG5 0.00301516654
+HrG6_G6 rG6x2 rG6x3 VcsG6 0.00304235599
+HrG6_G1 rG6x3 rG6x4 VcsG1 0.00166453143
+RlinkG6 rG6x4 c6n 1u
+KcG6_V5 LpcG6 LpcV5 0.26263703
+KcG6_V6 LpcG6 LpcV6 0.41529811
+KcG6_G5 LpcG6 LpcG5 0.66796348
+LpcG1 0 inG1 16.67713772n
+RlkG1 0 inG1 1meg
+VcsG1 inG1 rG1 0
+HrG1_G5 rG1 rG1x2 VcsG5 0.00166449154
+HrG1_G6 rG1x2 rG1x3 VcsG6 0.00166453143
+HrG1_G1 rG1x3 rG1x4 VcsG1 0.00243967459
+RlinkG1 rG1x4 c1n 1u
+KcG1_V5 LpcG1 LpcV5 -0.43579233
+KcG1_V6 LpcG1 LpcV6 -0.53750784
+KcG1_G5 LpcG1 LpcG5 0.29210705
+KcG1_G6 LpcG1 LpcG6 0.21991684
+LpcV1 bus inV1 24.31351444n
+RlkV1 bus inV1 1meg
+VcsV1 inV1 rV1 0
+HrV1_V5 rV1 rV1x0 VcsV5 0.00715861777
+HrV1_V6 rV1x0 rV1x1 VcsV6 0.0062807838
+HrV1_V1 rV1x1 rV1x5 VcsV1 0.00755711212
+HrV1_F1 rV1x5 rV1x10 VcsF1 0.000429504614
+HrV1_Z1 rV1x10 rV1x11 VcsZ1 -0.000600688366
+RlinkV1 rV1x11 hd 1u
+KcV1_V5 LpcV1 LpcV5 0.96706452
+KcV1_V6 LpcV1 LpcV6 0.74892329
+KcV1_G5 LpcV1 LpcG5 0.3961063
+KcV1_G6 LpcV1 LpcG6 0.236935
+KcV1_G1 LpcV1 LpcG1 -0.41943815
+LpcA1 hs inA1 31.39378129n
+RlkA1 hs inA1 1meg
+VcsA1 inA1 rA1 0
+HrA1_A1 rA1 rA1x6 VcsA1 0.0120871384
+HrA1_A2 rA1x6 rA1x7 VcsA2 -0.0119756813
+HrA1_F1 rA1x7 rA1x10 VcsF1 5.01795517e-05
+HrA1_Z1 rA1x10 rA1x11 VcsZ1 -1.6316495e-05
+HrA1_H1 rA1x11 rA1x12 VcsH1 0.000150043838
+HrA1_F2 rA1x12 rA1x16 VcsF2 2.16944349e-06
+HrA1_Z2 rA1x16 rA1x17 VcsZ2 -6.92277498e-05
+RlinkA1 rA1x17 sw 1u
+KcA1_V5 LpcA1 LpcV5 -0.14425923
+KcA1_V6 LpcA1 LpcV6 0.11100585
+KcA1_G5 LpcA1 LpcG5 0.00072080135
+KcA1_G6 LpcA1 LpcG6 0.33934273
+KcA1_G1 LpcA1 LpcG1 0.072135695
+KcA1_V1 LpcA1 LpcV1 -0.1709982
+LpcA2 sw inA2 31.11413546n
+RlkA2 sw inA2 1meg
+VcsA2 inA2 rA2 0
+HrA2_A1 rA2 rA2x6 VcsA1 -0.0119756813
+HrA2_A2 rA2x6 rA2x7 VcsA2 0.013900188
+HrA2_F1 rA2x7 rA2x10 VcsF1 -2.36255776e-06
+HrA2_Z1 rA2x10 rA2x11 VcsZ1 -3.32623378e-07
+HrA2_H1 rA2x11 rA2x12 VcsH1 -2.61211027e-05
+HrA2_F2 rA2x12 rA2x16 VcsF2 0.000468017604
+HrA2_Z2 rA2x16 rA2x17 VcsZ2 -0.00180119913
+RlinkA2 rA2x17 ld 1u
+KcA2_V5 LpcA2 LpcV5 0.25764276
+KcA2_V6 LpcA2 LpcV6 0.048319708
+KcA2_G5 LpcA2 LpcG5 0.056810867
+KcA2_G6 LpcA2 LpcG6 -0.22294046
+KcA2_G1 LpcA2 LpcG1 -0.16234561
+KcA2_V1 LpcA2 LpcV1 0.25994407
+KcA2_A1 LpcA2 LpcA1 -0.88705558
+LpcS2 ls inS2 2.71754678n
+RlkS2 ls inS2 1meg
+VcsS2 inS2 rS2 0
+HrS2_S2 rS2 rS2x8 VcsS2 0.00112499361
+HrS2_F2 rS2x8 rS2x16 VcsF2 0.000123871172
+HrS2_Z2 rS2x16 rS2x17 VcsZ2 -5.94491948e-06
+HrS2_H2 rS2x17 rS2x18 VcsH2 5.94491948e-06
+RlinkS2 rS2x18 rsh 1u
+KcS2_V5 LpcS2 LpcV5 -0.36135126
+KcS2_V6 LpcS2 LpcV6 -0.26737089
+KcS2_G5 LpcS2 LpcG5 -0.26443571
+KcS2_G6 LpcS2 LpcG6 -0.19726064
+KcS2_G1 LpcS2 LpcG1 0.1106921
+KcS2_V1 LpcS2 LpcV1 -0.36079428
+KcS2_A1 LpcS2 LpcA1 0.25143781
+KcS2_A2 LpcS2 LpcA2 -0.30604187
+LpcX1 sbh inX1 1.26836776n
+RlkX1 sbh inX1 1meg
+VcsX1 inX1 rX1 0
+HrX1_X1 rX1 rX1x9 VcsX1 0.000408090902
+RlinkX1 rX1x9 blkpadh 1u
+KcX1_V5 LpcX1 LpcV5 -0.30687311
+KcX1_V6 LpcX1 LpcV6 -0.21471262
+KcX1_G5 LpcX1 LpcG5 -0.21365283
+KcX1_G6 LpcX1 LpcG6 -0.15734579
+KcX1_G1 LpcX1 LpcG1 0.13451211
+KcX1_V1 LpcX1 LpcV1 -0.25227404
+KcX1_A1 LpcX1 LpcA1 -0.017104961
+KcX1_A2 LpcX1 LpcA2 -0.10386128
+KcX1_S2 LpcX1 LpcS2 0.10141477
+LpcF1 hs inF1 3.62799696n
+RlkF1 hs inF1 1meg
+VcsF1 inF1 rF1 0
+HrF1_V5 rF1 rF1x0 VcsV5 0.000217447102
+HrF1_V6 rF1x0 rF1x1 VcsV6 0.00019421569
+HrF1_V1 rF1x1 rF1x5 VcsV1 0.000429504614
+HrF1_A1 rF1x5 rF1x6 VcsA1 5.01795517e-05
+HrF1_A2 rF1x6 rF1x7 VcsA2 -2.36255776e-06
+HrF1_F1 rF1x7 rF1x10 VcsF1 0.0014708926
+HrF1_Z1 rF1x10 rF1x11 VcsZ1 -0.000800937868
+HrF1_H1 rF1x11 rF1x12 VcsH1 3.87248213e-05
+HrF1_F2 rF1x12 rF1x16 VcsF2 6.55374298e-07
+HrF1_Z2 rF1x16 rF1x17 VcsZ2 -2.69080643e-05
+RlinkF1 rF1x17 bypadh 1u
+KcF1_V5 LpcF1 LpcV5 0.44188566
+KcF1_V6 LpcF1 LpcV6 0.30245894
+KcF1_G5 LpcF1 LpcG5 0.25427894
+KcF1_G6 LpcF1 LpcG6 0.15748913
+KcF1_G1 LpcF1 LpcG1 -0.16085051
+KcF1_V1 LpcF1 LpcV1 0.45914532
+KcF1_A1 LpcF1 LpcA1 -0.05798731
+KcF1_A2 LpcF1 LpcA2 0.17139454
+KcF1_S2 LpcF1 LpcS2 -0.1566973
+KcF1_X1 LpcF1 LpcX1 -0.37276999
+LpcZ1 hd inZ1 16.32864766n
+RlkZ1 hd inZ1 1meg
+VcsZ1 inZ1 rZ1 0
+HrZ1_V5 rZ1 rZ1x0 VcsV5 -0.000363370973
+HrZ1_V6 rZ1x0 rZ1x1 VcsV6 -0.000320944645
+HrZ1_V1 rZ1x1 rZ1x5 VcsV1 -0.000600688366
+HrZ1_A1 rZ1x5 rZ1x6 VcsA1 -1.6316495e-05
+HrZ1_A2 rZ1x6 rZ1x7 VcsA2 -3.32623378e-07
+HrZ1_F1 rZ1x7 rZ1x10 VcsF1 -0.000800937868
+HrZ1_Z1 rZ1x10 rZ1x11 VcsZ1 0.0218141583
+HrZ1_H1 rZ1x11 rZ1x12 VcsH1 -9.6699133e-06
+HrZ1_F2 rZ1x12 rZ1x16 VcsF2 -3.46429836e-07
+HrZ1_Z2 rZ1x16 rZ1x17 VcsZ2 1.62248708e-05
+RlinkZ1 rZ1x17 rcpadh 1u
+KcZ1_V5 LpcZ1 LpcV5 -0.38675241
+KcZ1_V6 LpcZ1 LpcV6 -0.26902408
+KcZ1_G5 LpcZ1 LpcG5 -0.24378295
+KcZ1_G6 LpcZ1 LpcG6 -0.16556328
+KcZ1_G1 LpcZ1 LpcG1 0.16819179
+KcZ1_V1 LpcZ1 LpcV1 -0.39227146
+KcZ1_A1 LpcZ1 LpcA1 0.023995304
+KcZ1_A2 LpcZ1 LpcA2 -0.1117753
+KcZ1_S2 LpcZ1 LpcS2 0.12714453
+KcZ1_X1 LpcZ1 LpcX1 0.27783156
+KcZ1_F1 LpcZ1 LpcF1 -0.56034009
+LpcH1 hs inH1 1.20059305n
+RlkH1 hs inH1 1meg
+VcsH1 inH1 rH1 0
+HrH1_A1 rH1 rH1x6 VcsA1 0.000150043838
+HrH1_A2 rH1x6 rH1x7 VcsA2 -2.61211027e-05
+HrH1_F1 rH1x7 rH1x10 VcsF1 3.87248213e-05
+HrH1_Z1 rH1x10 rH1x11 VcsZ1 -9.6699133e-06
+HrH1_H1 rH1x11 rH1x12 VcsH1 0.0015945534
+HrH1_F2 rH1x12 rH1x16 VcsF2 1.65698127e-06
+HrH1_Z2 rH1x16 rH1x17 VcsZ2 -5.21861306e-05
+RlinkH1 rH1x17 drhret 1u
+KcH1_V5 LpcH1 LpcV5 0.13408036
+KcH1_V6 LpcH1 LpcV6 0.1625692
+KcH1_G5 LpcH1 LpcG5 0.06348706
+KcH1_G6 LpcH1 LpcG6 0.10833111
+KcH1_G1 LpcH1 LpcG1 -0.10537561
+KcH1_V1 LpcH1 LpcV1 0.11530056
+KcH1_A1 LpcH1 LpcA1 0.13069795
+KcH1_A2 LpcH1 LpcA2 0.023096764
+KcH1_S2 LpcH1 LpcS2 -0.08393665
+KcH1_X1 LpcH1 LpcX1 -0.068536192
+KcH1_F1 LpcH1 LpcF1 0.12502751
+KcH1_Z1 LpcH1 LpcZ1 -0.096326492
+LpcO1 drvh inO1 11.00320893n
+RlkO1 drvh inO1 1meg
+VcsO1 inO1 rO1 0
+HrO1_O1 rO1 rO1x13 VcsO1 0.0109239203
+RlinkO1 rO1x13 drvouth 1u
+KcO1_V5 LpcO1 LpcV5 0.25249805
+KcO1_V6 LpcO1 LpcV6 0.11501084
+KcO1_G5 LpcO1 LpcG5 0.1723049
+KcO1_G6 LpcO1 LpcG6 0.054221518
+KcO1_G1 LpcO1 LpcG1 -0.057602895
+KcO1_V1 LpcO1 LpcV1 0.26284603
+KcO1_A1 LpcO1 LpcA1 -0.12959851
+KcO1_A2 LpcO1 LpcA2 0.12172042
+KcO1_S2 LpcO1 LpcS2 -0.078814701
+KcO1_X1 LpcO1 LpcX1 -0.14857071
+KcO1_F1 LpcO1 LpcF1 0.28507152
+KcO1_Z1 LpcO1 LpcZ1 -0.30009964
+KcO1_H1 LpcO1 LpcH1 -0.084526779
+LpcE1 gih inE1 2.25020169n
+RlkE1 gih inE1 1meg
+VcsE1 inE1 rE1 0
+HrE1_E1 rE1 rE1x14 VcsE1 0.00301172199
+RlinkE1 rE1x14 hg 1u
+KcE1_V5 LpcE1 LpcV5 0.029396812
+KcE1_V6 LpcE1 LpcV6 0.068601271
+KcE1_G5 LpcE1 LpcG5 -0.011781648
+KcE1_G6 LpcE1 LpcG6 0.029225222
+KcE1_G1 LpcE1 LpcG1 -0.036969771
+KcE1_V1 LpcE1 LpcV1 0.024219747
+KcE1_A1 LpcE1 LpcA1 0.058084844
+KcE1_A2 LpcE1 LpcA2 -0.023074315
+KcE1_S2 LpcE1 LpcS2 0.0025217526
+KcE1_X1 LpcE1 LpcX1 -0.050745136
+KcE1_F1 LpcE1 LpcF1 0.071004359
+KcE1_Z1 LpcE1 LpcZ1 -0.047831552
+KcE1_H1 LpcE1 LpcH1 0.036988873
+KcE1_O1 LpcE1 LpcO1 -0.069700708
+LpcX2 sbl inX2 1.25346857n
+RlkX2 sbl inX2 1meg
+VcsX2 inX2 rX2 0
+HrX2_X2 rX2 rX2x15 VcsX2 0.000390065023
+RlinkX2 rX2x15 blkpadl 1u
+KcX2_V5 LpcX2 LpcV5 -0.25407531
+KcX2_V6 LpcX2 LpcV6 -0.21795261
+KcX2_G5 LpcX2 LpcG5 -0.19443321
+KcX2_G6 LpcX2 LpcG6 -0.17466526
+KcX2_G1 LpcX2 LpcG1 0.065000432
+KcX2_V1 LpcX2 LpcV1 -0.2256639
+KcX2_A1 LpcX2 LpcA1 -0.03363503
+KcX2_A2 LpcX2 LpcA2 -0.13042447
+KcX2_S2 LpcX2 LpcS2 0.10879679
+KcX2_X1 LpcX2 LpcX1 0.17882471
+KcX2_F1 LpcX2 LpcF1 -0.17525972
+KcX2_Z1 LpcX2 LpcZ1 0.14332749
+KcX2_H1 LpcX2 LpcH1 -0.064530269
+KcX2_O1 LpcX2 LpcO1 -0.077086224
+KcX2_E1 LpcX2 LpcE1 -0.01897907
+LpcF2 ls inF2 3.33263751n
+RlkF2 ls inF2 1meg
+VcsF2 inF2 rF2 0
+HrF2_A1 rF2 rF2x6 VcsA1 2.16944349e-06
+HrF2_A2 rF2x6 rF2x7 VcsA2 0.000468017604
+HrF2_S2 rF2x7 rF2x8 VcsS2 0.000123871172
+HrF2_F1 rF2x8 rF2x10 VcsF1 6.55374298e-07
+HrF2_Z1 rF2x10 rF2x11 VcsZ1 -3.46429836e-07
+HrF2_H1 rF2x11 rF2x12 VcsH1 1.65698127e-06
+HrF2_F2 rF2x12 rF2x16 VcsF2 0.00148495259
+HrF2_Z2 rF2x16 rF2x17 VcsZ2 -0.000528107543
+HrF2_H2 rF2x17 rF2x18 VcsH2 5.53367132e-05
+RlinkF2 rF2x18 bypadl 1u
+KcF2_V5 LpcF2 LpcV5 0.33688035
+KcF2_V6 LpcF2 LpcV6 0.25615409
+KcF2_G5 LpcF2 LpcG5 0.25888407
+KcF2_G6 LpcF2 LpcG6 0.19980317
+KcF2_G1 LpcF2 LpcG1 -0.094880607
+KcF2_V1 LpcF2 LpcV1 0.31345037
+KcF2_A1 LpcF2 LpcA1 -0.095967271
+KcF2_A2 LpcF2 LpcA2 0.29573031
+KcF2_S2 LpcF2 LpcS2 -0.21172641
+KcF2_X1 LpcF2 LpcX1 -0.20621482
+KcF2_F1 LpcF2 LpcF1 0.23831727
+KcF2_Z1 LpcF2 LpcZ1 -0.18681799
+KcF2_H1 LpcF2 LpcH1 0.10145137
+KcF2_O1 LpcF2 LpcO1 0.11233154
+KcF2_E1 LpcF2 LpcE1 0.012134054
+KcF2_X2 LpcF2 LpcX2 -0.39444044
+LpcZ2 ld inZ2 16.80431838n
+RlkZ2 ld inZ2 1meg
+VcsZ2 inZ2 rZ2 0
+HrZ2_A1 rZ2 rZ2x6 VcsA1 -6.92277498e-05
+HrZ2_A2 rZ2x6 rZ2x7 VcsA2 -0.00180119913
+HrZ2_S2 rZ2x7 rZ2x8 VcsS2 -5.94491948e-06
+HrZ2_F1 rZ2x8 rZ2x10 VcsF1 -2.69080643e-05
+HrZ2_Z1 rZ2x10 rZ2x11 VcsZ1 1.62248708e-05
+HrZ2_H1 rZ2x11 rZ2x12 VcsH1 -5.21861306e-05
+HrZ2_F2 rZ2x12 rZ2x16 VcsF2 -0.000528107543
+HrZ2_Z2 rZ2x16 rZ2x17 VcsZ2 0.0241458468
+HrZ2_H2 rZ2x17 rZ2x18 VcsH2 -0.00267766725
+RlinkZ2 rZ2x18 rcpadl 1u
+KcZ2_V5 LpcZ2 LpcV5 -0.28231665
+KcZ2_V6 LpcZ2 LpcV6 -0.22960533
+KcZ2_G5 LpcZ2 LpcG5 -0.20683668
+KcZ2_G6 LpcZ2 LpcG6 -0.1744445
+KcZ2_G1 LpcZ2 LpcG1 0.10999312
+KcZ2_V1 LpcZ2 LpcV1 -0.25883968
+KcZ2_A1 LpcZ2 LpcA1 0.07502232
+KcZ2_A2 LpcZ2 LpcA2 -0.3168906
+KcZ2_S2 LpcZ2 LpcS2 0.18003694
+KcZ2_X1 LpcZ2 LpcX1 0.20796055
+KcZ2_F1 LpcZ2 LpcF1 -0.25076796
+KcZ2_Z1 LpcZ2 LpcZ1 0.18651063
+KcZ2_H1 LpcZ2 LpcH1 -0.12127364
+KcZ2_O1 LpcZ2 LpcO1 -0.10257007
+KcZ2_E1 LpcZ2 LpcE1 -0.017914349
+KcZ2_X2 LpcZ2 LpcX2 0.28078022
+KcZ2_F2 LpcZ2 LpcF2 -0.47967894
+LpcH2 ls inH2 3.37124810n
+RlkH2 ls inH2 1meg
+VcsH2 inH2 rH2 0
+HrH2_S2 rH2 rH2x8 VcsS2 5.94491948e-06
+HrH2_F2 rH2x8 rH2x16 VcsF2 5.53367132e-05
+HrH2_Z2 rH2x16 rH2x17 VcsZ2 -0.00267766725
+HrH2_H2 rH2x17 rH2x18 VcsH2 0.00448926713
+RlinkH2 rH2x18 drlret 1u
+KcH2_V5 LpcH2 LpcV5 0.10390818
+KcH2_V6 LpcH2 LpcV6 -0.034416108
+KcH2_G5 LpcH2 LpcG5 0.12489175
+KcH2_G6 LpcH2 LpcG6 -0.01951265
+KcH2_G1 LpcH2 LpcG1 0.029108457
+KcH2_V1 LpcH2 LpcV1 0.11838152
+KcH2_A1 LpcH2 LpcA1 -0.32883969
+KcH2_A2 LpcH2 LpcA2 0.25128038
+KcH2_S2 LpcH2 LpcS2 -0.10421876
+KcH2_X1 LpcH2 LpcX1 0.00065810062
+KcH2_F1 LpcH2 LpcF1 0.050144792
+KcH2_Z1 LpcH2 LpcZ1 -0.032941942
+KcH2_H1 LpcH2 LpcH1 -0.012700914
+KcH2_O1 LpcH2 LpcO1 0.077799137
+KcH2_E1 LpcH2 LpcE1 -0.040364031
+KcH2_X2 LpcH2 LpcX2 -0.0025176763
+KcH2_F2 LpcH2 LpcF2 0.17492867
+KcH2_Z2 LpcH2 LpcZ2 -0.2757288
+LpcO2 drvl inO2 26.72688730n
+RlkO2 drvl inO2 1meg
+VcsO2 inO2 rO2 0
+HrO2_O2 rO2 rO2x19 VcsO2 0.0392626957
+RlinkO2 rO2x19 drvoutl 1u
+KcO2_V5 LpcO2 LpcV5 0.18930097
+KcO2_V6 LpcO2 LpcV6 0.15773427
+KcO2_G5 LpcO2 LpcG5 0.15037517
+KcO2_G6 LpcO2 LpcG6 0.12888055
+KcO2_G1 LpcO2 LpcG1 -0.11934416
+KcO2_V1 LpcO2 LpcV1 0.16652156
+KcO2_A1 LpcO2 LpcA1 -0.0076570676
+KcO2_A2 LpcO2 LpcA2 0.063325329
+KcO2_S2 LpcO2 LpcS2 -0.031174764
+KcO2_X1 LpcO2 LpcX1 -0.16891783
+KcO2_F1 LpcO2 LpcF1 0.2165844
+KcO2_Z1 LpcO2 LpcZ1 -0.25260275
+KcO2_H1 LpcO2 LpcH1 0.023143549
+KcO2_O1 LpcO2 LpcO1 0.15602731
+KcO2_E1 LpcO2 LpcE1 0.032007875
+KcO2_X2 LpcO2 LpcX2 -0.088618679
+KcO2_F2 LpcO2 LpcF2 0.097174058
+KcO2_Z2 LpcO2 LpcZ2 -0.089050677
+KcO2_H2 LpcO2 LpcH2 -0.00056078752
+LpcE2 gil inE2 3.27721140n
+RlkE2 gil inE2 1meg
+VcsE2 inE2 rE2 0
+HrE2_E2 rE2 rE2x20 VcsE2 0.00527516051
+RlinkE2 rE2x20 lg 1u
+KcE2_V5 LpcE2 LpcV5 -0.14790862
+KcE2_V6 LpcE2 LpcV6 -0.0059705996
+KcE2_G5 LpcE2 LpcG5 -0.15248659
+KcE2_G6 LpcE2 LpcG6 -0.018548433
+KcE2_G1 LpcE2 LpcG1 -0.0031218415
+KcE2_V1 LpcE2 LpcV1 -0.13184191
+KcE2_A1 LpcE2 LpcA1 0.058876999
+KcE2_A2 LpcE2 LpcA2 -0.064277687
+KcE2_S2 LpcE2 LpcS2 0.05069114
+KcE2_X1 LpcE2 LpcX1 0.11844133
+KcE2_F1 LpcE2 LpcF1 -0.10930184
+KcE2_Z1 LpcE2 LpcZ1 0.08578808
+KcE2_H1 LpcE2 LpcH1 -0.0069481517
+KcE2_O1 LpcE2 LpcO1 -0.077148518
+KcE2_E1 LpcE2 LpcE1 0.019566944
+KcE2_X2 LpcE2 LpcX2 0.08401489
+KcE2_F2 LpcE2 LpcF2 -0.08706525
+KcE2_Z2 LpcE2 LpcZ2 0.059221733
+KcE2_H2 LpcE2 LpcH2 -0.052897231
+KcE2_O2 LpcE2 LpcO2 -0.014737148
+* 100 uH double-pulse fixture; approx 4 us at 60 V gives 2.4 A.
+Lload sw lmid 70u
+Rw lmid c1n 40m
+.include SS14.lib
+Vlo liinput ls 0
+Vhi hiinput ls PWL(0 0 0.1u 0 0.104u 13 4.1u 13 4.104u 0 4.55u 0 4.554u 13 5.05u 13 5.054u 0)
+Vddsrc va ls 13
+Rdd va aux 1
+Cdd aux drlret 4.8u ic=13
+Cboot hb drhret 330n ic=12
+Lbext aux xbext 1n
+Xbext xbext hb ss2h10
+Rhi hiinput hi 33
+Rli liinput li 33
+* Established bus and precharged bootstrap before the observed pulse.
+.include UCC27211_combined.lib
+Xdrive hb hi drvh drhret li drvl aux drlret UCC27211
+Lcoh drvh cxh .6n
+Rcoh cxh ckh .2
+Ccoh ckh drhret 680p
+Ronh drvouth gxh 68
+Roffh gxh offh 6.8
+Xoffh offh drvouth ss14
+Rrouteh gxh gih 0.5
+
+Rgsh hg sbh 10k
+Ldh hd ddh 6n
+Lsh dsh sbh 10n
+Lgh hg dgh 12n
+Mfeth ddh dgh dsh NF200 temp=125
+Cdeltah ddh dsh 1e-06p
+
+Lcol drvl cxl .6n
+Rcol cxl ckl .2
+Ccol ckl drlret 680p
+Ronl drvoutl gxl 68
+Roffl gxl offl 6.8
+Xoffl offl drvoutl ss14
+Rroutel gxl gil 0.5
+
+Rgsl lg sbl 10k
+Ldl ld ddl 6n
+Lsl dsl sbl 10n
+Lgl lg dgl 12n
+Mfetl ddl dgl dsl NF200 temp=125
+Cdeltal ddl dsl 1e-06p
+Cdamp0 bus 0 1.0p
+Cdamp1 sw 0 1.0p
+Cdamp2 hd 0 1.0p
+Cdamp3 hs 0 1.0p
+Cdamp4 ld 0 1.0p
+Cdamp5 ls 0 1.0p
+Cdamp6 drvl 0 1.0p
+Cdamp7 drvh 0 1.0p
+Cdamp8 hg 0 1.0p
+Cdamp9 lg 0 1.0p
+Cdamp10 ddh 0 1.0p
+Cdamp11 dsh 0 1.0p
+Cdamp12 dsl 0 1.0p
+Cdamp13 ddl 0 1.0p
+Cdamp14 dgl 0 1.0p
+Cdamp15 dgh 0 1.0p
+Lrch rcpadh snub_r_h 2n
+Rrch snub_r_h snub_c_h 4.65
+Crch snub_c_h hs 446.5p
+Lrcl rcpadl snub_r_l 2n
+Rrcl snub_r_l snub_c_l 4.65
+Crcl snub_c_l ls 446.5p
+**********************************
+* Copyright:                     *
+*   Thomatronik GmbH, Germany    *
+*   info@thomatronik.de          *
+**********************************
+*   PSPICE
+.subckt ss2h10 1 2
+ddio 1 2 legd
+dgr 1 2 grd
+.model legd d is = 3.0916E-007 n = 1.4924 rs = 0.0466342
++ eg = 0.806208 xti = 4.96196 tnom=27
++ cjo = 1.71464E-010 vj = 0.700118 m = 0.47949 fc = 0.5
++ tt = 2.4663E-014 bv = 110 ibv = 100 af = 1 kf = 0
+.model grd d is = 1.00018E-018 n = 0.700437 rs = 0.0174053
++ eg = 0.985054 xti = 4 tnom=27
+.ends
+
+Lcatch drlret xcc 2n
+Xcatch xcc drhret ss2h10
+.subckt STPS10200SF 1 2 3
+r1 1 13 0.1E-3
+r2 3 13 0.1E-3
+d1 13 2 dx
+.model dx	D(IS=1.8718E-6 N=1.5449 RS=2.7293E-3 IKF=.13655 CJO=685.15E-12 M=.46905
++ VJ=.53079 ISR=100.00E-12 FC=0.5 TT=0 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=TO-220AB	Delivery= Tube
+.ends
+.subckt body200 A K
+Xorg A K A STPS10200SF
+.ends body200
+
+Lbypassh bypadh nbyh 2n
+Xbyh nbyh hd COURSEFREE
+Lseriesh blkpadh midbh 2n
+Xblockh midbh midbh hs STPS30L30CG
+
+Lbypassl bypadl nbyl 2n
+Xbyl nbyl ld COURSEFREE
+Lseriesl blkpadl midbl 2n
+Xblockl midbl midbl ls STPS30L30CG
+.subckt STPS20L15G 3 4
+d1 3 4 dx
+.model dx	D(IS=200.00E-6 N=.7094 RS=3.6893E-3 IKF=.11957 EG=.69 XTI=2 TT=0
++			  CJO=4.7009E-9 M=.50334 VJ=.37311 ISR=203.63E-6 FC=0.5 NR=4.9950 )
+
+*	STMicroelectronics	case=D?PAK   Delivery= Tube
+.ends
+
+* ST original D2PAK dual and PSMC with the package anodes tied.
+.subckt STPS30L30CG  1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=12.834E-6 N=1.0148 RS=4.6908E-3 IKF=1.0000E3 CJO=4.1712E-9 M=.49682
++ 			VJ=.40871 ISR=17.524E-6 NR=4.9950 TT=0 FC=0.5 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=D²PAK       Delivery = Tube
+.ends
+.MODEL STPS10M120SF D
++ IS=55.510E-9 N=1.0660 RS=10.785E-3 IKF=.22351 CJO=992.61E-12 M=.50236
++ VJ=.63956 ISR=61.186E-9 NR=4.9950 TT=0 EG=.69 XTI=2 FC=0.5
+
+.subckt COURSEFREE A K
+Dwhole A K STPS10M120SF
+.ends COURSEFREE
+
+.temp 100
+.options reltol=0.0005 vntol=1e-6 abstol=1e-8 chgtol=1e-12 gmin=1e-11 rshunt=1e10 itl1=1000 itl4=300 method=gear maxord=2 bypass=0 trtol=2
+
+.save v(hd) v(hs) v(ld) v(ls) v(sbh) v(sbl) v(nbyh) v(nbyl) v(midbh) v(midbl)
++ v(hb) v(aux) v(drvh) v(drvl) v(hi) v(li) v(ddh) v(dsh) v(ddl) v(dsl) v(dgh) v(dgl) v(hg) v(lg) i(ldh) i(ldl) i(lbypassh) i(lbypassl) i(lseriesh) i(lseriesl) @mfeth[idio] @mfetl[idio] @mfeth[qdio] @mfetl[qdio] i(lload)
+.save v(drhret) v(drlret)
+.tran 25p 5.65u 3.90u 25p uic
+.control
+run
+let end_time=time[length(time)-1]
+print end_time
+set wr_singlescale
+set numdgt=14
+wrdata traces.dat v(ddh,dsh) v(ddl,dsl) v(hd,sbh) v(ld,sbl) v(dgh,dsh) v(dgl,dsl) v(hg,sbh) v(lg,sbl) v(hs,midbh) v(ls,midbl) v(hs,sbh) v(ls,sbl) v(hd,nbyh) v(ld,nbyl) i(lbypassh) i(lbypassl) i(lseriesh) i(lseriesl) @mfeth[idio] @mfetl[idio] @mfeth[qdio] @mfetl[qdio] i(lload) v(hs,ls) v(hb,hs) v(hb,ls) v(drvh,hs) v(drvh,hb) v(drvl,ls) v(drvl,aux) v(hi,ls) v(li,ls) v(drhret,drlret) v(hb,drhret) v(hb,drlret) v(aux,drlret)
+quit
+.endc
+.end

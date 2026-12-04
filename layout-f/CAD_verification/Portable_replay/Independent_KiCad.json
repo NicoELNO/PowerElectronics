@@ -1,0 +1,20 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "KiCad": "10.0.7",
+  "ERC": 0,
+  "DRC": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "numbered_lands": 726,
+  "logical_pin_nodes": 706,
+  "ignored_ERC_rules": [
+    "single_global_label",
+    "four_way_junction",
+    "simulation_model_issue",
+    "footprint_filter"
+  ],
+  "ignored_DRC_rules": [
+    "tuning_profile_track_geometries",
+    "footprint_filters_mismatch"
+  ]
+}

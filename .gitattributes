@@ -1,0 +1,11 @@
+# The released inputs, native projects and captured data have byte-level fingerprints.
+layout-f/** -text
+load-return-40V/** -text
+loop-replay/** -text
+plecs/** -text
+report-checks/** -text
+*.png binary
+*.pdf binary
+*.zip binary
+*.npz binary
+*.gz binary

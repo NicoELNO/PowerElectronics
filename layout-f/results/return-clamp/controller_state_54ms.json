@@ -1,0 +1,51 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "native_log_sha256": "9738a62eb9de5117aaf2281878774168b80646287c7a39213e7953e99fd378b9",
+  "source_deck_sha256": "29a6ba2c0a99b798862eff1d749b13bc7aed11f61da9ab4a78a4df5fdff59158",
+  "parent_initial_absolute_s": 0.049,
+  "time_absolute_s": 0.054,
+  "state_convention": "capacitor voltage is its first native node minus its second; Copto is volts at opto, numerically collector A",
+  "observed_J2_V": 12.01547522513824,
+  "observed_choke_A": 6.235638473045796,
+  "observed_latch_V": 0.0,
+  "states": {
+    "Cf1": -5.507179036509628,
+    "Cf2": 2.279259087609123,
+    "Ccmdadd1": 1.8958636702236855,
+    "Ccmdadd2": 2.277230175836017,
+    "Copto": 9.739707039789575e-07,
+    "Cacc_sense": 2.5090998642662434,
+    "Cacc_pole": 2.4909296321983505,
+    "Cacc_int": 0.01814539673879077,
+    "Cuvref": 2.498899147811,
+    "Covref": 2.5000972268755617,
+    "Covgs": 1.0212525251006245e-05,
+    "Covgd": -8.011403890250762,
+    "Covds": 8.011414102776012,
+    "Cuvgs": 3.163149304054261,
+    "Cuvgd": 3.9700898672821268,
+    "Cuvds": -0.8069405632278656,
+    "TL431_C18": -0.006877855024453851,
+    "TL431_C19": -0.00686029560791712,
+    "fbref": 2.491018302777296,
+    "fbk": 8.011413365320845,
+    "leda": 8.818354021571631,
+    "servo": 2.4909296321983505,
+    "led_current": 5.962401496219324e-06
+  },
+  "primary_reconstruction": {
+    "Cf2": 2.279380866575494,
+    "Ccmdadd1": 1.896088202656421,
+    "Ccmdadd2": 2.277375896066956,
+    "Cacc_sense": 2.5091000373607355,
+    "Cacc_pole": 2.490929974893904,
+    "Cacc_int": 0.018145228548716474
+  },
+  "operating_state_at_cut": {
+    "OV_gate_V": 1.0212525251006245e-05,
+    "UV_gate_source_V": 3.163149304054261,
+    "native_observed_VCOMMAND_V": 2.279380866575494,
+    "controller_replayed_VCOMMAND_V": 2.279259087609123,
+    "optical_LED_A": 5.962401496219324e-06
+  }
+}

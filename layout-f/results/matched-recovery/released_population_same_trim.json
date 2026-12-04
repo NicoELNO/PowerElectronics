@@ -1,0 +1,13 @@
+{
+  "original_board_sha256": "c641c32b68671b1446e3316c70263a86347bd5ae49520cbb8919dafe9c309da5",
+  "RF1_ohm": 38000.0,
+  "selected_RP1_ohm": 37999.5,
+  "nominal_components": {
+    "RF4_ohm": 1000,
+    "RF5_ohm": 1000,
+    "RF7_ohm": 82000,
+    "CF1_F": 8.2e-09,
+    "CF2_F": 4.7e-10,
+    "CP2_F": 1e-08
+  }
+}

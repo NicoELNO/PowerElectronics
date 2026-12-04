@@ -1,0 +1,452 @@
+Group 15 bridge Layout E | stage 50V
+* Layout E board SHA256 be2a5f1cc2c45de0c1f10b4ce95a5a583060db8d5945c1b02184c35a0d61c433
+* 100kHz bipolar bridge; comparator/latch decisions each 5us.
+* CLOSED VOLTAGE LOOP: TL431 + optical current feedback + current-mode controller.
+* Generic conduction models, no vendor IC/FET switching-charge/core model.
+Vinput terminal 0 50
+Rsense ret 0 0.1
+* Clock charges the latch capacitor for 20 ns; trip discharges it.
+* It holds its state after trip, preventing re-triggering before the next clock.
+Vclock clock 0 PULSE(0 5 0 .5n .5n 19n 5u)
+Vslot slot 0 PULSE(0 4.9998u 0 4.9998u .2n 0 5u)
+Vpol pol 0 PULSE(0 1 0 .5n .5n 4.9995u 10u)
+Bcmd cmd 0 V=max(0,min(.5,(V(vcommand)-1.388888889)/2.583333333))
+Bramp ramp 0 V=V(slot)*20000
+Rfilter ret filt 100
+Cfilter filt 0 820p
+* Normalized unity-gain amplifier pole; actual gain3 is algebraically cancelled.
+Eamp amp0 0 filt 0 1
+Ramp_amp amp0 amp 100
+Camp amp 0 1e-10
+Rilim amp ilim 100
+Cilim ilim 0 220p
+Btrip trip 0 V=2.5*(1+tanh(max(V(amp)+V(ramp)-V(cmd),V(ilim)-.3059)/.001))
+* RC threshold delay approximates comparator/driver propagation; not a vendor model.
+Rdelay trip delayed 100
+Cdelay delayed 0 7.21347520444e-10
+Cstate state 0 1p ic=0
+Rhold state 0 1e12
+Bstate 0 state I=(V(clock)/5*(5-V(state))-(1-V(clock)/5)*V(state)*max((1+tanh((V(delayed)-2.5)/.05))/2*(1+tanh((V(slot)-100n)/2n))/2,(1+tanh((V(slot)-4.85u)/2n))/2))/1000
+Bg14 g14ideal 0 V=2.5*(1+tanh((V(state)-2.5)/.05))*V(pol)*(1-tanh((V(slot)-4.85u)/2n))/2
+Bg23 g23ideal 0 V=2.5*(1+tanh((V(state)-2.5)/.05))*(1-V(pol))*(1-tanh((V(slot)-4.85u)/2n))/2
+Rg14 g14ideal g14 100
+Cg14 g14 0 5.04943264311e-10
+Rg23 g23ideal g23 100
+Cg23 g23 0 5.04943264311e-10
+Lpath1 bus lp1 2n
+Rpath1 lp1 vqp1 8m
+Vq1 vqp1 q1d 0
+Lpath2 a lp2 2n
+Rpath2 lp2 vqp2 8m
+Vq2 vqp2 q2d 0
+Lpath3 bus lp3 2n
+Rpath3 lp3 vqp3 8m
+Vq3 vqp3 q3d 0
+Lpath4 b lp4 2n
+Rpath4 lp4 vqp4 8m
+Vq4 vqp4 q4d 0
+.model NF200 VDMOS(Vto=3 Kp=22 Rd=18m Rs=18m Rg=0 Rds=1e9
++ Cgs=2422p Cgdmin=78p Cgdmax=2.7n A=2 Cjo=2.20n M=.5 Vj=1
++ Is=1u N=1.5 Rb=.01 Tt=100n Bv=200)
+.model BAT D(Is=150n N=1.1 Rs=2.5 Cjo=10p Vj=.5 M=.35 Tt=1n Eg=.69)
+
+**********************************
+* Copyright:                     *
+*   Thomatronik GmbH, Germany    *
+*   info@thomatronik.de          *
+**********************************
+*   PSPICE
+.subckt ss2h10 1 2
+ddio 1 2 legd
+dgr 1 2 grd
+.model legd d is = 3.0916E-007 n = 1.4924 rs = 0.0466342
++ eg = 0.806208 xti = 4.96196 tnom=27
++ cjo = 1.71464E-010 vj = 0.700118 m = 0.47949 fc = 0.5
++ tt = 2.4663E-014 bv = 110 ibv = 100 af = 1 kf = 0
+.model grd d is = 1.00018E-018 n = 0.700437 rs = 0.0174053
++ eg = 0.985054 xti = 4 tnom=27
+.ends
+
+Bpa pa 0 V=.15+2.57*v(g14)
+Bpb pb 0 V=.15+2.57*v(g23)
+Lgd1 ho1 gxcap1 .6n
+Rgd1 gxcap1 gccap1 .2
+Cgd1 gccap1 a 680p
+Lgd2 lo1 gxcap2 .6n
+Rgd2 gxcap2 gccap2 .2
+Cgd2 gccap2 ret 680p
+Lgd3 ho2 gxcap3 .6n
+Rgd3 gxcap3 gccap3 .2
+Cgd3 gccap3 b 680p
+Lgd4 lo2 gxcap4 .6n
+Rgd4 gxcap4 gccap4 .2
+Cgd4 gccap4 ret 680p
+Dpwm1 pb or1 BAT
+Dpre1 0 or1 BAT
+Ror1 or1 ret 680
+Cor1 or1 ret 10p
+Lnewboot1 aux1 xb1 1n
+Xnewboot1 xb1 hb1 ss2h10
+Dpwm2 pa or2 BAT
+Dpre2 0 or2 BAT
+Ror2 or2 ret 680
+Cor2 or2 ret 10p
+Lnewboot2 aux2 xb2 1n
+Xnewboot2 xb2 hb2 ss2h10
+Lcatch1 ret xbcatch1 2n
+Xcatch1 xbcatch1 a ss2h10
+Lcatch2 ret xbcatch2 2n
+Xcatch2 xbcatch2 b ss2h10
+Lns1 vqp1 nx1 2n
+Rns1 nx1 nc1 4.7
+Cns1 nc1 a 0.47n
+.save i(lns1)
+Lns2 vqp2 nx2 2n
+Rns2 nx2 nc2 4.7
+Cns2 nc2 ret 0.47n
+.save i(lns2)
+Lns3 vqp3 nx3 2n
+Rns3 nx3 nc3 4.7
+Cns3 nc3 b 0.47n
+.save i(lns3)
+Lns4 vqp4 nx4 2n
+Rns4 nx4 nc4 4.7
+Cns4 nc4 ret 0.47n
+.save i(lns4)
+RbleedA a ret 3300
+RbleedB b ret 3300
+.model CHANNEL SW(Ron=0.008 Roff=1e9 Vt=2.5 Vh=0)
+.model BODY sidiode(Ron=10m Roff=1e9 Vfwd=.7 Epsilon=1u)
+* Primary winding resistance then ideal power-conserving transformer with Lm.
+Vpri a ap 0
+Rpri ap pl 0.0763221259597
+Lleak pl p 1.12636992546e-06 ic=0
+Cpri p b 1e-10
+Eupper su s0 p b 0.357142857142857
+Elower s0 sl p b 0.357142857142857
+Fref1 p b Eupper -0.357142857142857
+Fref2 p b Elower -0.357142857142857
+Lmag p b 0.0005194 ic=-0.3
+Rmag p b 1e9
+Vreference s0 0 0
+Rsu su s1 0.01023393322755
+Rsl sl s2 0.010965574306242
+Rsn s1 sn 22
+Csn sn s2 680p
+.save v(s1) v(sn) v(s2)
+LsPath1 s1 lsp1 5n
+RsPath1 lsp1 vdp1 8m
+Vd1 vdp1 da1 0
+Brect1 da1 x I=((v(da1,x)-0.66)+sqrt((v(da1,x)-0.66)*(v(da1,x)-0.66)+1e-8))/.028
+LsPath2 s2 lsp2 5n
+RsPath2 lsp2 vdp2 8m
+Vd2 vdp2 da2 0
+Brect2 da2 x I=((v(da2,x)-0.66)+sqrt((v(da2,x)-0.66)*(v(da2,x)-0.66)+1e-8))/.028
+.model RECT sidiode(Ron=0.014 Roff=1e9 Vfwd=0.66 Epsilon=0.0005)
+Lout x lx 1.2e-05 ic=5
+Rlout lx out 0.00457
+Resr out ce 13m
+Cout ce s0 0.00015 ic=12
+Iload out s0 5
+.ic v(out)=12 v(ce)=12 v(state)=0 v(filt)=0
+Rextra0 out cextra0 0.012
+Cextra0 cextra0 s0 0.00056 ic=12
+Rextra1 out cextra1 0.012
+Cextra1 cextra1 s0 0.00056 ic=12
+Rextra2 out cextra2 0.012
+Cextra2 cextra2 s0 0.00056 ic=12
+Rextra3 out cextra3 0.012
+Cextra3 cextra3 s0 0.00056 ic=12
+.save v(ce) v(cextra0) v(cextra1) v(cextra2) v(cextra3)
+
+.include TL431_compliance.lib
+Vref5 ref5 0 5.1
+Rf1 out fbref 38k
+Rf2 fbref s0 10k
+Cf1 fbref fbcomp 4.7n ic=-6.76638534879
+Rcomp fbcomp fbk 270k
+Rf3 out leda 820
+Rledbias leda fbk 1k
+Vledsense leda ledp 0
+Dled ledp fbk OPTOLED
+.model OPTOLED D(Is=1p N=2 Rs=2 Cjo=50p)
+Xtl431 fbk s0 fbref TL431
+Rf4 ref5 vcommand 1k
+Rcommand vcommand 0 1k
+Cf2 vcommand 0 470p
+Bopto0 opto0 0 V=max(0,I(Vledsense))*0.9
+Ropto opto0 opto 1k
+Copto opto 0 1.59154943092e-08
+Bcollector vcommand 0 I=max(0,V(opto))*tanh(max(0,V(vcommand))/.15)
+.save v(vcommand) v(fbref) v(fbk) v(leda) i(vledsense) v(opto)
+
+
+.include UCC27211_combined.lib
+Rsource terminal source_l 20m
+Lsource source_l connector 100n ic=0
+Rcontact connector bus 10m
+Lbulkesl bus clead 10n ic=0
+Rcin clead ci 84m
+Cinput ci 0 100u ic=50
+Rc5 bus c5e 10m
+Lc5 c5e c5i 1n
+Cc5 c5i 0 4.2999999999999996e-07 ic=50
+Rc6 bus c6e 10m
+Lc6 c6e c6i 1n
+Cc6 c6i 0 4.2999999999999996e-07 ic=50
+Vaux aux 0 13
+Rdec1 aux aux1 50m
+Cdec1 aux1 ret 4.8u ic=13
+Rdec2 aux aux2 50m
+Cdec2 aux2 ret 4.8u ic=13
+Rhi1 pa hi1 33
+Rhi2 pb hi2 33
+Rli1 or1 li1 33
+Rli2 or2 li2 33
+Xdrv1 hb1 hi1 ho1 a li1 lo1 aux1 ret UCC27211
+Xdrv2 hb2 hi2 ho2 b li2 lo2 aux2 ret UCC27211
+Cboot1 hb1 a 330n ic=12
+Cboot2 hb2 b 330n ic=12
+.model OFFD D(Is=1u N=1.05 Rs=.05 Cjo=100p)
+.model FET VDMOS(Vto=3.5 Kp=22 Rd=.5m Rs=.5m Rg=0 Rds=1e9
++ Cgs=4333p Cgdmin=30p Cgdmax=1.8n A=2 Cjo=5.6n M=.5 Vj=1
++ Is=1u N=1.5 Rb=.01 Tt=50n Bv=100)
+Ron1 ho1 gx1 68
+Roff1 gx1 dx1 6.8
+Doff1 dx1 ho1 OFFD
+Rgin1 gx1 gi1 .5
+Lg1 gi1 gate1 2n
+Rgs1 gate1 sc1 10k
+Vgmon1 gate1 mg1 0
+Ldp1 q1d ftd1 3n
+Lgp1 mg1 ftg1 6n
+Lsp1 fts1 sc1 5n
+M1 ftd1 ftg1 fts1 NF200
+.save i(vgmon1)
+Ron2 lo1 gx2 68
+Roff2 gx2 dx2 6.8
+Doff2 dx2 lo1 OFFD
+Rgin2 gx2 gi2 .5
+Lg2 gi2 gate2 2n
+Rgs2 gate2 sc2 10k
+Vgmon2 gate2 mg2 0
+Ldp2 q2d ftd2 3n
+Lgp2 mg2 ftg2 6n
+Lsp2 fts2 sc2 5n
+M2 ftd2 ftg2 fts2 NF200
+.save i(vgmon2)
+Ron3 ho2 gx3 68
+Roff3 gx3 dx3 6.8
+Doff3 dx3 ho2 OFFD
+Rgin3 gx3 gi3 .5
+Lg3 gi3 gate3 2n
+Rgs3 gate3 sc3 10k
+Vgmon3 gate3 mg3 0
+Ldp3 q3d ftd3 3n
+Lgp3 mg3 ftg3 6n
+Lsp3 fts3 sc3 5n
+M3 ftd3 ftg3 fts3 NF200
+.save i(vgmon3)
+Ron4 lo2 gx4 68
+Roff4 gx4 dx4 6.8
+Doff4 dx4 lo2 OFFD
+Rgin4 gx4 gi4 .5
+Lg4 gi4 gate4 2n
+Rgs4 gate4 sc4 10k
+Vgmon4 gate4 mg4 0
+Ldp4 q4d ftd4 3n
+Lgp4 mg4 ftg4 6n
+Lsp4 fts4 sc4 5n
+M4 ftd4 ftg4 fts4 NF200
+.save i(vgmon4)
+Cd1 da1 x 350p
+Cd2 da2 x 350p
+.ic v(bus)=50 v(ci)=50 v(c5i)=50 v(c6i)=50
+.save v(gate1) v(gate2) v(gate3) v(gate4) v(hb1) v(hb2) i(vaux) v(ci) i(lc5) i(lc6)
+
+.ic v(vcommand)=2.12925018019 v(fbref)=2.49509996396 v(fbk)=9.26148531275 v(leda)=10.3319330142 v(opto)=0.000841575747002 v(fbcomp)=9.26148531275
+.options reltol=2e-3 abstol=1e-7 vntol=6e-5 chgtol=1e-14 rshunt=1e12 gmin=1e-10 method=gear maxord=2 itl4=600 bypass=0
+.save v(bus) v(a) v(b) v(p) v(out) v(x) v(lx) v(ret) v(filt) v(amp) v(ilim) v(cmd) v(ramp) v(trip) v(state) v(g14) v(g23)
++ i(lout) i(lmag) i(vpri) i(vd1) i(vd2) i(vq1) i(vq2) i(vq3) i(vq4) i(vinput)
+.save v(su) v(sl) v(s1) v(s2) v(da1) v(da2) v(q1d) v(q2d) v(q3d) v(q4d)
+.subckt STPS30L30CG  1 3 4
+d1 1 4 dx
+d2 3 4 dx
+.model dx	D(IS=12.834E-6 N=1.0148 RS=4.6908E-3 IKF=1.0000E3 CJO=4.1712E-9 M=.49682
++ 			VJ=.40871 ISR=17.524E-6 NR=4.9950 TT=0 FC=0.5 EG=.69 XTI=2)
+
+*	STMicroelectronics	case=D?PAK       Delivery = Tube
+.ends
+.subckt SERIES30 A K
+Xdual A A K STPS30L30CG
+.ends SERIES30
+.MODEL STPS10M120SF D
++ IS=55.510E-9 N=1.0660 RS=10.785E-3 IKF=.22351 CJO=992.61E-12 M=.50236
++ VJ=.63956 ISR=61.186E-9 NR=4.9950 TT=0 EG=.69 XTI=2 FC=0.5
+.subckt FREE120 A K
+Ddie A K STPS10M120SF
+.ends FREE120
+
+
+Vbs1 sc1 bsc1 0
+Lbs1 bsc1 va1 1n
+Xbs1 va1 a SERIES30
+
+Lbyp1 a by1 1n
+Xby1 by1 q1d FREE120
+
+.save i(Vbs1) i(Lbyp1) v(bsc1) v(va1) v(by1)
+Vbs2 sc2 bsc2 0
+Lbs2 bsc2 va2 1n
+Xbs2 va2 ret SERIES30
+
+Lbyp2 ret by2 1n
+Xby2 by2 q2d FREE120
+
+.save i(Vbs2) i(Lbyp2) v(bsc2) v(va2) v(by2)
+Vbs3 sc3 bsc3 0
+Lbs3 bsc3 va3 1n
+Xbs3 va3 b SERIES30
+
+Lbyp3 b by3 1n
+Xby3 by3 q3d FREE120
+
+.save i(Vbs3) i(Lbyp3) v(bsc3) v(va3) v(by3)
+Vbs4 sc4 bsc4 0
+Lbs4 bsc4 va4 1n
+Xbs4 va4 ret SERIES30
+
+Lbyp4 ret by4 1n
+Xby4 by4 q4d FREE120
+
+.save i(Vbs4) i(Lbyp4) v(bsc4) v(va4) v(by4)
+.tran 1.25n 550u 440u 1.25n uic
+.save v(clead) v(ci) v(c5e) v(c6e) v(connector) i(lsource) i(lbulkesl) i(lc5) i(lc6)
+.save v(mg1) v(mg2) v(mg3) v(mg4) v(terminal)
+.save i(lbulkesl) i(lleak) i(lmag) i(lout) i(lsource) i(vaux) i(vinput) v(a) v(aux) v(aux1) v(aux2) v(b) v(c5i) v(c6i) v(ce) v(cextra0) v(cextra1) v(cextra2) v(cextra3) v(ci) v(connector) v(hb1) v(hb2) v(out) v(p) v(ret) v(s0) v(s2) v(sn) v(terminal)
+.control
+set numdgt=8
+run
+let end_time=time[length(time)-1]
+print end_time
+let xxpds = v(q1d,a)*i(vq1)+v(q2d,ret)*i(vq2)+v(q3d,b)*i(vq3)+v(q4d,ret)*i(vq4)
+meas tran pds avg xxpds from=450u to=550u
+let xxpgterm = v(mg1,a)*i(vgmon1)+v(mg2,ret)*i(vgmon2)+v(mg3,b)*i(vgmon3)+v(mg4,ret)*i(vgmon4)
+meas tran pgterm avg xxpgterm from=450u to=550u
+let xxplegbleed = (v(a,ret)^2 + v(b,ret)^2)/3300
+meas tran plegbleed avg xxplegbleed from=450u to=550u
+let xxpsnub = v(s1,sn)^2/22
+meas tran psnub avg xxpsnub from=450u to=550u
+let xxpshunt = v(ret)^2/0.1
+meas tran pshunt avg xxpshunt from=450u to=550u
+let xxpin = -v(terminal)*i(vinput)
+meas tran pin avg xxpin from=450u to=550u
+let xxpaux = -13*i(vaux)
+meas tran paux avg xxpaux from=450u to=550u
+let xxpsrc = i(lsource)^2 * .020
+meas tran psrc avg xxpsrc from=450u to=550u
+let xxpcontact = i(lsource)^2*.010
+meas tran pcontact avg xxpcontact from=450u to=550u
+let xxpathprim = 0.008*((i(vq1)+i(lns1))^2+(i(vq2)+i(lns2))^2+(i(vq3)+i(lns3))^2+(i(vq4)+i(lns4))^2)
+meas tran pathprim avg xxpathprim from=450u to=550u
+let xxpathsec = 0.008*(i(vd1)^2+i(vd2)^2)
+meas tran pathsec avg xxpathsec from=450u to=550u
+let xxpcapesr = (v(out,ce)^2/.013+v(out,cextra0)^2/.012+v(out,cextra1)^2/.012+v(out,cextra2)^2/.012+v(out,cextra3)^2/.012+i(lbulkesl)^2*.084+i(lc5)^2*.010+i(lc6)^2*.010)
+meas tran pcapesr avg xxpcapesr from=450u to=550u
+let xxrmsin = i(lsource)^2
+meas tran rmsin avg xxrmsin from=450u to=550u
+let vec_busmax = v(bus)
+meas tran busmax max vec_busmax from=450u to=550u
+let vec_busmin = v(bus)
+meas tran busmin min vec_busmin from=450u to=550u
+let vec_vpk1 = v(q1d,a)
+meas tran vpk1 max vec_vpk1 from=450u to=550u
+let vec_fet1 = v(q1d,a)*i(vq1)
+meas tran fet1 avg vec_fet1 from=450u to=550u
+let vec_ns1 = i(lns1)^2*4.7
+meas tran ns1 avg vec_ns1 from=450u to=550u
+let vec_vpk2 = v(q2d,ret)
+meas tran vpk2 max vec_vpk2 from=450u to=550u
+let vec_fet2 = v(q2d,ret)*i(vq2)
+meas tran fet2 avg vec_fet2 from=450u to=550u
+let vec_ns2 = i(lns2)^2*4.7
+meas tran ns2 avg vec_ns2 from=450u to=550u
+let vec_vpk3 = v(q3d,b)
+meas tran vpk3 max vec_vpk3 from=450u to=550u
+let vec_fet3 = v(q3d,b)*i(vq3)
+meas tran fet3 avg vec_fet3 from=450u to=550u
+let vec_ns3 = i(lns3)^2*4.7
+meas tran ns3 avg vec_ns3 from=450u to=550u
+let vec_vpk4 = v(q4d,ret)
+meas tran vpk4 max vec_vpk4 from=450u to=550u
+let vec_fet4 = v(q4d,ret)*i(vq4)
+meas tran fet4 avg vec_fet4 from=450u to=550u
+let vec_ns4 = i(lns4)^2*4.7
+meas tran ns4 avg vec_ns4 from=450u to=550u
+let vec_cirms = i(lbulkesl)
+meas tran cirms rms vec_cirms from=450u to=550u
+let vec_c5rms = i(lc5)
+meas tran c5rms rms vec_c5rms from=450u to=550u
+let vec_c6rms = i(lc6)
+meas tran c6rms rms vec_c6rms from=450u to=550u
+let vec_windingrms = i(vpri)
+meas tran windingrms rms vec_windingrms from=450u to=550u
+let vec_voutavg = v(out)
+meas tran voutavg avg vec_voutavg from=450u to=550u
+let vec_voutmax = v(out)
+meas tran voutmax max vec_voutmax from=450u to=550u
+let vec_voutmin = v(out)
+meas tran voutmin min vec_voutmin from=450u to=550u
+let vec_ilavg = i(lout)
+meas tran ilavg avg vec_ilavg from=450u to=550u
+let vec_ilmax = i(lout)
+meas tran ilmax max vec_ilmax from=450u to=550u
+let vec_ilmin = i(lout)
+meas tran ilmin min vec_ilmin from=450u to=550u
+let vec_ilimavg = v(ilim)
+meas tran ilimavg avg vec_ilimavg from=450u to=550u
+let vec_ilimmax = v(ilim)
+meas tran ilimmax max vec_ilimmax from=450u to=550u
+let vec_ilimmin = v(ilim)
+meas tran ilimmin min vec_ilimmin from=450u to=550u
+let vec_pin_senseavg = v(filt)
+meas tran pin_senseavg avg vec_pin_senseavg from=450u to=550u
+let vec_pin_sensemax = v(filt)
+meas tran pin_sensemax max vec_pin_sensemax from=450u to=550u
+let vec_pin_sensemin = v(filt)
+meas tran pin_sensemin min vec_pin_sensemin from=450u to=550u
+let vec_d_g14 = v(g14) gt 2.5
+meas tran d_g14 avg vec_d_g14 from=450u to=550u
+let vec_d_g23 = v(g23) gt 2.5
+meas tran d_g23 avg vec_d_g23 from=450u to=550u
+let pser1=v(va1,a)*i(vbs1)
+meas tran pblock1 avg pser1 from=450u to=550u
+let pbyp1=v(by1,q1d)*i(lbyp1)
+meas tran pbyp1 avg pbyp1 from=450u to=550u
+let pser2=v(va2,ret)*i(vbs2)
+meas tran pblock2 avg pser2 from=450u to=550u
+let pbyp2=v(by2,q2d)*i(lbyp2)
+meas tran pbyp2 avg pbyp2 from=450u to=550u
+let pser3=v(va3,b)*i(vbs3)
+meas tran pblock3 avg pser3 from=450u to=550u
+let pbyp3=v(by3,q3d)*i(lbyp3)
+meas tran pbyp3 avg pbyp3 from=450u to=550u
+let pser4=v(va4,ret)*i(vbs4)
+meas tran pblock4 avg pser4 from=450u to=550u
+let pbyp4=v(by4,q4d)*i(lbyp4)
+meas tran pbyp4 avg pbyp4 from=450u to=550u
+set numdgt=16
+set wr_singlescale
+let audit_bank=(7.5e-05*(v(ce)-v(s0))^2)+(0.00028*(v(cextra0)-v(s0))^2)+(0.00028*(v(cextra1)-v(s0))^2)+(0.00028*(v(cextra2)-v(s0))^2)+(0.00028*(v(cextra3)-v(s0))^2)
+let audit_other=(5e-05*v(ci)^2)+(2.15e-07*v(c5i)^2)+(2.15e-07*v(c6i)^2)+(2.4e-06*(v(aux1)-v(ret))^2)+(2.4e-06*(v(aux2)-v(ret))^2)+(1.65e-07*(v(hb1)-v(a))^2)+(1.65e-07*(v(hb2)-v(b))^2)+(5e-11*(v(p)-v(b))^2)+(3.4e-10*(v(sn)-v(s2))^2)+(6e-06*i(lout)^2)+(0.0002597*i(lmag)^2)+(5.6318496273e-07*i(lleak)^2)+(5e-09*i(lbulkesl)^2)
+let audit_lead=(5e-08*i(lsource)^2)
+let audit_j1=v(connector)*i(lsource)
+let audit_j7=-v(aux)*i(vaux)
+let audit_j2=5*(v(out)-v(s0))
+let audit_source=-v(terminal)*i(vinput)
+let audit_wire=.02*i(lsource)^2
+let audit_sec=(v(out)-v(s0))*((v(out)-v(fbref))/38000+(v(out)-v(leda))/820)
+wrdata terminal_and_storage.dat audit_j1 audit_j7 audit_j2 audit_source audit_wire audit_sec audit_bank audit_other audit_lead
+quit
+.endc
+.end

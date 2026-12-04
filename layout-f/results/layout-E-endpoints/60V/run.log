@@ -1,0 +1,69 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 bridge layout e | stage 60v
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 91370
+end_time = 5.50000000e-04
+pds                 =  1.55306e+00 from=  4.50000e-04 to=  5.50000e-04
+pgterm              =  -4.18011e-02 from=  4.50000e-04 to=  5.50000e-04
+plegbleed           =  8.59869e-01 from=  4.50000e-04 to=  5.50000e-04
+psnub               =  2.29122e-01 from=  4.50000e-04 to=  5.50000e-04
+pshunt              =  1.55859e-01 from=  4.50000e-04 to=  5.50000e-04
+pin                 =  6.69289e+01 from=  4.50000e-04 to=  5.50000e-04
+paux                =  3.94438e-01 from=  4.50000e-04 to=  5.50000e-04
+psrc                =  2.80327e-02 from=  4.50000e-04 to=  5.50000e-04
+pcontact            =  1.40164e-02 from=  4.50000e-04 to=  5.50000e-04
+pathprim            =  3.39644e-02 from=  4.50000e-04 to=  5.50000e-04
+pathsec             =  1.66396e-01 from=  4.50000e-04 to=  5.50000e-04
+pcapesr             =  4.87038e-02 from=  4.50000e-04 to=  5.50000e-04
+rmsin               =  1.40164e+00 from=  4.50000e-04 to=  5.50000e-04
+busmax              =  6.02071e+01 at=  4.53319e-04
+busmin              =  5.97858e+01 at=  5.45193e-04
+vpk1                =  5.97515e+01 at=  4.58085e-04
+fet1                =  4.46161e-01 from=  4.50000e-04 to=  5.50000e-04
+ns1                 =  3.42997e-02 from=  4.50000e-04 to=  5.50000e-04
+vpk2                =  6.02631e+01 at=  4.53093e-04
+fet2                =  3.30891e-01 from=  4.50000e-04 to=  5.50000e-04
+ns2                 =  3.42870e-02 from=  4.50000e-04 to=  5.50000e-04
+vpk3                =  5.97533e+01 at=  4.83082e-04
+fet3                =  4.45671e-01 from=  4.50000e-04 to=  5.50000e-04
+ns3                 =  3.42853e-02 from=  4.50000e-04 to=  5.50000e-04
+vpk4                =  6.02601e+01 at=  4.98094e-04
+fet4                =  3.30339e-01 from=  4.50000e-04 to=  5.50000e-04
+ns4                 =  3.42731e-02 from=  4.50000e-04 to=  5.50000e-04
+cirms               =  7.48167e-01 from=  4.50000e-04 to=  5.50000e-04
+c5rms               =  2.01731e-01 from=  4.50000e-04 to=  5.50000e-04
+c6rms               =  2.01731e-01 from=  4.50000e-04 to=  5.50000e-04
+windingrms          =  1.46219e+00 from=  4.50000e-04 to=  5.50000e-04
+voutavg             =  1.19985e+01 from=  4.50000e-04 to=  5.50000e-04
+voutmax             =  1.20018e+01 at=  4.53190e-04
+voutmin             =  1.19954e+01 at=  5.45146e-04
+ilavg               =  4.96982e+00 from=  4.50000e-04 to=  5.50000e-04
+ilmax               =  5.98841e+00 at=  5.43184e-04
+ilmin               =  3.92542e+00 at=  4.70141e-04
+ilimavg             =  1.15688e-01 from=  4.50000e-04 to=  5.50000e-04
+ilimmax             =  1.94065e-01 at=  5.48160e-04
+ilimmin             =  3.53436e-02 at=  4.70084e-04
+pin_senseavg        =  1.15688e-01 from=  4.50000e-04 to=  5.50000e-04
+pin_sensemax        =  1.95346e-01 at=  5.48134e-04
+pin_sensemin        =  3.42708e-02 at=  4.70070e-04
+d_g14               =  2.95509e-01 from=  4.50000e-04 to=  5.50000e-04
+d_g23               =  2.95509e-01 from=  4.50000e-04 to=  5.50000e-04
+pblock1             =  1.66555e-01 from=  4.50000e-04 to=  5.50000e-04
+pbyp1               =  1.58988e-06 from=  4.50000e-04 to=  5.50000e-04
+pblock2             =  1.66032e-01 from=  4.50000e-04 to=  5.50000e-04
+pbyp2               =  3.47941e-05 from=  4.50000e-04 to=  5.50000e-04
+pblock3             =  1.66563e-01 from=  4.50000e-04 to=  5.50000e-04
+pbyp3               =  8.08543e-06 from=  4.50000e-04 to=  5.50000e-04
+pblock4             =  1.66013e-01 from=  4.50000e-04 to=  5.50000e-04
+pbyp4               =  2.15976e-05 from=  4.50000e-04 to=  5.50000e-04
+ngspice-47 done

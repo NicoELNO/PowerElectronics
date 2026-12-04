@@ -1,0 +1,4 @@
+input_V,peak_shunt_V,peak_current_amp_V,ramp_min_V,ramp_max_V,ramp_slope_mV_per_us,guarded_comparator_headroom_V,ILIM_peak_V
+40,0.228406,0.205597,0.0,0.1125,22.5,0.261064,0.714908
+50,0.228996,0.224882,0.0,0.1125,22.5,0.203089,0.771756
+60,0.242328,0.237092,0.0,0.1125,22.5,0.166544,0.807594

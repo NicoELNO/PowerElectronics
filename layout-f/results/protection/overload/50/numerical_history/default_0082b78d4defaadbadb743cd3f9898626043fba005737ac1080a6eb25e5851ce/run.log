@@ -1,0 +1,81 @@
+Note: gnd in a subcircuit is not set to 0 automatically
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: group 15 layout fw | screened_floor overload_50
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+doAnalyses: TRAN:  Timestep too small; time = 0.0051526, timestep = 3.75e-20: trouble with node "vledsense#branch"
+
+
+run simulation(s) aborted
+
+No. of Data Rows : 612496
+last = 5.152599759941e-03
+
+Error: measure  comparator_at  when(WHEN) : out of interval
+ meas tran comparator_at when v(guarded)=0.895 rise=1 td=5m failed!
+
+
+Error: measure  latch_at  when(WHEN) : out of interval
+ meas tran latch_at when v(mem)=2.5 rise=1 td=5m failed!
+
+
+Error: measure  block_at  when(WHEN) : out of interval
+ meas tran block_at when v(fblock)=2.5 rise=1 td=5m failed!
+
+Error: &latch_at: no such variable.
+Error: RHS "" invalid
+
+Error: measure  peak_before_latch  max(TRIG) : bad syntax, cannot evaluate right hand side of to=vexprint1
+ meas tran peak_before_latch max i(vprobe) from=5m to=vexprint1 failed!
+
+Error: &block_at: no such variable.
+Error: RHS "" invalid
+
+Error: measure  peak_before_block  max(TRIG) : bad syntax, cannot evaluate right hand side of to=vexprint2
+ meas tran peak_before_block max i(vprobe) from=5m to=vexprint2 failed!
+
+base_margin         =  2.44814e-01 at=  4.52885e-03
+base_fault          =  0.00000e+00 at=  4.99000e-03
+base_current        =  5.83226e+00 at=  4.64389e-03
+base_primary        =  2.36192e+00 at=  4.55523e-03
+base_voltage        =  1.20110e+01 from=  4.50000e-03 to=  4.99000e-03
+event_margin        =  9.22741e-02 at=  5.14885e-03
+event_current       =  7.27869e+00 at=  5.14889e-03
+event_fault         =  0.00000e+00 at=  5.15260e-03
+event_voltage       =  1.20099e+01 at=  5.00000e-03
+event_primary       =  2.85304e+00 at=  5.15025e-03
+catch_vpk           =  1.18896e-01 at=  5.15260e-03
+catch_ipk           =  5.21118e-04 at=  5.14891e-03
+catch_imin          =  -6.28996e-04 at=  5.14890e-03
+eng_peak_output_current=  7.27869e+00 at=  5.14889e-03
+eng_peak_flux_state =  6.96074e+00 at=  5.14889e-03
+eng_peak_shunt_a    =  2.85304e+00 at=  5.15025e-03
+eng_peak_shunt_v    =  2.82451e-01 at=  5.15025e-03
+eng_peak_ilim       =  8.84170e-01 at=  5.14885e-03
+eng_guard_min       =  9.22741e-02 at=  5.14885e-03
+eng_max_ramp        =  1.12500e-01 at=  5.13500e-03
+
+Error: measure  primary_at_comparator  find(AT) : out of interval
+ meas tran primary_at_comparator find v(shuntamps) when v(guarded)=0.895 rise=1 td=5m failed!
+
+
+Error: measure  choke_at_comparator  find(AT) : out of interval
+ meas tran choke_at_comparator find i(vprobe) when v(guarded)=0.895 rise=1 td=5m failed!
+
+
+Error: measure  primary_at_latch  find(AT) : out of interval
+ meas tran primary_at_latch find v(shuntamps) when v(mem)=2.5 rise=1 td=5m failed!
+
+
+Error: measure  choke_at_latch  find(AT) : out of interval
+ meas tran choke_at_latch find i(vprobe) when v(mem)=2.5 rise=1 td=5m failed!
+
+ngspice-47 done

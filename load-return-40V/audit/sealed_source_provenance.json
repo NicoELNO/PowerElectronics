@@ -1,0 +1,103 @@
+{
+  "audit_utc": "2026-12-04T10:15:14+00:00",
+  "sealed_archive": {
+    "name": "Group15_Layout_F_Final_Routed_Verification.zip",
+    "bytes": 263175181,
+    "sha256": "35b0bf2ba174a5f725af623ee5755c5866dd043904f2047027446adc69877831",
+    "matches_release_seal": true,
+    "seal_source": "Group15_Layout_F_Resume.md, Final university release, 4 December 04:07"
+  },
+  "board": {
+    "revision": "Layout FW8",
+    "member": "KiCad/Group15_FullBridge.kicad_pcb",
+    "sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+    "matches_project_manifest_local_native_and_both_historical_runs": true
+  },
+  "historical_inputs": {
+    "archive_directory": "results/regulation/40/",
+    "saved_directory": "work/tests/regulation/40",
+    "retained_receipt": "return_replay_receipt.json",
+    "receipt_sha256": "4ccba696dcf468854fae1114b6f20a84f4c8e8821d2000c648a7f5c201f69f94",
+    "receipt_members_matching_saved_files_byte_for_byte": 20,
+    "original_deck_sha256": "87d73520febd7ebf214c1da383f9eb40729e33a13e303053ceb03658ad6400b1",
+    "original_ngspice_log_sha256": "293c93977361d29900605e332ddfc95305104aaec7a59298fdaf1b927bac2f3a",
+    "continuation_deck_sha256": "29a6ba2c0a99b798862eff1d749b13bc7aed11f61da9ab4a78a4df5fdff59158",
+    "continuation_ngspice_log_sha256": "9738a62eb9de5117aaf2281878774168b80646287c7a39213e7953e99fd378b9",
+    "original_measured_end_s": 0.05105872094252,
+    "continuation_clock_origin_s": 0.049,
+    "last_observation_in_original_clock_s": 0.055392790942039,
+    "observed_after_restore_ms": 11.391540942038993,
+    "historical_return_status": "Sustained 1% recovery open; no settling time recorded."
+  },
+  "selection": {
+    "member": "results/frozen-room-trim/selection_result.json",
+    "sha256": "4958202119d4c72a7b2b589bb3117fa83d84d4a0e9bfc78be6e3c73370389e5e",
+    "J1_V": 50,
+    "J2_A": 5,
+    "native_temperature_C": 27,
+    "target_J2_V": 12.0,
+    "scope": "RP1 is frozen for simulation. The board and BOM specify a nominal value for population and prototype selection."
+  },
+  "fitted_values": [
+    {
+      "reference": "RF1",
+      "board_value": "38k",
+      "design_BOM_value": "38 kΩ nominal",
+      "design_BOM_part": "38 kΩ nominal, 1%, 0805 thin/thick film",
+      "purchasing_BOM_part": "Vishay P0805C3802LNT",
+      "unit": "ohm",
+      "selected_simulation_value": 38000.0,
+      "SPICE_element": "Rf1",
+      "original_deck_literal": "38000",
+      "continuation_deck_literal": "38000",
+      "selection_and_native_conditions_agree": true
+    },
+    {
+      "reference": "RP1",
+      "board_value": "38k / select",
+      "design_BOM_value": "38k / select",
+      "design_BOM_part": "Vishay P0805Z3802LNT (nominal order code; select value)",
+      "purchasing_BOM_part": "Vishay P0805C3802LNT",
+      "unit": "ohm",
+      "selected_simulation_value": 37999.5,
+      "SPICE_element": "Racc_top",
+      "original_deck_literal": "37999.50",
+      "continuation_deck_literal": "37999.50",
+      "selection_and_native_conditions_agree": true
+    },
+    {
+      "reference": "RF7",
+      "board_value": "28.7k",
+      "design_BOM_value": "28.7k",
+      "design_BOM_part": "CRCW080528K7FKEA",
+      "purchasing_BOM_part": "Panasonic ERA6AEB2872V",
+      "unit": "ohm",
+      "selected_simulation_value": 28700.0,
+      "SPICE_element": "Rcomp",
+      "original_deck_literal": "28700",
+      "continuation_deck_literal": "28700",
+      "selection_and_native_conditions_agree": true
+    },
+    {
+      "reference": "CF1",
+      "board_value": "11n",
+      "design_BOM_value": "11n",
+      "design_BOM_part": "GCM2195C1K113JA16D",
+      "purchasing_BOM_part": "GCM2195C1K113JA16D",
+      "unit": "F",
+      "selected_simulation_value": 1.1e-08,
+      "SPICE_element": "Cf1",
+      "original_deck_literal": "1.1e-08",
+      "continuation_deck_literal": "1.1e-08",
+      "selection_and_native_conditions_agree": true
+    }
+  ],
+  "record_members": [
+    "KiCad/BOM.csv",
+    "CAD_verification/Procurement/Purchasing_BOM.csv",
+    "results/regulation/40/conditions.json",
+    "results/regulation/40/return_replay/conditions.json",
+    "results/frozen-room-trim/selection_result.json"
+  ],
+  "scope": "Identity and recorded fitted values only. No addendum solver run or physical test is scored here."
+}

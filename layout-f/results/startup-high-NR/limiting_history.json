@@ -1,0 +1,35 @@
+{
+  "worst_initial_window": {
+    "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+    "input_V": 60,
+    "soft_start": "fast",
+    "CP3_effective_uF": 33.0,
+    "CC14_effective_uF": 1.2,
+    "envelope_duration_s": 3.0,
+    "J2_peak_V": 12.0211,
+    "J2_final_V": 12.0211,
+    "at_90pct_s": 0.0470266,
+    "at_12V_s": 1.75702,
+    "envelope_peak_mean_choke_A": 5.11589,
+    "final_bridge_V": 59.9256,
+    "final_input_A": 1.18445,
+    "selected_time_s": 0.0473,
+    "switched_window_us": 95,
+    "native_peak_choke_A": 7.06559398,
+    "peak_guard_V": 0.806614611,
+    "margin_to_885mV_mV": 78.38538900000003,
+    "latched": false
+  },
+  "history_us": 200,
+  "additional_observation_us": 800,
+  "metrics": {
+    "last": 0.001,
+    "event_margin": 0.0983644,
+    "event_current": 6.87119,
+    "event_primary": 2.62504,
+    "event_fault": 0.0,
+    "j1mean": 60.011,
+    "bridge_mean": 59.9555,
+    "event_voltage": 10.949
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "line_V": 40,
+  "end_s": 0.05105872094252,
+  "valid_pre_event_endpoint_s": 0.04,
+  "intended_end_s": 0.06400125000000001,
+  "files": {
+    "case.cir": "87d73520febd7ebf214c1da383f9eb40729e33a13e303053ceb03658ad6400b1",
+    "case.log": "293c93977361d29900605e332ddfc95305104aaec7a59298fdaf1b927bac2f3a",
+    "reference.lib": "7da3b6108b986c6e8f4c5aab4ee89bbee27f82888ea7293c5e145d48073a3369",
+    "conditions.json": "08f2904bb313ea69cf6520ed7b8f36d1eaa7a9045aa4ac29b78307d96e5f042e",
+    "bridge_current_adaptive.dat": "a26482d863c0a1a410ffeb51271bb55945c1b032f55f34720fa50a8598ca382a",
+    "event_uniform.dat": "245fbc486f0eab85ab02acf98a24b405b02613626b9428071fa9d5d8720a6fe7",
+    ".spiceinit": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3",
+    "spice.rc": "a0312123e91e4650320f163a37c1ff3ed286765ee97d1e557362a38083cbfff3"
+  }
+}

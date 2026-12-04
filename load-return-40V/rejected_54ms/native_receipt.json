@@ -1,0 +1,71 @@
+{
+  "absolute_origin_s": 0.054,
+  "restore_absolute_s": 0.04400125,
+  "signal_columns_full_adaptive": [
+    "t_s",
+    "j2_V",
+    "latch_V",
+    "ov_vgs_V"
+  ],
+  "signal_columns_interpolated": [
+    "t_s",
+    "j2_V",
+    "latch_V",
+    "ov_vgs_V",
+    "choke_A",
+    "command_V",
+    "bus_V",
+    "servo_V",
+    "ov_comparator_V",
+    "ov_differential_V",
+    "ov_sink_A",
+    "led_A",
+    "primary_guard_V",
+    "command_memory_V"
+  ],
+  "gui_max_step_s": 1e-07,
+  "board_sha256": "ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab",
+  "case_sha256": "f1808bca5dc01bf14fdbc1be760f5f2208dbcd3f6bb3db38f60896eadde67015",
+  "reference_lib_sha256": "6ca29c8e2340990974a15c065de69d0a9f0592b2b6fee22225880bdcc67cbbc4",
+  "ngspice_header_point_count": 1740606,
+  "accepted_points": 1740606,
+  "true_local_end_s": 0.003046983022394617,
+  "true_absolute_end_s": 0.057046983022394616,
+  "true_after_restore_ms": 13.045733022394618,
+  "requested_absolute_end_s": 0.06400125,
+  "preview": false,
+  "last_values": {
+    "t_s": 0.003046983022394617,
+    "j2_V": 12.10294807363406,
+    "latch_V": 0.0,
+    "ov_vgs_V": 1.497264478222959e-05,
+    "choke_A": 4.787186978240568,
+    "command_V": 2.167965076943672,
+    "bus_V": 39.91436391822816,
+    "servo_V": 2.510380649421257,
+    "ov_comparator_V": 1.633097904813315e-05,
+    "ov_differential_V": -0.013591242578492313,
+    "ov_sink_A": -2.5300073714527356e-09,
+    "led_A": 0.0006278668147721156,
+    "primary_guard_V": 0.4975640728902055,
+    "command_memory_V": 1.953778165101981
+  },
+  "maxima": {
+    "j2_V": 12.16514548075934,
+    "latch_V": 0.0,
+    "ov_vgs_V": 12.03747814269238
+  },
+  "minima": {
+    "j2_V": 11.94313604052813,
+    "latch_V": 0.0,
+    "ov_vgs_V": -0.294138404291391
+  },
+  "requested_end_reached": false,
+  "native_timestep_failure": true,
+  "sha256_native.raw": "2ef2edd59c2652a8ca8b17a76ed56967df0c1b651d2f7747a4b2a19062e69f6b",
+  "sha256_case.log": "7da4c623fdb8ed015c57c90c136949e05958d9790a6a553b02c6d15d93d11a66",
+  "sha256_case.cir": "f1808bca5dc01bf14fdbc1be760f5f2208dbcd3f6bb3db38f60896eadde67015",
+  "sha256_reference.lib": "6ca29c8e2340990974a15c065de69d0a9f0592b2b6fee22225880bdcc67cbbc4",
+  "sha256_core_native.npz": "a2daf96ae38bd9dafdb396f403161fc06a32ea9ce8f11170478eb54bc54084e7",
+  "sha256_trace_100ns.npz": "dc2aa815d4d70a9e01cf8c6e225b9b6de3649bf71e3637a0cb8759089f980161"
+}
