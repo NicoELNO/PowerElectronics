@@ -1,0 +1,18 @@
+Group 15 ideal magnetic cycle, 50 V, signed primary, rectified secondary
+Vplus hi 0 PULSE(0 50 0 1n 1n 3.359e-06 10u)
+Vminus lo 0 PULSE(0 50 5u 1n 1n 3.359e-06 10u)
+Lmag hi lo 519.4u IC=-0.16172506739
+Brect rect 0 V=0.3571428571429*(v(hi)+v(lo))
+Vout out 0 12
+Lout rect out 12u IC=4.18
+.tran 10n 30u 0 2n UIC
+.control
+set wr_vecnames
+set wr_singlescale
+run
+let vp=v(hi)-v(lo)
+let vl=v(rect)-v(out)
+wrdata trace.txt vp vl i(lmag) i(lout)
+quit
+.endc
+.end

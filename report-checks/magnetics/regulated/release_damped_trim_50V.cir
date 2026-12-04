@@ -1,0 +1,125 @@
+release_damped_trim_50V
+* 100kHz bipolar bridge; comparator/latch decisions each 5us.
+* CLOSED VOLTAGE LOOP: TL431 + optical current feedback + current-mode controller.
+* Generic conduction models, no vendor IC/FET switching-charge/core model.
+Vinput bus 0 50
+Rsense ret 0 0.1
+* Clock charges the latch capacitor for 20 ns; trip discharges it.
+* It holds its state after trip, preventing re-triggering before the next clock.
+Vclock clock 0 PULSE(0 5 0 .5n .5n 19n 5u)
+Bslot slot 0 V=time-5u*floor(time/5u)
+Bpol pol 0 V=(time-10u*floor(time/10u)<5u ? 1 : 0)
+Bcmd cmd 0 V=max(0,min(.5,(V(vcommand)-1.388888889)/2.583333333))
+Bramp ramp 0 V=V(slot)*20000
+Rfilter ret filt 100
+Cfilter filt 0 100p
+* Normalized unity-gain amplifier pole; actual gain3 is algebraically cancelled.
+Eamp amp0 0 filt 0 1
+Ramp_amp amp0 amp 100
+Camp amp 0 1e-10
+Rilim amp ilim 100
+Cilim ilim 0 220p
+Btrip trip 0 V=(V(amp)+V(ramp)>V(cmd) || V(ilim)>0.2845 ? 5 : 0)
+* RC threshold delay approximates comparator/driver propagation; not a vendor model.
+Rdelay trip delayed 100
+Cdelay delayed 0 1.15415603271e-09
+Cstate state 0 1p ic=0
+Rhold state 0 1e12
+Bstate 0 state I=(V(clock)>2.5 ? (5-V(state))/1000 : ((V(delayed)>2.5 && V(slot)>100n) || V(slot)>4.85e-06 ? -V(state)/1000 : 0))
+Bg14 g14ideal 0 V=(V(state)>2.5 && V(pol)>0.5 && V(slot)<4.85e-06 ? 5 : 0)
+Bg23 g23ideal 0 V=(V(state)>2.5 && V(pol)<0.5 && V(slot)<4.85e-06 ? 5 : 0)
+Rg14 g14ideal g14 100
+Cg14 g14 0 1.15415603271e-09
+Rg23 g23ideal g23 100
+Cg23 g23 0 1.15415603271e-09
+Vq1 bus q1d 0
+Sq1 q1d a g14 0 CHANNEL
+Vq2 a q2d 0
+Sq2 q2d ret g23 0 CHANNEL
+Vq3 bus q3d 0
+Sq3 q3d b g23 0 CHANNEL
+Vq4 b q4d 0
+Sq4 q4d ret g14 0 CHANNEL
+RbleedA a ret 3300
+RbleedB b ret 3300
+Abq1 a bus BODY
+Abq2 ret a BODY
+Abq3 b bus BODY
+Abq4 ret b BODY
+.model CHANNEL SW(Ron=0.016 Roff=1e9 Vt=2.5 Vh=0)
+.model BODY sidiode(Ron=10m Roff=1e9 Vfwd=.7 Epsilon=1u)
+* Primary winding resistance then ideal power-conserving transformer with Lm.
+Vpri a ap 0
+Rpri ap pl 0.042206563319893
+Lleak pl p 1e-06 ic=0
+Cpri p b 1e-10
+Cd1 da1 x 350p
+Cd2 da2 x 350p
+Eupper su s0 p b 0.357142857142857
+Elower s0 sl p b 0.357142857142857
+Fref1 p b Eupper -0.357142857142857
+Fref2 p b Elower -0.357142857142857
+Lmag p b 0.0005194 ic=-0.3
+Rmag p b 1e9
+Vreference s0 0 0
+Rsu su s1 0.01023393322755
+Rsl sl s2 0.010965574306242
+Rsn s1 sn 22
+Csn sn s2 680p
+.save v(s1) v(sn) v(s2)
+Vd1 s1 da1 0
+Ad1 da1 x RECT
+Vd2 s2 da2 0
+Ad2 da2 x RECT
+.model RECT sidiode(Ron=0.014 Roff=1e9 Vfwd=0.66 Epsilon=1u)
+Lout x lx 12e-6 ic=5
+Rlout lx out 0.0062
+Resr out ce 13m
+Cout ce s0 0.00012 ic=12
+Iload out s0 5
+.ic v(out)=12 v(ce)=12 v(state)=0 v(filt)=0
+Rextra0 out cextra0 0.012
+Cextra0 cextra0 s0 0.00056 ic=12
+Rextra1 out cextra1 0.012
+Cextra1 cextra1 s0 0.00056 ic=12
+Rextra2 out cextra2 0.012
+Cextra2 cextra2 s0 0.00056 ic=12
+Rextra3 out cextra3 0.012
+Cextra3 cextra3 s0 0.00056 ic=12
+.save v(ce) v(cextra0) v(cextra1) v(cextra2) v(cextra3)
+
+.include d9031eb12ca21c.lib
+Vref5 ref5 0 5.1
+Rftrim out divtop 84.5
+Rf1 divtop fbref 38k
+Rf2 fbref s0 10k
+Cf1 fbref fbcomp 4.7n
+Rcomp fbcomp fbk 270k
+Rf3 out leda 820
+Rledbias leda fbk 1k
+Vledsense leda ledp 0
+Dled ledp fbk OPTOLED
+.model OPTOLED D(Is=1p N=2 Rs=2 Cjo=50p)
+Xtl431 fbk s0 fbref TL431
+Rf4 ref5 vcommand 1k
+Rcommand vcommand 0 1k
+Cf2 vcommand 0 470p
+Bopto0 opto0 0 V=max(0,I(Vledsense))*0.9
+Ropto opto0 opto 1k
+Copto opto 0 1.59154943092e-08
+Bcollector vcommand 0 I=max(0,V(opto))*tanh(max(0,V(vcommand))/.15)
+.save v(vcommand) v(fbref) v(fbk) v(leda) i(vledsense) v(opto)
+
+.options reltol=1e-3 abstol=1e-8 vntol=1e-5 rshunt=1e12 gmin=1e-10 method=gear maxord=2 itl4=200
+.save v(bus) v(a) v(b) v(p) v(out) v(x) v(lx) v(ret) v(filt) v(amp) v(ilim) v(cmd) v(ramp) v(trip) v(state) v(g14) v(g23)
++ i(lout) i(lmag) i(vpri) i(vd1) i(vd2) i(vq1) i(vq2) i(vq3) i(vq4) i(vinput)
+.save v(su) v(sl) v(s1) v(s2) v(da1) v(da2) v(q1d) v(q2d) v(q3d) v(q4d)
+.tran 2e-08 0.02 0.019895 2e-08 uic
+.control
+set filetype=binary
+set numdgt=12
+run
+write release_damped_trim_50V.raw time v(p) v(b) v(out) v(x) v(lx) v(g14) v(g23) i(lmag) i(vpri) i(vd1) i(vd2) i(lout) v(s1) v(sn) v(s2)
+quit
+.endc
+.end
