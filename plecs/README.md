@@ -1,6 +1,6 @@
 # Layout F simulations in PLECS
 
-These are the six native models used in Appendix E.1 of the Group 15 report. Open them in PLECS Standalone. The control and protection code is embedded in the models' C-Script blocks. The fast-loop sweep uses the standard PLECS Loop Gain Meter.
+The six models in `models/` cover the original Appendix E.1 checks. The [voltage-loop crossover model](voltage-loop-crossover/README.md) includes the two PLECS pickups used for the plant and fitted Type II comparison in Chapter 5. Open them in PLECS Standalone. The control and protection code is embedded in the models' C-Script blocks. The fast-loop sweep uses the standard PLECS Loop Gain Meter.
 
 The [power-stage schematic](models/Group15_Layout_F_Power_Stage.plecs) shows the path from J1 through the input filter, full bridge, 14:5:5 transformer, rectifier and output choke to the load at J2. It uses a 2.4 Ω load. The four checks below use dedicated models. All values are simulated.
 

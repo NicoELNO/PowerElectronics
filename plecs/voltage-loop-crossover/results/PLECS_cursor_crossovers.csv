@@ -1,0 +1,3 @@
+trace,frequency_Hz,native_cursor_gain_dB,native_cursor_phase_deg,phase_margin_deg
+Fitted Type II loop,954.0037948217,-4.70103470041e-12,-109.1905439221,70.8094560779
+Uncompensated plant,741.6078717899,-3.81905045782e-11,-88.0100555835,

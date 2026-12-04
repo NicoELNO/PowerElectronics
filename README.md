@@ -14,7 +14,7 @@
 | ngspice circuits and original results | [Simulation sources](layout-f/simulator), [native operating cases](layout-f/results/native_cases), [PCB parasitic extraction](layout-f/extraction), and [results by test](layout-f/results). The [annotated results table](report-checks/fw8_results.csv) includes the 40 V load-return addendum in the Note column. The [original comparison table](layout-f/results/comparison/Comparison.csv) records the first run. |
 | Control-loop response | [Ngspice loop replay](loop-replay/README.txt) reproduces the three nominal line-voltage sweeps and the separate switched-injection check used for Figure 5.11. |
 | Load return at 40 V | [Run notes and overlay](load-return-40V/00_README.md), [waveform data](load-return-40V/results/waveform_for_plot.csv) and [rerun instructions](load-return-40V/REPRODUCE.md). |
-| Independent PLECS checks | [Six native models, run settings and overlays](plecs/README.md) for ripple, load return, loop gain and overload. |
+| Independent PLECS checks | [Native models, run settings and overlays](plecs/README.md) for ripple, load return, loop gain and overload. |
 | Reproduce tables and report figures | [Report checks](report-checks/README.md) include the magnetic waveforms, PCB inductance extraction and the 4.7 / 6.8 / 10 µH input-filter comparison. |
 | Earlier design choices | [Earlier ngspice studies (ZIP)](https://github.com/NicoELNO/PowerElectronics/releases/download/layout-f-fw8/Group15_ngspice.zip) contains the transformer, output filter and controller comparisons from the mini-reports. Use the Layout F files above for final-board performance. |
 
