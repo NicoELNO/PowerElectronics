@@ -1,0 +1,176 @@
+{
+  "matched": [
+    {
+      "window_ms": [
+        1.5,
+        3.5
+      ],
+      "crossings": [
+        {
+          "Hz": 2166.256203287024,
+          "phase_margin_deg": 51.12385693786706
+        }
+      ],
+      "max_injection_error_fraction": 2.2556731260614526e-08,
+      "dc": {
+        "matched_plus": {
+          "vcommand_mean_V": 1.8387195673818397,
+          "J2_mean_V": 11.999177145338834,
+          "J2_load_A": 1.4998971431673542,
+          "latch_max_V": 0.0,
+          "LED_mean_mA": 0.6210234560098009,
+          "choke_mean_A": 1.5220709381901825,
+          "choke_range_A": [
+            1.186649881202,
+            1.826837178976
+          ],
+          "gate_combined_fraction": 0.891875,
+          "J1_mean_V": 39.999829523761235
+        },
+        "matched_minus": {
+          "vcommand_mean_V": 1.8387400873034334,
+          "J2_mean_V": 11.9991418237137,
+          "J2_load_A": 1.4998927279642125,
+          "latch_max_V": 0.0,
+          "LED_mean_mA": 0.6209699490001659,
+          "choke_mean_A": 1.522158885480531,
+          "choke_range_A": [
+            1.173407888227,
+            1.814108702133
+          ],
+          "gate_combined_fraction": 0.891875,
+          "J1_mean_V": 39.9998285140936
+        }
+      }
+    },
+    {
+      "window_ms": [
+        2.1,
+        4.1
+      ],
+      "crossings": [
+        {
+          "Hz": 2165.244124347594,
+          "phase_margin_deg": 51.222826965446245
+        }
+      ],
+      "max_injection_error_fraction": 2.240454455293417e-08,
+      "dc": {
+        "matched_plus": {
+          "vcommand_mean_V": 1.8385842025777686,
+          "J2_mean_V": 11.999692369526226,
+          "J2_load_A": 1.4999615461907783,
+          "latch_max_V": 0.0,
+          "LED_mean_mA": 0.6212092812639239,
+          "choke_mean_A": 1.5205613138560272,
+          "choke_range_A": [
+            1.186649881202,
+            1.826837178976
+          ],
+          "gate_combined_fraction": 0.8918057378586162,
+          "J1_mean_V": 39.99983596227534
+        },
+        "matched_minus": {
+          "vcommand_mean_V": 1.838602947361832,
+          "J2_mean_V": 11.999677975605609,
+          "J2_load_A": 1.4999597469507011,
+          "latch_max_V": 0.0,
+          "LED_mean_mA": 0.6211604153983559,
+          "choke_mean_A": 1.5205957283190257,
+          "choke_range_A": [
+            1.173407888227,
+            1.814108702133
+          ],
+          "gate_combined_fraction": 0.8918057378586162,
+          "J1_mean_V": 39.99983568309839
+        }
+      }
+    },
+    {
+      "window_ms": [
+        4.1,
+        6.1
+      ],
+      "crossings": [
+        {
+          "Hz": 2164.682238890804,
+          "phase_margin_deg": 51.06190026751008
+        }
+      ],
+      "max_injection_error_fraction": 2.246279207085422e-08,
+      "dc": {
+        "matched_plus": {
+          "vcommand_mean_V": 1.8385111942334198,
+          "J2_mean_V": 11.999995583505632,
+          "J2_load_A": 1.499999447938204,
+          "latch_max_V": 0.0,
+          "LED_mean_mA": 0.6214604319450997,
+          "choke_mean_A": 1.5196207490547633,
+          "choke_range_A": [
+            1.186316911291,
+            1.827565286515
+          ],
+          "gate_combined_fraction": 0.8918125,
+          "J1_mean_V": 39.99984022216563
+        },
+        "matched_minus": {
+          "vcommand_mean_V": 1.8385095825059026,
+          "J2_mean_V": 11.99999631363265,
+          "J2_load_A": 1.4999995392040812,
+          "latch_max_V": 0.0,
+          "LED_mean_mA": 0.6214374288892266,
+          "choke_mean_A": 1.5196251254345579,
+          "choke_range_A": [
+            1.171091423029,
+            1.813555978367
+          ],
+          "gate_combined_fraction": 0.8918125,
+          "J1_mean_V": 39.99983990020113
+        }
+      }
+    },
+    {
+      "window_ms": [
+        2.1,
+        6.1
+      ],
+      "crossings": [
+        {
+          "Hz": 2164.9647001648336,
+          "phase_margin_deg": 51.14228109687707
+        }
+      ],
+      "max_injection_error_fraction": 2.2433715662906195e-08,
+      "dc": {
+        "matched_plus": {
+          "vcommand_mean_V": 1.8385476972648032,
+          "J2_mean_V": 11.999843981253793,
+          "J2_load_A": 1.4999804976567241,
+          "latch_max_V": 0.0,
+          "LED_mean_mA": 0.6213348605288638,
+          "choke_mean_A": 1.520091016758611,
+          "choke_range_A": [
+            1.186316911291,
+            1.827565286515
+          ],
+          "gate_combined_fraction": 0.8918091190349698,
+          "J1_mean_V": 39.99983809228704
+        },
+        "matched_minus": {
+          "vcommand_mean_V": 1.8385562634749957,
+          "J2_mean_V": 11.999837149593315,
+          "J2_load_A": 1.4999796436991644,
+          "latch_max_V": 0.0,
+          "LED_mean_mA": 0.6212989264722623,
+          "choke_mean_A": 1.520110411710648,
+          "choke_range_A": [
+            1.171091423029,
+            1.814108702133
+          ],
+          "gate_combined_fraction": 0.8918091190349698,
+          "J1_mean_V": 39.99983779171565
+        }
+      }
+    }
+  ]
+}

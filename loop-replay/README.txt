@@ -25,3 +25,7 @@ This command uses native_bode.csv, native_catalog_bounds.csv and switched_respon
 This runs the two original plus/minus transient decks and writes replay_switched.csv. The script subtracts the paired waveforms, projects them onto the 13 injected frequencies and takes the complex command-to-drive return ratio from 7.5 to 12.5 ms. The DC trim is held; both decks use the settled converter at 50 V and 5 A. The archived result is 937.57 Hz and 70.80°. The model, simulation settings and 3 mV per tone are in the decks. If the two original runs have already produced plus/uniform.dat and minus/uniform.dat, use `python3 replay_switched.py --from-runs path/to/run/folder` to score them again.
 
 The board SHA-256 is ed334be3f722ee61726b90dc3da6ddff548f092a9327b5b0e92fa017158b31ab. sources.csv records release paths and SHA-256 hashes for the unchanged inputs. In the archived waveforms the source-board hash differs from the assessed-board hash because the group transferred settled results after establishing warm-model equivalence. The release records this in results/control/warm_equivalence/ and results/injection/Rescore.md. Its changed soft-start capacitors have the same settled voltage, above the command voltage in these tests.
+
+40 V, 1.5 A switched cross-check
+
+The limiting fitted-component corner has a separate signed switching replay. See 40V-1p5A-switched/README.md for the two decks, the stored gain and phase measurements and the replay command.
