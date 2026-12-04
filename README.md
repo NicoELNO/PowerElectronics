@@ -11,7 +11,7 @@
 | To review | Files |
 |---|---|
 | PCB, schematic and mounting | Open [Group15_FullBridge.kicad_pro](layout-f/KiCad/Group15_FullBridge.kicad_pro) in KiCad 10 with its standard libraries installed. The [project folder](layout-f/KiCad) includes the schematic sheets, board, local footprints, symbols, and 3D models. See the [heatsink and winding drawings](layout-f/KiCad/assembly) and [bottom assembly view](layout-f/Views/Assembly_bottom.png). |
-| ngspice circuits and original results | [Simulation sources](layout-f/simulator), [native operating cases](layout-f/results/native_cases), [PCB parasitic extraction](layout-f/extraction), and [results by test](layout-f/results). The [comparison table](layout-f/results/comparison/Comparison.csv) identifies the results for each revision. |
+| ngspice circuits and original results | [Simulation sources](layout-f/simulator), [native operating cases](layout-f/results/native_cases), [PCB parasitic extraction](layout-f/extraction), and [results by test](layout-f/results). The [CSV attached to the report](report-checks/fw8_results.csv) includes the 40 V load-return addendum in the Note column. The [original comparison table](layout-f/results/comparison/Comparison.csv) records the first run. |
 | Control-loop response | [Ngspice loop replay](loop-replay/README.txt) reproduces the three nominal line-voltage sweeps and the separate switched-injection check used for Figure 5.11. |
 | Load return at 40 V | [Run notes and overlay](load-return-40V/00_README.md), [waveform data](load-return-40V/results/waveform_for_plot.csv) and [rerun instructions](load-return-40V/REPRODUCE.md). |
 | Independent PLECS checks | [Six native models, run settings and overlays](plecs/README.md) for ripple, load return, loop gain and overload. |
