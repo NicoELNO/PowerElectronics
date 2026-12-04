@@ -15,12 +15,12 @@ All three runs reached 30 µs. Their ideal choke-current swings over the final 1
 
 ## Regulated ripple and magnetic losses
 
-The [three regulated ETD34 circuits](regulated/) are the M1 cases used for the nominal 5 A ripple in Table 3.11. Each circuit expects Group 15’s TL431 adaptation named `d9031eb12ca21c.lib` (SHA-256 `d9031eb12ca21c96e4bfcf49361e33feb59ba15549b56b4647a9f732ff92feaf`). Obtain it from `assets/` in an authorized copy of the `Group15_ngspice.zip` appendix. In the following commands, start in `report-checks` and set `MODEL` to the local path of that file.
+The [three regulated ETD34 circuits](regulated/) are the M1 cases used for the nominal 5 A ripple in Table 3.11. Each circuit expects Group 15’s TL431 adaptation named `d9031eb12ca21c.lib` (SHA-256 `d9031eb12ca21c96e4bfcf49361e33feb59ba15549b56b4647a9f732ff92feaf`). The [model used by the group](../source-decks/d9031eb12ca21c.lib) accompanies the decks. Run the following from `report-checks`.
 
 ```sh
 mkdir -p build/regulated
 cp magnetics/regulated/*.cir magnetics/regulated/.spiceinit build/regulated/
-cp "$MODEL" build/regulated/d9031eb12ca21c.lib
+cp source-decks/d9031eb12ca21c.lib build/regulated/
 (cd build/regulated && for vin in 40 50 60; do
   ngspice -b -o "run-$vin.log" "release_damped_trim_${vin}V.cir" || exit 1
 done)

@@ -41,7 +41,7 @@ Standard: https://www.etsi.org/deliver/etsi_en/300100_300199/30013202/02.08.01_6
 
 ## Input capacitor current and bridge diode loss
 
-    python3 replay_input_parts.py /path/to/Group15_Layout_F_Final_Routed_Verification.zip --out stages
+    python3 replay_input_parts.py ../../source-decks/input_cases.zip --out stages
 
 The script extracts the 40, 50 and 60 V released cases from
 `results/native_cases/power`, adds voltage/current observations, leaves the
@@ -67,4 +67,4 @@ to re-extract these files. The sources are the limiting 60 V LISN receiver case,
 the 60 V source-to-bus gains and the limiting fixed-duty 40 V impedance case.
 Horizontal axes are in MHz for the receiver and kHz in the two lower panels.
 
-The input-capacitor and diode-loss replay needs the original three power-stage decks, including the TI TL431-based reference and UCC27211 models, Thomatronik SS2H10 and STMicroelectronics rectifier models. Readers with a copy of the report attachment can extract `ch4/input_cases.zip` from `fw8_plot_data.zip` and give that ZIP to `replay_input_parts.py`. The deposited CSV contains the results of all three runs.
+The input-capacitor and diode-loss replay needs the original three power-stage decks, including the TI TL431-based reference and UCC27211 models, Thomatronik SS2H10 and STMicroelectronics rectifier models. The [three-case ZIP](../../source-decks/input_cases.zip) contains the original acquisition decks from the final report. The deposited CSV contains the results of all three runs.
